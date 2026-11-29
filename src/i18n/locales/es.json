@@ -540,10 +540,10 @@
   "experiences": {
     "breadcrumb": "Experiencias",
     "seoTitle": "Cuevas de Tomelloso y experiencias",
-    "seoDescription": "Te reservo la visita a una cueva-bodega de Tomelloso, gratis, y eliges otra experiencia: gachas, vendimia, azafrán o una ruta en bici. Desde 5 noches.",
+    "seoDescription": "Te reservo la visita a una cueva-bodega de Tomelloso y eliges una experiencia de la casa: gachas, vendimia, azafrán o una ruta en bici. Desde 5 noches.",
     "seoKeywords": "cuevas de Tomelloso, visita cuevas bodega Tomelloso, dormir cerca de las cuevas de Tomelloso, experiencias manchegas, qué hacer en Tomelloso, enoturismo La Mancha, vendimia en La Mancha, recogida de azafrán, casa rural con experiencias",
     "h1": "Bajar a una cueva de Tomelloso, y otras cosas que aquí hacemos de siempre",
-    "lead": "Te reservo la visita a una de las cuevas-bodega de Tomelloso, que es gratis y casi nadie sabe que existen. Y si te quedas cinco noches, eliges además una experiencia de la casa.",
+    "lead": "Te reservo la visita a una de las cuevas-bodega de Tomelloso, que casi nadie sabe que están ahí. Y si te quedas cinco noches, eliges además una experiencia de la casa.",
     "intro": "Esto no es una actividad de folleto. Es lo que hacemos aquí de siempre, y lo hacemos con vosotros: una comida de las de antes, una mañana en el campo, una cueva de verdad o un paseo por donde no para el autobús. Me lo decís al reservar y lo organizo yo, que para eso conozco a todo el mundo en el pueblo.",
     "chooseTitle": "Eliges una de estas cuatro",
     "categories": [
@@ -606,43 +606,96 @@
     "caves": {
       "title": "Las cuevas de Tomelloso, la experiencia que nadie se espera",
       "intro": "Bajo las casas de Tomelloso hay más de dos mil cuevas excavadas a mano, a unos doce metros de profundidad, donde se hacía y se guardaba el vino. Se empezaron a cavar hace doscientos años, una debajo de cada casa, y casi nadie que pasa por encima sabe que están ahí. Bajar a una es de las cosas que mejor explican esta tierra.",
-      "freeNote": "Las visitas a las cuevas municipales no tienen coste. Lo que hay que hacer es reservar, porque tienen aforo pequeño y cuáles se pueden ver depende de la época del año. De eso me encargo yo: me dices cuándo venís y cuántos sois, llamo a la Oficina de Turismo y os la cuadro. Si queréis, bajamos con vosotros.",
-      "listTitle": "Las que se pueden visitar",
+      "freeNote": "De reservarla me encargo yo: me decís cuándo venís y cuántos sois, llamo y os la cuadro. Hay que hacerlo con tiempo, porque algunas no admiten más de doce personas y cuáles se pueden ver depende de la época del año. El Ayuntamiento indica que las visitas a las cuevas municipales no tienen coste; si la que toca ese día fuera de pago, te lo digo antes de reservar. Y si queréis, bajamos con vosotros.",
+      "listTitle": "Las dieciséis que se pueden visitar",
       "caves": [
         {
-          "name": "Cueva Persiles",
-          "year": "1850",
-          "capacity": "hasta 50 personas"
+          "name": "Galileo",
+          "year": "1845",
+          "capacity": "hasta 12 personas"
         },
         {
-          "name": "Cueva Pirolo",
-          "year": "1890",
-          "capacity": "hasta 40 personas"
+          "name": "Casero",
+          "year": "1845",
+          "capacity": "hasta 12 personas"
         },
         {
-          "name": "Cueva Perona",
-          "year": "1910",
-          "capacity": "hasta 40 personas"
-        },
-        {
-          "name": "Cueva Garcilaso",
-          "year": "1930",
-          "capacity": "hasta 30 personas"
-        },
-        {
-          "name": "Cueva Luisa Olmedo",
-          "year": "1940",
+          "name": "El Morenete",
+          "year": "h. 1850",
           "capacity": "hasta 15 personas"
         },
         {
-          "name": "Cueva del abuelo Moreno",
+          "name": "Segundo Dios",
+          "year": "antes de 1860",
+          "capacity": "hasta 50 personas"
+        },
+        {
+          "name": "Orígenes",
+          "year": "antes de 1880",
+          "capacity": "hasta 70 personas"
+        },
+        {
+          "name": "Herradura",
+          "year": "1890",
+          "capacity": "hasta 12 personas"
+        },
+        {
+          "name": "Los Pinillas",
+          "year": "h. 1900",
+          "capacity": "hasta 55 personas"
+        },
+        {
+          "name": "Las Siete y Media",
+          "year": "h. 1900",
+          "capacity": "hasta 15 personas"
+        },
+        {
+          "name": "Abuelo Agustín",
+          "year": "1917",
+          "capacity": "hasta 12 personas"
+        },
+        {
+          "name": "Garcilaso",
+          "year": "1920",
+          "capacity": "hasta 30 personas"
+        },
+        {
+          "name": "Caridad Secreta",
+          "year": "1920",
+          "capacity": "hasta 12 personas"
+        },
+        {
+          "name": "Caritas",
+          "year": "1925",
+          "capacity": "hasta 50 personas"
+        },
+        {
+          "name": "Perales",
+          "year": "1929",
+          "capacity": "hasta 30 personas"
+        },
+        {
+          "name": "Grande Carretero",
+          "year": "h. 1940",
+          "capacity": "hasta 15 personas"
+        },
+        {
+          "name": "Abuelo Patricio",
+          "year": "h. 1940",
+          "capacity": "hasta 15 personas"
+        },
+        {
+          "name": "Abuelo Moreno",
           "year": "1950",
           "capacity": "hasta 15 personas"
         }
       ],
-      "sourceNote": "Datos y reservas, en la página de cuevas del Ayuntamiento de Tomelloso.",
-      "sourceLink": "https://virtual.tomelloso.es/cuevas/",
-      "sourceLabel": "Cuevas visitables de Tomelloso"
+      "sourceNote": "Las cuevas y sus aforos, según la Asociación Amigos de las Cuevas de Tomelloso. Las reservas y la disponibilidad, en la Oficina de Turismo del Ayuntamiento.",
+      "sourceLink": "https://cuevasdetomelloso.com/cuevas-visitables",
+      "sourceLabel": "Cuevas visitables de Tomelloso",
+      "routeNote": "También hay una ruta que recorre varias cuevas, de 10 a 50 personas y unas dos horas y media.",
+      "sourceLabel2": "Página de cuevas del Ayuntamiento",
+      "sourceLink2": "https://virtual.tomelloso.es/cuevas/"
     }
   }
 }

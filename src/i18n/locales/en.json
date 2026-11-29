@@ -540,10 +540,10 @@
   "experiences": {
     "breadcrumb": "Experiences",
     "seoTitle": "Tomelloso caves and experiences",
-    "seoDescription": "I book you a visit to a Tomelloso cave cellar, free of charge, and you choose another experience: gachas, the harvest or a bike ride.",
+    "seoDescription": "I book you a visit to a Tomelloso cave cellar and you choose an experience at the house: gachas, the harvest or a bike ride. From 5 nights.",
     "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, where to stay near the Tomelloso caves, La Mancha experiences, things to do in Tomelloso, wine tourism La Mancha, grape harvest Spain, saffron harvest, holiday home with experiences",
     "h1": "Going down into a Tomelloso cave, and other things we have always done here",
-    "lead": "I book you a visit to one of the Tomelloso cave cellars — it is free, and almost nobody knows they exist. Stay five nights and you also choose an experience at the house.",
+    "lead": "I book you a visit to one of the Tomelloso cave cellars, which almost nobody knows are there. Stay five nights and you also choose an experience at the house.",
     "intro": "This is not a brochure activity. It is what we have always done here, done with you: a slow, old-fashioned meal, a morning out in the fields, a real cellar, or a walk where the coaches never stop. Tell me when you book and I will arrange it — I know everyone in the village, which helps.",
     "chooseTitle": "Choose one of these four",
     "categories": [
@@ -606,43 +606,96 @@
     "caves": {
       "title": "The caves of Tomelloso, the thing nobody expects",
       "intro": "Beneath the houses of Tomelloso there are more than two thousand caves dug by hand, some twelve metres down, where wine was made and kept. They started digging them two hundred years ago, one under each house, and almost nobody walking above has any idea they are there. Going down into one is the best explanation of this part of Spain you will get.",
-      "freeNote": "Visits to the municipal caves are free. What they need is booking, because they hold few people and which ones can be seen depends on the time of year. I take care of that: tell me when you are coming and how many of you there are, I ring the tourist office and fix it. If you like, we come down with you.",
-      "listTitle": "The ones open to visitors",
+      "freeNote": "I handle the booking: tell me when you are coming and how many of you there are, and I will arrange it. It needs doing in advance, because some hold no more than twelve people and which ones can be seen depends on the time of year. The town council states that visits to the municipal caves are free of charge; if the one available that day happens to charge, I will tell you before booking. And if you like, we come down with you.",
+      "listTitle": "The sixteen open to visitors",
       "caves": [
         {
-          "name": "Cueva Persiles",
-          "year": "1850",
-          "capacity": "up to 50 people"
+          "name": "Galileo",
+          "year": "1845",
+          "capacity": "up to 12 people"
         },
         {
-          "name": "Cueva Pirolo",
-          "year": "1890",
-          "capacity": "up to 40 people"
+          "name": "Casero",
+          "year": "1845",
+          "capacity": "up to 12 people"
         },
         {
-          "name": "Cueva Perona",
-          "year": "1910",
-          "capacity": "up to 40 people"
-        },
-        {
-          "name": "Cueva Garcilaso",
-          "year": "1930",
-          "capacity": "up to 30 people"
-        },
-        {
-          "name": "Cueva Luisa Olmedo",
-          "year": "1940",
+          "name": "El Morenete",
+          "year": "h. 1850",
           "capacity": "up to 15 people"
         },
         {
-          "name": "Cueva del abuelo Moreno",
+          "name": "Segundo Dios",
+          "year": "antes de 1860",
+          "capacity": "up to 50 people"
+        },
+        {
+          "name": "Orígenes",
+          "year": "antes de 1880",
+          "capacity": "up to 70 people"
+        },
+        {
+          "name": "Herradura",
+          "year": "1890",
+          "capacity": "up to 12 people"
+        },
+        {
+          "name": "Los Pinillas",
+          "year": "h. 1900",
+          "capacity": "up to 55 people"
+        },
+        {
+          "name": "Las Siete y Media",
+          "year": "h. 1900",
+          "capacity": "up to 15 people"
+        },
+        {
+          "name": "Abuelo Agustín",
+          "year": "1917",
+          "capacity": "up to 12 people"
+        },
+        {
+          "name": "Garcilaso",
+          "year": "1920",
+          "capacity": "up to 30 people"
+        },
+        {
+          "name": "Caridad Secreta",
+          "year": "1920",
+          "capacity": "up to 12 people"
+        },
+        {
+          "name": "Caritas",
+          "year": "1925",
+          "capacity": "up to 50 people"
+        },
+        {
+          "name": "Perales",
+          "year": "1929",
+          "capacity": "up to 30 people"
+        },
+        {
+          "name": "Grande Carretero",
+          "year": "h. 1940",
+          "capacity": "up to 15 people"
+        },
+        {
+          "name": "Abuelo Patricio",
+          "year": "h. 1940",
+          "capacity": "up to 15 people"
+        },
+        {
+          "name": "Abuelo Moreno",
           "year": "1950",
           "capacity": "up to 15 people"
         }
       ],
-      "sourceNote": "Details and bookings on the Tomelloso town council's caves page.",
-      "sourceLink": "https://virtual.tomelloso.es/cuevas/",
-      "sourceLabel": "Visitable caves of Tomelloso"
+      "sourceNote": "Caves and capacities according to the Friends of the Caves of Tomelloso association. Bookings and availability through the council's tourist office.",
+      "sourceLink": "https://cuevasdetomelloso.com/cuevas-visitables",
+      "sourceLabel": "Visitable caves of Tomelloso",
+      "routeNote": "There is also a route taking in several caves, for 10 to 50 people and lasting about two and a half hours.",
+      "sourceLabel2": "The council's caves page",
+      "sourceLink2": "https://virtual.tomelloso.es/cuevas/"
     }
   }
 }

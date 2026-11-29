@@ -38,9 +38,12 @@ interface CavesCopy {
   freeNote: string;
   listTitle: string;
   caves: Cueva[];
+  routeNote: string;
   sourceNote: string;
   sourceLink: string;
   sourceLabel: string;
+  sourceLink2: string;
+  sourceLabel2: string;
 }
 
 interface ExperiencesCopy {
@@ -203,6 +206,13 @@ const Experiences = () => {
                   ))}
                 </ul>
 
+                <p className="mt-4 text-sm font-light text-muted-foreground">
+                  {copy.caves.routeNote}
+                </p>
+
+                {/* Dos fuentes porque no dicen lo mismo: la asociación lista
+                    las cuevas y sus aforos, el Ayuntamiento lleva las reservas
+                    y es quien dice que las municipales no cobran entrada. */}
                 <p className="mt-5 text-sm text-muted-foreground">
                   {copy.caves.sourceNote}{" "}
                   <a
@@ -212,6 +222,15 @@ const Experiences = () => {
                     target="_blank"
                   >
                     {copy.caves.sourceLabel}
+                  </a>
+                  {" · "}
+                  <a
+                    className="text-primary underline-offset-4 hover:underline"
+                    href={copy.caves.sourceLink2}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    {copy.caves.sourceLabel2}
                   </a>
                 </p>
               </section>
