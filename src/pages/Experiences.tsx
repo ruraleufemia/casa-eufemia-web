@@ -16,8 +16,51 @@ import enLocale from "@/i18n/locales/en.json";
 const SITE_URL = "https://www.casaeufemia.com";
 const WHATSAPP = "34638014458";
 
-const FOTO = "/fotos/mesa-aperitivo-manchego.webp";
-const FOTO_800 = "/fotos/mesa-aperitivo-manchego-800.webp";
+const FOTO = "/fotos/cueva-altosa-tinajas-barricas.webp";
+const FOTO_800 = "/fotos/cueva-altosa-tinajas-barricas-800.webp";
+const FOTO_ANCHO = 1200;
+const FOTO_ALTO = 1600;
+
+// Fotos de las cuevas de Altosa (Tomelloso), cedidas por sus dueños.
+// Sin precios ni horarios suyos: eso cambia y no es nuestro.
+interface FotoCueva {
+  slug: string;
+  alt: string;
+  altEn: string;
+}
+
+const FOTOS_CUEVA: FotoCueva[] = [
+  {
+    slug: "cueva-altosa-conos-de-madera",
+    alt: "Galería de conos de madera en una cueva de Tomelloso",
+    altEn: "Gallery of wooden vats inside a wine cave in Tomelloso",
+  },
+  {
+    slug: "cueva-altosa-galeria-barricas",
+    alt: "Pasillo de barricas excavado a doce metros bajo Tomelloso",
+    altEn: "Corridor of oak barrels dug twelve metres below Tomelloso",
+  },
+  {
+    slug: "cueva-altosa-barricas-firmadas",
+    alt: "Barricas firmadas a mano en una cueva de Tomelloso",
+    altEn: "Hand-signed barrels in a wine cave in Tomelloso",
+  },
+  {
+    slug: "cueva-altosa-sala-de-catas",
+    alt: "Sala de catas tras la reja de una cueva de Tomelloso",
+    altEn: "Tasting room behind the iron gate of a Tomelloso wine cave",
+  },
+  {
+    slug: "cueva-altosa-piramide-barricas",
+    alt: "Pirámide de barricas en la bodega subterránea de Altosa, Tomelloso",
+    altEn: "Pyramid of barrels in the Altosa underground cellar, Tomelloso",
+  },
+  {
+    slug: "cueva-altosa-visita-guiada",
+    alt: "Visita a una cueva de Tomelloso entre dos conos de madera",
+    altEn: "Visiting a Tomelloso wine cave between two wooden vats",
+  },
+];
 
 interface Categoria {
   name: string;
@@ -61,6 +104,8 @@ interface ExperiencesCopy {
   howBullets: string[];
   altosaTitle: string;
   altosaBody: string;
+  photosTitle: string;
+  photosCaption: string;
   ctaTitle: string;
   ctaBody: string;
   cta: string;
@@ -139,11 +184,15 @@ const Experiences = () => {
         <header className="relative">
           <img
             src={FOTO}
-            srcSet={`${FOTO_800} 800w, ${FOTO} 1067w`}
+            srcSet={`${FOTO_800} 800w, ${FOTO} ${FOTO_ANCHO}w`}
             sizes="100vw"
-            alt="Mesa con queso manchego, embutido y vino en el comedor de Casa Rural Eufemia"
-            width={1067}
-            height={1600}
+            alt={
+              isEnglish
+                ? "Clay jars and oak barrels in a wine cave in Tomelloso, near Casa Rural Eufemia"
+                : "Tinajas de barro y barricas en una cueva de Tomelloso, cerca de Casa Rural Eufemia"
+            }
+            width={FOTO_ANCHO}
+            height={FOTO_ALTO}
             fetchpriority="high"
             className="h-[52vh] max-h-[560px] w-full object-cover object-center"
           />
@@ -275,6 +324,33 @@ const Experiences = () => {
                 {copy.altosaTitle}
               </h2>
               <p className="font-light leading-relaxed text-muted-foreground">{copy.altosaBody}</p>
+
+              {/* Las fotos van aquí y no antes: primero se cuenta que cada
+                  cueva es distinta y después se ve. Sin lightbox, que esta
+                  página ya carga bastante. */}
+              <h3 className="mt-10 mb-4 text-sm uppercase tracking-[0.18em] text-primary">
+                {copy.photosTitle}
+              </h3>
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
+                {FOTOS_CUEVA.map((foto) => (
+                  <img
+                    alt={isEnglish ? foto.altEn : foto.alt}
+                    className="aspect-[3/4] w-full rounded-lg border border-border/60 object-cover"
+                    decoding="async"
+                    height={1600}
+                    key={foto.slug}
+                    loading="lazy"
+                    sizes="(min-width: 640px) 30vw, 45vw"
+                    src={`/fotos/${foto.slug}-800.webp`}
+                    srcSet={`/fotos/${foto.slug}-800.webp 600w, /fotos/${foto.slug}.webp 1200w`}
+                    width={1200}
+                  />
+                ))}
+              </div>
+              <p className="mt-4 text-sm font-light leading-relaxed text-muted-foreground">
+                {copy.photosCaption}
+              </p>
+
               <p className="mt-4 text-sm text-muted-foreground">
                 <Link
                   className="text-primary underline-offset-4 hover:underline"

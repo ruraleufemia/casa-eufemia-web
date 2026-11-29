@@ -319,6 +319,33 @@ export const galleryImages: GalleryImage[] = [
     altEn: "The Campo de Criptana windmills above the village, with cyclists on the track and the plain beyond",
     category: "alrededores",
   },
+  {
+    src: "/fotos/cueva-altosa-galeria-tinajas.webp",
+    srcSmall: "/fotos/cueva-altosa-galeria-tinajas-800.webp",
+    width: 1600,
+    height: 1200,
+    alt: "Galería de tinajas de barro y barricas en una cueva de Tomelloso",
+    altEn: "A gallery of clay jars and oak barrels in a wine cave in Tomelloso",
+    category: "alrededores",
+  },
+  {
+    src: "/fotos/cueva-altosa-piramide-barricas.webp",
+    srcSmall: "/fotos/cueva-altosa-piramide-barricas-800.webp",
+    width: 1200,
+    height: 1600,
+    alt: "Pirámide de barricas en una bodega subterránea de Tomelloso",
+    altEn: "A pyramid of barrels in an underground cellar in Tomelloso",
+    category: "alrededores",
+  },
+  {
+    src: "/fotos/cueva-altosa-bodega-subterranea.webp",
+    srcSmall: "/fotos/cueva-altosa-bodega-subterranea-800.webp",
+    width: 1200,
+    height: 1600,
+    alt: "Bodega subterránea de Tomelloso con las paredes picadas a mano",
+    altEn: "An underground cellar in Tomelloso with walls cut by hand",
+    category: "alrededores",
+  },
 ];
 
 /** El pie de foto en el idioma de la página. */
