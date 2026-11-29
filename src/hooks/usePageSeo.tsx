@@ -25,7 +25,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
     },
     pricing: {
       title: "Precios: desde 180 € la casa entera",
-      description: "La casa completa para 8 personas desde 180 € la noche, con piscina privada y barbacoa. Mira qué fechas quedan libres y reserva directa, sin comisiones.",
+      description: "La casa entera para 8 personas desde 180 € la noche: unos 22 € por persona, con piscina privada y barbacoa. Reserva directa, sin comisiones de portales.",
       keywords: "precios Casa Rural Eufemia, tarifas casa rural, alojamiento Ciudad Real, casa rural pet friendly, casa rural con dos baños, reservar casa rural",
     },
   },
@@ -47,7 +47,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
     },
     pricing: {
       title: "Prices: from €180 for the whole house",
-      description: "The whole house for 8 guests from €180 a night, with a private pool and barbecue. See which dates are free and book direct, with no booking-site fees.",
+      description: "The whole house for 8 from €180 a night — about €22 each — with a private pool and barbecue. Book direct, with no booking-site fees.",
       keywords: "Casa Rural Eufemia rates, rural house prices, Ciudad Real accommodation, pet friendly rural house, rural house two bathrooms, book rural house",
     },
   },
