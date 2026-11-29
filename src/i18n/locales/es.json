@@ -536,5 +536,72 @@
         "answer": "Con dos noches se disfruta, pero desde tres el viaje se nota mucho menos y da tiempo a ver los molinos, Tomelloso y Ruidera sin prisa. Desde cinco noches incluyo una experiencia manchega gratis."
       }
     ]
+  },
+  "experiences": {
+    "breadcrumb": "Experiencias",
+    "seoTitle": "Experiencias manchegas incluidas",
+    "seoDescription": "Gachas o caldereta hechas en casa, vendimia, azafrán, una cueva de Tomelloso o una ruta en bici. Eliges una gratis desde 5 noches si reservas conmigo.",
+    "seoKeywords": "experiencias manchegas, qué hacer en La Mancha, enoturismo Tomelloso, vendimia en La Mancha, recogida de azafrán, cuevas de Tomelloso, casa rural con experiencias, turismo rural Ciudad Real, gachas manchegas, caldereta de cordero",
+    "h1": "Experiencias manchegas: te llevas un trozo de aquí, no solo unas fotos",
+    "lead": "Si reservas directamente conmigo y te quedas cinco noches, eliges una experiencia. Si te quedas diez, dos. Sin coste y sin letra pequeña.",
+    "intro": "Esto no es una actividad de folleto. Es lo que hacemos aquí de siempre, y lo hacemos con vosotros: una comida de las de antes, una mañana en el campo, una cueva de verdad o un paseo por donde no para el autobús. Me lo decís al reservar y lo organizo yo, que para eso conozco a todo el mundo en el pueblo.",
+    "chooseTitle": "Eliges una de estas cuatro",
+    "categories": [
+      {
+        "name": "Gastronómica",
+        "tagline": "Comer lo de aquí, hecho aquí",
+        "body": "Os preparo unas gachas manchegas o una caldereta de cordero, de las que se hacen despacio. Se come en el patio o junto a la chimenea, según el tiempo, y da igual la hora a la que acabéis de levantaros de la mesa.",
+        "when": "Todo el año"
+      },
+      {
+        "name": "Agrícola",
+        "tagline": "El campo por dentro, no desde el coche",
+        "body": "Salir a vendimiar en septiembre, o a coger la rosa del azafrán cuando toca, que es un trabajo de rodillas y de madrugada y no se olvida. Los niños alucinan. Esta depende de la época del año: no se puede vendimiar en febrero.",
+        "when": "Vendimia en septiembre · azafrán en otoño"
+      },
+      {
+        "name": "Cultural",
+        "tagline": "La Mancha por debajo del suelo",
+        "body": "Una cueva-bodega de Tomelloso, de esas excavadas bajo las casas, o una bodega de la zona con su visita guiada. Si queréis, os acompañamos mi marido y yo y os lo contamos por el camino.",
+        "when": "Todo el año, según disponibilidad"
+      },
+      {
+        "name": "Deportiva",
+        "tagline": "Salir a andar o a pedalear",
+        "body": "Una ruta guiada a pie o en bici por los caminos de aquí: viñas hasta donde se pierde la vista, el pinar del pueblo, los molinos al fondo. Llano, así que vale para casi todo el mundo.",
+        "when": "Mejor en primavera y otoño"
+      }
+    ],
+    "howTitle": "Cómo funciona",
+    "howBullets": [
+      "Desde 5 noches, eliges una experiencia. Desde 10 noches, dos.",
+      "Solo en reservas directas: por WhatsApp o por el formulario de la web. Por los portales no entra.",
+      "Me lo dices al reservar, no el día de antes: algunas hay que organizarlas con tiempo.",
+      "Varias dependen de la época del año. Si la que te apetece no toca, te propongo la mejor para esos días."
+    ],
+    "altosaTitle": "Y aparte, la visita que yo no me perdería",
+    "altosaBody": "En Tomelloso está Altosa, una de las destilerías de alcohol de vino más grandes de Europa, y hacen una visita guiada los sábados por la mañana que entra en sus cuevas y en la destilería. Dura unas dos horas y es de las cosas que te hacen entender este sitio. Esta no es gratis y no entra en las experiencias: se paga aparte y hay que reservar por teléfono, pero si me lo dices yo os hago la gestión.",
+    "ctaTitle": "¿Te apetece alguna?",
+    "ctaBody": "Dime qué fechas tienes en mente y cuál te llama, y te cuento qué podemos hacer esos días.",
+    "cta": "Escríbeme por WhatsApp",
+    "whatsappMessage": "¡Hola Silvia! Me interesan las experiencias de la casa. ¿Me cuentas?",
+    "faqs": [
+      {
+        "question": "¿De verdad no cuesta nada?",
+        "answer": "La experiencia que eliges no cuesta nada si reservas directamente conmigo y te quedas cinco noches o más. Lo que me ahorro en comisiones de los portales prefiero dejarlo en tu viaje."
+      },
+      {
+        "question": "¿Y si somos ocho, vale para todos?",
+        "answer": "Sí, la experiencia es para el grupo que se aloja en la casa, no por persona."
+      },
+      {
+        "question": "¿Puedo elegir la experiencia al llegar?",
+        "answer": "Mejor al reservar. La vendimia o una visita guiada hay que cuadrarlas con otra gente y con el calendario, así que cuanto antes me lo digas, más fácil."
+      },
+      {
+        "question": "¿Sirven para niños?",
+        "answer": "Las cuatro. La del campo es la que más les gusta: coger uva o azafrán con las manos les parece lo más divertido del viaje."
+      }
+    ]
   }
 }

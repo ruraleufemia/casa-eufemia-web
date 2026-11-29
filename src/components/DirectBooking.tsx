@@ -1,5 +1,7 @@
 import { Check } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { useLocalePath } from "@/hooks/useLocalePath";
 
 const WHATSAPP = "34638014458";
 const VENTAJAS = ["flexible", "pets", "experience"] as const;
@@ -14,6 +16,7 @@ const VENTAJAS = ["flexible", "pets", "experience"] as const;
  */
 const DirectBooking = () => {
   const { t } = useTranslation();
+  const ruta = useLocalePath();
   const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t("direct.whatsappMessage"))}`;
 
   return (
@@ -42,7 +45,19 @@ const DirectBooking = () => {
                     size={17}
                     strokeWidth={1.75}
                   />
-                  {t(`direct.perks.${ventaja}`)}
+                  {/* La experiencia lleva a su página: prometerla sin poder
+                      comprobarla no convence a nadie, y de paso es el enlace
+                      interno que más veces sale en la web. */}
+                  {ventaja === "experience" ? (
+                    <Link
+                      className="text-primary underline-offset-4 hover:underline"
+                      to={ruta("/experiencias-manchegas")}
+                    >
+                      {t("direct.perks.experience")}
+                    </Link>
+                  ) : (
+                    t(`direct.perks.${ventaja}`)
+                  )}
                 </li>
               ))}
             </ul>

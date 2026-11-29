@@ -18,7 +18,8 @@ import NearbyTown from "./pages/NearbyTown";
 import PoolAndBarbecue from "./pages/PoolAndBarbecue";
 import DogFriendly from "./pages/DogFriendly";
 import MadridGetaway from "./pages/MadridGetaway";
-import { DOGS_SLUG, MADRID_SLUG, POOL_BBQ_SLUG } from "@/lib/slugs";
+import Experiences from "./pages/Experiences";
+import { DOGS_SLUG, EXPERIENCES_SLUG, MADRID_SLUG, POOL_BBQ_SLUG } from "@/lib/slugs";
 import { nearbyTowns } from "@/data/nearbyTowns";
 
 const queryClient = new QueryClient();
@@ -65,6 +66,7 @@ export const AppRoutes = () => {
         <Route path={`/${POOL_BBQ_SLUG}`} element={<PoolAndBarbecue />} />
         <Route path={`/${DOGS_SLUG}`} element={<DogFriendly />} />
         <Route path={`/${MADRID_SLUG}`} element={<MadridGetaway />} />
+        <Route path={`/${EXPERIENCES_SLUG}`} element={<Experiences />} />
         {nearbyTowns.map((town) => (
           <Route key={town.slug} path={`/${town.slug}`} element={<NearbyTown town={town} />} />
         ))}
@@ -78,6 +80,7 @@ export const AppRoutes = () => {
         <Route path="/en/rural-house-with-pool-and-barbecue" element={<PoolAndBarbecue />} />
         <Route path="/en/dog-friendly-rural-house" element={<DogFriendly />} />
         <Route path="/en/rural-getaway-from-madrid" element={<MadridGetaway />} />
+        <Route path="/en/la-mancha-experiences" element={<Experiences />} />
         {nearbyTowns.map((town) => (
           <Route
             key={town.slugEn}

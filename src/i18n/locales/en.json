@@ -536,5 +536,72 @@
         "answer": "Two nights work well, but from three the journey matters far less and you have time for the windmills, Tomelloso and Ruidera without rushing. From five nights I include a free La Mancha experience."
       }
     ]
+  },
+  "experiences": {
+    "breadcrumb": "Experiences",
+    "seoTitle": "La Mancha experiences included",
+    "seoDescription": "Gachas or lamb stew cooked for you, the grape or saffron harvest, a Tomelloso wine cave or a bike ride. Choose one free from 5 nights when you book direct.",
+    "seoKeywords": "La Mancha experiences, things to do in La Mancha, Tomelloso wine tourism, grape harvest Spain, saffron harvest, Tomelloso wine caves, holiday home with experiences, rural tourism Ciudad Real",
+    "h1": "La Mancha experiences: go home with more than photographs",
+    "lead": "Book direct with me and stay five nights, and you choose one experience. Stay ten and you choose two. No charge and no small print.",
+    "intro": "This is not a brochure activity. It is what we have always done here, done with you: a slow, old-fashioned meal, a morning out in the fields, a real cellar, or a walk where the coaches never stop. Tell me when you book and I will arrange it — I know everyone in the village, which helps.",
+    "chooseTitle": "Choose one of these four",
+    "categories": [
+      {
+        "name": "Food",
+        "tagline": "Eat what comes from here, cooked here",
+        "body": "I cook you gachas manchegas or a lamb caldereta, the kind that takes its time. You eat in the courtyard or by the fire depending on the weather, and nobody minds how long you stay at the table.",
+        "when": "All year"
+      },
+      {
+        "name": "Farming",
+        "tagline": "The countryside from inside, not from the car",
+        "body": "Picking grapes in September, or gathering saffron flowers when the time comes — work done on your knees at first light, and not something you forget. Children love it. This one depends on the season: you cannot harvest grapes in February.",
+        "when": "Grapes in September · saffron in autumn"
+      },
+      {
+        "name": "Culture",
+        "tagline": "La Mancha below ground",
+        "body": "A Tomelloso cave cellar, one of those dug out beneath the houses, or a local winery with a guided visit. If you like, my husband and I come along and tell you about it on the way.",
+        "when": "All year, subject to availability"
+      },
+      {
+        "name": "Walking and cycling",
+        "tagline": "Get out on foot or on two wheels",
+        "body": "A guided route on foot or by bike along the tracks around here: vines to the horizon, the village pine wood, the windmills in the distance. It is flat, so it suits almost everyone.",
+        "when": "Best in spring and autumn"
+      }
+    ],
+    "howTitle": "How it works",
+    "howBullets": [
+      "From 5 nights you choose one experience. From 10 nights, two.",
+      "Direct bookings only: by WhatsApp or through the form on this site. It does not apply through the booking portals.",
+      "Tell me when you book, not the day before: some of them take arranging.",
+      "Several depend on the time of year. If the one you fancy is out of season, I will suggest the best one for those days."
+    ],
+    "altosaTitle": "And separately, the visit I would not miss",
+    "altosaBody": "In Tomelloso there is Altosa, one of the largest wine-alcohol distilleries in Europe, and they run a guided visit on Saturday mornings that goes into their cellars and the distillery itself. It lasts about two hours and it is one of those things that make this place make sense. This one is not free and is not part of the experiences: you pay separately and it has to be booked by phone, but tell me and I will do that for you.",
+    "ctaTitle": "Fancy one of them?",
+    "ctaBody": "Tell me the dates you have in mind and which one appeals, and I will tell you what we can do on those days.",
+    "cta": "Message me on WhatsApp",
+    "whatsappMessage": "Hi Silvia! I'm interested in the experiences at the house. Could you tell me more?",
+    "faqs": [
+      {
+        "question": "Is it really free?",
+        "answer": "The experience you choose costs nothing if you book direct with me and stay five nights or more. What I save on portal commission I would rather leave in your trip."
+      },
+      {
+        "question": "If there are eight of us, does it cover everyone?",
+        "answer": "Yes. The experience is for the group staying in the house, not per person."
+      },
+      {
+        "question": "Can I choose when I arrive?",
+        "answer": "Better when you book. The harvest or a guided visit has to be fitted around other people and the calendar, so the earlier you tell me the easier it is."
+      },
+      {
+        "question": "Are they suitable for children?",
+        "answer": "All four are. The farming one is the favourite: picking grapes or saffron with their own hands tends to be the best part of the trip for them."
+      }
+    ]
   }
 }
