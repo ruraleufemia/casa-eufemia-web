@@ -104,6 +104,17 @@ const LocalSeoSection = () => {
           ))}
         </div>
 
+        {/* El enlace a la página que las reúne todas. Va antes del bloque de
+            grupos porque es la continuación natural de las tres guías. */}
+        <div className="max-w-4xl mx-auto mb-8 text-center">
+          <Link
+            className="text-primary underline-offset-4 hover:underline"
+            to={ruta("/que-ver-cerca")}
+          >
+            {t("localSeo.seeAll")}
+          </Link>
+        </div>
+
         <div className="max-w-4xl mx-auto bg-background border border-border rounded-xl p-7 sm:p-9 flex flex-col sm:flex-row sm:items-center gap-6">
           <Users className="h-8 w-8 shrink-0 text-primary" strokeWidth={1.5} />
           <div className="flex-1">

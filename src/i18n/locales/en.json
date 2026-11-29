@@ -183,7 +183,8 @@
       "description": "If you are looking for a rural house with a garden and barbecue to share time together, Casa Rural Eufemia offers space to get together, relax and enjoy La Mancha as a group.",
       "cta": "Check availability"
     },
-    "stayNearby": "Stay nearby"
+    "stayNearby": "Stay nearby",
+    "seeAll": "See everything that is nearby"
   },
   "galleryPage": {
     "seoTitle": "Gallery - Photos of Casa Eufemia",
@@ -226,7 +227,7 @@
     "casaMedrano": {
       "title": "Don Quixote Route: Casa Medrano in Argamasilla de Alba",
       "excerpt": "The cellar where tradition places Cervantes starting Don Quixote: what there is to see in Argamasilla de Alba and how long it takes.",
-      "content": "## Introduction\n\nJust a few minutes by car from our accommodation in Arenales de San Gregorio lies Argamasilla de Alba, a town that holds one of the most curious and special places in La Mancha: Casa Medrano, known as the supposed prison of Cervantes and the place where Don Quixote de la Mancha may have begun to be written.\n\nThis building, simple on the outside, hides a story that captures attention as soon as you learn about it. It is said that Miguel de Cervantes was imprisoned here in the 16th century, and that during that time he may have begun to shape the work that, over the years, would become one of the most important novels in world literature.\nBeing there, in the same room where it's believed he wrote part of Don Quixote, has something special. It's one of those places where history feels close, almost real.\n\n## A place that mixes culture and tranquility\n\nCasa Medrano is not a large or overwhelming museum. And precisely because of that, it's pleasant.\nYou don't need to be a deep literature lover to enjoy it. It's a light, interesting plan, perfect for a quiet morning or afternoon.\n\nClose to home and easy to visit\n\nIt's a short, comfortable outing with that historical touch that makes the trip more special."
+      "content": "## Introduction\n\nThirty-five kilometres by car from our accommodation in Arenales de San Gregorio lies Argamasilla de Alba, a town that holds one of the most curious and special places in La Mancha: Casa Medrano, known as the supposed prison of Cervantes and the place where Don Quixote de la Mancha may have begun to be written.\n\nThis building, simple on the outside, hides a story that captures attention as soon as you learn about it. It is said that Miguel de Cervantes was imprisoned here in the 16th century, and that during that time he may have begun to shape the work that, over the years, would become one of the most important novels in world literature.\nBeing there, in the same room where it's believed he wrote part of Don Quixote, has something special. It's one of those places where history feels close, almost real.\n\n## A place that mixes culture and tranquility\n\nCasa Medrano is not a large or overwhelming museum. And precisely because of that, it's pleasant.\nYou don't need to be a deep literature lover to enjoy it. It's a light, interesting plan, perfect for a quiet morning or afternoon.\n\nClose to home and easy to visit\n\nIt's a short, comfortable outing with that historical touch that makes the trip more special."
     },
     "lagunasRuidera": {
       "title": "What to do at the Lagunas de Ruidera",
@@ -699,5 +700,103 @@
       "sourceLabel2": "The council's caves page",
       "sourceLink2": "https://virtual.tomelloso.es/cuevas/"
     }
+  },
+  "nearbySights": {
+    "breadcrumb": "What to see nearby",
+    "seoTitle": "What to see nearby: windmills, wine caves and Ruidera",
+    "seoDescription": "Campo de Criptana 13 km away, the Tomelloso wine caves a quarter of an hour, El Toboso 30, Argamasilla 35 and the Ruidera lakes 70. Sleep in the middle of it all.",
+    "seoKeywords": "where to stay near Lagunas de Ruidera, what to see in La Mancha, rural house near El Toboso, Campo de Criptana windmills, Don Quixote route",
+    "h1": "What to see nearby: windmills, caves, lakes and Don Quixote",
+    "lead": "The house is in Arenales de San Gregorio, in the middle of everything. These are the five trips our guests make, with the real distances.",
+    "intro": "Almost everything people come to La Mancha for fits inside a seventy-kilometre circle, and this house sits at the centre of it. That is what makes it work as a base: out in the morning, back for lunch or a swim, out again in the afternoon. No packing and unpacking.",
+    "placesTitle": "The five places",
+    "places": [
+      {
+        "id": "criptana",
+        "name": "Campo de Criptana",
+        "distance": "13 km · under ten minutes",
+        "body": [
+          "Ten windmills along the ridge: three are the genuinely old ones and seven were rebuilt later, when the town decided it could not be without them. You see them from the road long before you arrive, and up close the scale is a surprise.",
+          "Below the windmills begins the Albaicín, which is the part nobody expects: steep lanes, whitewashed houses and skirting boards painted indigo blue, the same blue as this house. The word is Arabic and means neighbourhood on a slope. You walk up slowly and come down with a hundred photographs."
+        ]
+      },
+      {
+        "id": "tomelloso",
+        "name": "Tomelloso",
+        "distance": "a quarter of an hour",
+        "body": [
+          "Beneath the houses there are more than two thousand caves cut by hand, some twelve metres down, where the wine was made and kept. Sixteen of them can be visited and I handle the booking.",
+          "Up at street level the painted wine jars and the chimneys of the old distilleries are still there. And there are the wineries: Altosa, with its galleries of barrels underground, and the Virgen de las Viñas cooperative, one of the largest in Spain."
+        ]
+      },
+      {
+        "id": "toboso",
+        "name": "El Toboso",
+        "distance": "30 km",
+        "body": [
+          "Dulcinea's village, just over the line into Toledo province. The Casa de Dulcinea is a sixteenth-century farming mansion known as La Casa de la Torrecilla, for the tower that crowns it, and tradition holds that it belonged to doña Ana Martínez Zarco de Morales, the woman people think of when they think of Dulcinea.",
+          "What stays with you is not the legend but the courtyard: it holds one of the largest olive presses in the province of Toledo, with a beam over fifteen metres long. The tourist office also houses the Museo Cervantino, with editions of Don Quixote in a great many languages, signed by well-known figures from all over the world."
+        ]
+      },
+      {
+        "id": "argamasilla",
+        "name": "Argamasilla de Alba",
+        "distance": "35 km",
+        "body": [
+          "This is where the Cueva de Medrano is, the cellar of a large house documented since the early seventeenth century. Local tradition says Cervantes was imprisoned there and began writing Don Quixote in it. The house is now the tourist office, so getting in is straightforward.",
+          "Outside the town, above the reservoir, stands the twelfth-century castle of Peñarroya, listed as a cultural monument. From up there you see half the district, and you are already at the northern edge of the Ruidera park, so the two can be done in one day."
+        ]
+      },
+      {
+        "id": "ruidera",
+        "name": "Lagunas de Ruidera",
+        "distance": "70 km",
+        "body": [
+          "Fifteen stepped lakes that spill into one another over tufa waterfalls, out in the middle of the plain where you least expect to find water. It has been a Natural Park since 1979, covers 3,772 hectares across Ciudad Real and Albacete, and forms part of the UNESCO Mancha Húmeda biosphere reserve.",
+          "It is the only one of the five that asks for a whole day. You can simply spend it by the water, or take one of the trails and viewpoints. In summer you need an early start to park."
+        ]
+      }
+    ],
+    "weekendTitle": "How to fit it into a weekend",
+    "weekendIntro": "What works best, going by what guests tell us when they hand back the keys:",
+    "weekendDays": [
+      {
+        "name": "Saturday",
+        "body": "Campo de Criptana in the morning, windmills and the Albaicín. Back for lunch at the house and time in the pool or at the barbecue. Tomelloso and the cave in the afternoon, when the cool air down there is welcome."
+      },
+      {
+        "name": "Sunday",
+        "body": "Either the Ruidera lakes for the whole day, which is what the children will ask for, or the Don Quixote route taking in El Toboso and Argamasilla de Alba, which fit comfortably into one long morning."
+      }
+    ],
+    "ctaTitle": "Sleep in the middle of it all",
+    "ctaBody": "The whole house for eight, with a private pool and a barbecue, from €180 a night. Tell me your dates and I will tell you if it is free.",
+    "cta": "Ask on WhatsApp",
+    "whatsappMessage": "Hello Silvia, I saw your what-to-see-nearby page and I am interested in the house. Is it free?",
+    "faqsTitle": "Questions",
+    "faqs": [
+      {
+        "question": "Can I stay near the Lagunas de Ruidera?",
+        "answer": "Yes. The house is 70 km from the lakes, in Arenales de San Gregorio. It is the whole house for eight people, with a private pool and a barbecue, from €180 a night, and from here you can also reach Campo de Criptana, Tomelloso, El Toboso and Argamasilla de Alba."
+      },
+      {
+        "question": "How long does it take to Campo de Criptana?",
+        "answer": "Thirteen kilometres, under ten minutes by car. It is the shortest trip and the one you can make without planning anything."
+      },
+      {
+        "question": "Is a weekend enough to see it all?",
+        "answer": "Enough for three or four of them, yes. The Ruidera lakes take a whole day on their own, so most people save those for one visit and do the windmills, the caves and the Don Quixote sites on the other."
+      },
+      {
+        "question": "Is there anything children enjoy?",
+        "answer": "The lakes, because of the water, are the safe bet. The windmills can be seen from the inside and hold their attention. And the Tomelloso caves usually go down better than parents expect, because you descend twelve metres below the street."
+      },
+      {
+        "question": "Do I need a car?",
+        "answer": "Yes. These are all small towns and public transport between them is sparse. There are direct trains from Madrid to Alcázar de San Juan in an hour and a half, but the last stretch and the day trips are done by car."
+      }
+    ],
+    "sourceNote": "Figures for the lakes, the windmills and the house-museums follow the official tourism pages of Castilla-La Mancha and its regional government. The distances are measured from the door.",
+    "moreLabel": "More about"
   }
 }

@@ -62,6 +62,7 @@ const Footer = () => {
     { to: ruta("/casa-rural-con-piscina-y-barbacoa"), label: t("poolBbq.breadcrumb") },
     { to: ruta("/escapada-rural-desde-madrid"), label: t("madrid.breadcrumb") },
     { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
+    { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
     { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },
     { to: ruta("/casa-rural-cerca-de-campo-de-criptana"), label: t("nearby.campoDeCriptana.breadcrumb") },
     { to: ruta("/casa-rural-cerca-de-tomelloso"), label: t("nearby.tomelloso.breadcrumb") },
