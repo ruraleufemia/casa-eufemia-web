@@ -13,6 +13,7 @@ import {
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { alternatePath, langOf, localizedPath } from "@/lib/locales";
+import { nearbyTowns } from "@/data/nearbyTowns";
 
 const GOOGLE_MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Casa+Rural+Eufemia,+Calle+Juan+Jos%C3%A9+Jim%C3%A9nez+4,+13619+Arenales+de+San+Gregorio,+Ciudad+Real,+Espa%C3%B1a";
@@ -64,8 +65,12 @@ const Footer = () => {
     { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
     { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
     { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },
-    { to: ruta("/casa-rural-cerca-de-campo-de-criptana"), label: t("nearby.campoDeCriptana.breadcrumb") },
-    { to: ruta("/casa-rural-cerca-de-tomelloso"), label: t("nearby.tomelloso.breadcrumb") },
+    // Los pueblos salen de su propia lista: así, al añadir uno nuevo, el pie
+    // lo enlaza solo y no hay que acordarse de tocar esto.
+    ...nearbyTowns.map((town) => ({
+      to: ruta(`/${town.slug}`),
+      label: t(`nearby.${town.key}.breadcrumb`),
+    })),
   ];
 
   return (

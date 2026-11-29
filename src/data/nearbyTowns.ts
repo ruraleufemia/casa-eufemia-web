@@ -32,6 +32,15 @@ export const nearbyTowns: NearbyTown[] = [
     guideSlug: "cooperativa-virgen-de-las-vinas",
     minutes: "15-20",
   },
+  {
+    slug: "casa-rural-cerca-de-socuellamos",
+    slugEn: "rural-house-near-socuellamos",
+    key: "socuellamos",
+    image: "/fotos/piscina-privada-casa-rural-eufemia.webp",
+    imageAlt: "Piscina privada de Casa Rural Eufemia, a 25 km de Socuéllamos",
+    guideSlug: "cooperativa-virgen-de-las-vinas",
+    minutes: "25 km",
+  },
 ];
 
 export const findNearbyTown = (slug: string) =>
