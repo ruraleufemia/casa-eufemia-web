@@ -539,11 +539,11 @@
   },
   "experiences": {
     "breadcrumb": "Experiencias",
-    "seoTitle": "Experiencias manchegas incluidas",
-    "seoDescription": "Gachas o caldereta hechas en casa, vendimia, azafrán, una cueva de Tomelloso o una ruta en bici. Eliges una gratis desde 5 noches si reservas conmigo.",
-    "seoKeywords": "experiencias manchegas, qué hacer en La Mancha, enoturismo Tomelloso, vendimia en La Mancha, recogida de azafrán, cuevas de Tomelloso, casa rural con experiencias, turismo rural Ciudad Real, gachas manchegas, caldereta de cordero",
-    "h1": "Experiencias manchegas: te llevas un trozo de aquí, no solo unas fotos",
-    "lead": "Si reservas directamente conmigo y te quedas cinco noches, eliges una experiencia. Si te quedas diez, dos. Sin coste y sin letra pequeña.",
+    "seoTitle": "Cuevas de Tomelloso y experiencias",
+    "seoDescription": "Te reservo la visita a una cueva-bodega de Tomelloso, gratis, y eliges otra experiencia: gachas, vendimia, azafrán o una ruta en bici. Desde 5 noches.",
+    "seoKeywords": "cuevas de Tomelloso, visita cuevas bodega Tomelloso, dormir cerca de las cuevas de Tomelloso, experiencias manchegas, qué hacer en Tomelloso, enoturismo La Mancha, vendimia en La Mancha, recogida de azafrán, casa rural con experiencias",
+    "h1": "Bajar a una cueva de Tomelloso, y otras cosas que aquí hacemos de siempre",
+    "lead": "Te reservo la visita a una de las cuevas-bodega de Tomelloso, que es gratis y casi nadie sabe que existen. Y si te quedas cinco noches, eliges además una experiencia de la casa.",
     "intro": "Esto no es una actividad de folleto. Es lo que hacemos aquí de siempre, y lo hacemos con vosotros: una comida de las de antes, una mañana en el campo, una cueva de verdad o un paseo por donde no para el autobús. Me lo decís al reservar y lo organizo yo, que para eso conozco a todo el mundo en el pueblo.",
     "chooseTitle": "Eliges una de estas cuatro",
     "categories": [
@@ -562,8 +562,8 @@
       {
         "name": "Cultural",
         "tagline": "La Mancha por debajo del suelo",
-        "body": "Una cueva-bodega de Tomelloso, de esas excavadas bajo las casas, o una bodega de la zona con su visita guiada. Si queréis, os acompañamos mi marido y yo y os lo contamos por el camino.",
-        "when": "Todo el año, según disponibilidad"
+        "body": "Bajar a una cueva-bodega de Tomelloso, de las excavadas a mano bajo las casas hace cien o ciento cincuenta años. Os la reservo yo y, si queréis, os acompañamos. También podemos cambiarla por la visita a una bodega de la zona.",
+        "when": "Todo el año, según qué cuevas estén abiertas"
       },
       {
         "name": "Deportiva",
@@ -602,6 +602,47 @@
         "question": "¿Sirven para niños?",
         "answer": "Las cuatro. La del campo es la que más les gusta: coger uva o azafrán con las manos les parece lo más divertido del viaje."
       }
-    ]
+    ],
+    "caves": {
+      "title": "Las cuevas de Tomelloso, la experiencia que nadie se espera",
+      "intro": "Bajo las casas de Tomelloso hay más de dos mil cuevas excavadas a mano, a unos doce metros de profundidad, donde se hacía y se guardaba el vino. Se empezaron a cavar hace doscientos años, una debajo de cada casa, y casi nadie que pasa por encima sabe que están ahí. Bajar a una es de las cosas que mejor explican esta tierra.",
+      "freeNote": "Las visitas a las cuevas municipales no tienen coste. Lo que hay que hacer es reservar, porque tienen aforo pequeño y cuáles se pueden ver depende de la época del año. De eso me encargo yo: me dices cuándo venís y cuántos sois, llamo a la Oficina de Turismo y os la cuadro. Si queréis, bajamos con vosotros.",
+      "listTitle": "Las que se pueden visitar",
+      "caves": [
+        {
+          "name": "Cueva Persiles",
+          "year": "1850",
+          "capacity": "hasta 50 personas"
+        },
+        {
+          "name": "Cueva Pirolo",
+          "year": "1890",
+          "capacity": "hasta 40 personas"
+        },
+        {
+          "name": "Cueva Perona",
+          "year": "1910",
+          "capacity": "hasta 40 personas"
+        },
+        {
+          "name": "Cueva Garcilaso",
+          "year": "1930",
+          "capacity": "hasta 30 personas"
+        },
+        {
+          "name": "Cueva Luisa Olmedo",
+          "year": "1940",
+          "capacity": "hasta 15 personas"
+        },
+        {
+          "name": "Cueva del abuelo Moreno",
+          "year": "1950",
+          "capacity": "hasta 15 personas"
+        }
+      ],
+      "sourceNote": "Datos y reservas, en la página de cuevas del Ayuntamiento de Tomelloso.",
+      "sourceLink": "https://virtual.tomelloso.es/cuevas/",
+      "sourceLabel": "Cuevas visitables de Tomelloso"
+    }
   }
 }

@@ -539,11 +539,11 @@
   },
   "experiences": {
     "breadcrumb": "Experiences",
-    "seoTitle": "La Mancha experiences included",
-    "seoDescription": "Gachas or lamb stew cooked for you, the grape or saffron harvest, a Tomelloso wine cave or a bike ride. Choose one free from 5 nights when you book direct.",
-    "seoKeywords": "La Mancha experiences, things to do in La Mancha, Tomelloso wine tourism, grape harvest Spain, saffron harvest, Tomelloso wine caves, holiday home with experiences, rural tourism Ciudad Real",
-    "h1": "La Mancha experiences: go home with more than photographs",
-    "lead": "Book direct with me and stay five nights, and you choose one experience. Stay ten and you choose two. No charge and no small print.",
+    "seoTitle": "Tomelloso caves and experiences",
+    "seoDescription": "I book you a visit to a Tomelloso cave cellar, free of charge, and you choose another experience: gachas, the harvest or a bike ride.",
+    "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, where to stay near the Tomelloso caves, La Mancha experiences, things to do in Tomelloso, wine tourism La Mancha, grape harvest Spain, saffron harvest, holiday home with experiences",
+    "h1": "Going down into a Tomelloso cave, and other things we have always done here",
+    "lead": "I book you a visit to one of the Tomelloso cave cellars — it is free, and almost nobody knows they exist. Stay five nights and you also choose an experience at the house.",
     "intro": "This is not a brochure activity. It is what we have always done here, done with you: a slow, old-fashioned meal, a morning out in the fields, a real cellar, or a walk where the coaches never stop. Tell me when you book and I will arrange it — I know everyone in the village, which helps.",
     "chooseTitle": "Choose one of these four",
     "categories": [
@@ -562,8 +562,8 @@
       {
         "name": "Culture",
         "tagline": "La Mancha below ground",
-        "body": "A Tomelloso cave cellar, one of those dug out beneath the houses, or a local winery with a guided visit. If you like, my husband and I come along and tell you about it on the way.",
-        "when": "All year, subject to availability"
+        "body": "Going down into a Tomelloso cave cellar, one of those dug by hand under the houses a hundred or a hundred and fifty years ago. I book it for you and, if you like, we come along. We can swap it for a visit to a local winery instead.",
+        "when": "All year, depending on which caves are open"
       },
       {
         "name": "Walking and cycling",
@@ -602,6 +602,47 @@
         "question": "Are they suitable for children?",
         "answer": "All four are. The farming one is the favourite: picking grapes or saffron with their own hands tends to be the best part of the trip for them."
       }
-    ]
+    ],
+    "caves": {
+      "title": "The caves of Tomelloso, the thing nobody expects",
+      "intro": "Beneath the houses of Tomelloso there are more than two thousand caves dug by hand, some twelve metres down, where wine was made and kept. They started digging them two hundred years ago, one under each house, and almost nobody walking above has any idea they are there. Going down into one is the best explanation of this part of Spain you will get.",
+      "freeNote": "Visits to the municipal caves are free. What they need is booking, because they hold few people and which ones can be seen depends on the time of year. I take care of that: tell me when you are coming and how many of you there are, I ring the tourist office and fix it. If you like, we come down with you.",
+      "listTitle": "The ones open to visitors",
+      "caves": [
+        {
+          "name": "Cueva Persiles",
+          "year": "1850",
+          "capacity": "up to 50 people"
+        },
+        {
+          "name": "Cueva Pirolo",
+          "year": "1890",
+          "capacity": "up to 40 people"
+        },
+        {
+          "name": "Cueva Perona",
+          "year": "1910",
+          "capacity": "up to 40 people"
+        },
+        {
+          "name": "Cueva Garcilaso",
+          "year": "1930",
+          "capacity": "up to 30 people"
+        },
+        {
+          "name": "Cueva Luisa Olmedo",
+          "year": "1940",
+          "capacity": "up to 15 people"
+        },
+        {
+          "name": "Cueva del abuelo Moreno",
+          "year": "1950",
+          "capacity": "up to 15 people"
+        }
+      ],
+      "sourceNote": "Details and bookings on the Tomelloso town council's caves page.",
+      "sourceLink": "https://virtual.tomelloso.es/cuevas/",
+      "sourceLabel": "Visitable caves of Tomelloso"
+    }
   }
 }

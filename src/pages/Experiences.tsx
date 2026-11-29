@@ -26,6 +26,23 @@ interface Categoria {
   when: string;
 }
 
+interface Cueva {
+  name: string;
+  year: string;
+  capacity: string;
+}
+
+interface CavesCopy {
+  title: string;
+  intro: string;
+  freeNote: string;
+  listTitle: string;
+  caves: Cueva[];
+  sourceNote: string;
+  sourceLink: string;
+  sourceLabel: string;
+}
+
 interface ExperiencesCopy {
   breadcrumb: string;
   seoTitle: string;
@@ -34,6 +51,7 @@ interface ExperiencesCopy {
   h1: string;
   lead: string;
   intro: string;
+  caves: CavesCopy;
   chooseTitle: string;
   categories: Categoria[];
   howTitle: string;
@@ -153,7 +171,52 @@ const Experiences = () => {
                 {copy.intro}
               </p>
 
-              <h2 className="mt-12 mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">
+              {/* Las cuevas van las primeras y con su propia sección: es lo que
+                  más se busca de Tomelloso, lo que menos cuenta la competencia
+                  (que solo vende la entrada) y lo único que podemos ofrecer
+                  nosotros, que es dormir al lado y gestionarlo. */}
+              <section className="mt-14 rounded-2xl border border-border bg-accent/40 p-7 sm:p-9">
+                <h2 className="font-display text-2xl font-light text-foreground sm:text-3xl">
+                  {copy.caves.title}
+                </h2>
+                <p className="mt-4 font-light leading-relaxed text-muted-foreground">
+                  {copy.caves.intro}
+                </p>
+                <p className="mt-4 font-light leading-relaxed text-foreground">
+                  {copy.caves.freeNote}
+                </p>
+
+                <h3 className="mt-7 mb-3 text-sm uppercase tracking-[0.18em] text-primary">
+                  {copy.caves.listTitle}
+                </h3>
+                <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2">
+                  {copy.caves.caves.map((cueva) => (
+                    <li
+                      className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1.5 text-sm"
+                      key={cueva.name}
+                    >
+                      <span className="font-light text-foreground">{cueva.name}</span>
+                      <span className="shrink-0 text-muted-foreground">
+                        {cueva.year} · {cueva.capacity}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                <p className="mt-5 text-sm text-muted-foreground">
+                  {copy.caves.sourceNote}{" "}
+                  <a
+                    className="text-primary underline-offset-4 hover:underline"
+                    href={copy.caves.sourceLink}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    {copy.caves.sourceLabel}
+                  </a>
+                </p>
+              </section>
+
+              <h2 className="mt-14 mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">
                 {copy.chooseTitle}
               </h2>
               <div className="grid gap-5 sm:grid-cols-2">
