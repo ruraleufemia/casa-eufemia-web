@@ -606,7 +606,7 @@
     "caves": {
       "title": "Las cuevas de Tomelloso, la experiencia que nadie se espera",
       "intro": "Bajo las casas de Tomelloso hay más de dos mil cuevas excavadas a mano, a unos doce metros de profundidad, donde se hacía y se guardaba el vino. Se empezaron a cavar hace doscientos años, una debajo de cada casa, y casi nadie que pasa por encima sabe que están ahí. Bajar a una es de las cosas que mejor explican esta tierra.",
-      "freeNote": "De reservarla me encargo yo: me decís cuándo venís y cuántos sois, llamo y os la cuadro. Hay que hacerlo con tiempo, porque algunas no admiten más de doce personas y cuáles se pueden ver depende de la época del año. El Ayuntamiento indica que las visitas a las cuevas municipales no tienen coste; si la que toca ese día fuera de pago, te lo digo antes de reservar. Y si queréis, bajamos con vosotros.",
+      "freeNote": "De reservarla me encargo yo: me decís cuándo venís y cuántos sois, llamo y os la cuadro. Hay que hacerlo con días de antelación, porque algunas cuevas no admiten más de doce personas y cuáles se pueden ver depende de la época del año. La mayoría de las visitas cuestan poco y algunas no cobran nada; cuando me deis las fechas os confirmo qué cueva, qué día y qué precio exacto. Y si queréis, bajamos con vosotros.",
       "listTitle": "Las dieciséis que se pueden visitar",
       "caves": [
         {
@@ -690,7 +690,7 @@
           "capacity": "hasta 15 personas"
         }
       ],
-      "sourceNote": "Las cuevas y sus aforos, según la Asociación Amigos de las Cuevas de Tomelloso. Las reservas y la disponibilidad, en la Oficina de Turismo del Ayuntamiento.",
+      "sourceNote": "Las cuevas y sus aforos, según la Asociación Amigos de las Cuevas de Tomelloso.",
       "sourceLink": "https://cuevasdetomelloso.com/cuevas-visitables",
       "sourceLabel": "Cuevas visitables de Tomelloso",
       "routeNote": "También hay una ruta que recorre varias cuevas, de 10 a 50 personas y unas dos horas y media.",

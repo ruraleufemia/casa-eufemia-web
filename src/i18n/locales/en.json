@@ -606,7 +606,7 @@
     "caves": {
       "title": "The caves of Tomelloso, the thing nobody expects",
       "intro": "Beneath the houses of Tomelloso there are more than two thousand caves dug by hand, some twelve metres down, where wine was made and kept. They started digging them two hundred years ago, one under each house, and almost nobody walking above has any idea they are there. Going down into one is the best explanation of this part of Spain you will get.",
-      "freeNote": "I handle the booking: tell me when you are coming and how many of you there are, and I will arrange it. It needs doing in advance, because some hold no more than twelve people and which ones can be seen depends on the time of year. The town council states that visits to the municipal caves are free of charge; if the one available that day happens to charge, I will tell you before booking. And if you like, we come down with you.",
+      "freeNote": "I handle the booking: tell me when you are coming and how many of you there are, and I will arrange it. It needs a few days' notice, because some caves hold no more than twelve people and which ones can be seen depends on the time of year. Most visits cost very little and some are free; once you give me the dates I will confirm which cave, which day and the exact price. And if you like, we come down with you.",
       "listTitle": "The sixteen open to visitors",
       "caves": [
         {
@@ -690,7 +690,7 @@
           "capacity": "up to 15 people"
         }
       ],
-      "sourceNote": "Caves and capacities according to the Friends of the Caves of Tomelloso association. Bookings and availability through the council's tourist office.",
+      "sourceNote": "Caves and capacities according to the Friends of the Caves of Tomelloso association.",
       "sourceLink": "https://cuevasdetomelloso.com/cuevas-visitables",
       "sourceLabel": "Visitable caves of Tomelloso",
       "routeNote": "There is also a route taking in several caves, for 10 to 50 people and lasting about two and a half hours.",
