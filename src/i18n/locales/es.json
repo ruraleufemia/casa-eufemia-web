@@ -489,8 +489,8 @@
   },
   "direct": {
     "eyebrow": "Reserva directa conmigo",
-    "priceFrom": "Desde 180 €",
-    "priceUnit": "la noche, la casa entera para 8 personas. Unos 22 € cada una.",
+    "priceFrom": "La casa entera para 8",
+    "priceUnit": "con piscina privada y barbacoa. Escríbeme y te digo el precio y si está libre.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Tu mascota, sin suplemento",
@@ -704,7 +704,7 @@
   "nearbySights": {
     "breadcrumb": "Qué ver cerca",
     "seoTitle": "Qué ver cerca: molinos, cuevas y las Lagunas de Ruidera",
-    "seoDescription": "Campo de Criptana a 13 km, las cuevas de Tomelloso a un cuarto de hora, El Toboso a 30, Argamasilla a 35 y las Lagunas de Ruidera a 70. Dormid en el centro de todo.",
+    "seoDescription": "Campo de Criptana a 13 km, las cuevas de Tomelloso a un cuarto de hora, El Toboso a 30 y las Lagunas de Ruidera a 70. Dormid en el centro de todo.",
     "seoKeywords": "qué ver cerca de las Lagunas de Ruidera, dónde dormir cerca de Ruidera, casa rural cerca de El Toboso, qué ver en La Mancha, casa rural cerca de Campo de Criptana",
     "h1": "Qué ver cerca: molinos, cuevas, lagunas y el Quijote",
     "lead": "La casa está en Arenales de San Gregorio, en mitad de todo. Estas son las cinco salidas que hacen nuestros huéspedes, con los kilómetros de verdad.",
@@ -770,14 +770,14 @@
       }
     ],
     "ctaTitle": "Dormid en el centro de todo",
-    "ctaBody": "La casa entera para ocho, con piscina y barbacoa, desde 180 € la noche. Decidme las fechas y os digo si está libre.",
+    "ctaBody": "La casa entera para ocho, con piscina privada y barbacoa. Decidme las fechas y os digo el precio y si está libre.",
     "cta": "Preguntar por WhatsApp",
     "whatsappMessage": "Hola Silvia, he visto la página de qué ver cerca y me interesa la casa. ¿Tenéis libre?",
     "faqsTitle": "Dudas",
     "faqs": [
       {
         "question": "¿Se puede dormir cerca de las Lagunas de Ruidera?",
-        "answer": "Sí. La casa está a 70 km de las lagunas, en Arenales de San Gregorio. Es la casa entera para ocho personas, con piscina privada y barbacoa, desde 180 € la noche, y desde aquí también se llega a Campo de Criptana, Tomelloso, El Toboso y Argamasilla de Alba."
+        "answer": "Sí. La casa está a 70 km de las lagunas, en Arenales de San Gregorio. Es la casa entera para ocho personas, con piscina privada y barbacoa, y desde aquí también se llega a Campo de Criptana, Tomelloso, El Toboso y Argamasilla de Alba."
       },
       {
         "question": "¿Cuánto se tarda a Campo de Criptana?",

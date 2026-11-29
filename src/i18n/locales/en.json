@@ -350,7 +350,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Better terms than the booking portals: your dog does not pay the \u20ac20 surcharge and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Better terms than the booking portals: your dog does not pay the €20 surcharge and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     }
@@ -432,7 +432,7 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "Nothing, if you book directly with me, by WhatsApp or through the form. Through a booking portal it is \u20ac20, so coming here saves you that."
+        "answer": "Nothing, if you book directly with me, by WhatsApp or through the form. Through a booking portal it is €20, so coming here saves you that."
       },
       {
         "question": "Is there a size or number limit?",
@@ -489,8 +489,8 @@
   },
   "direct": {
     "eyebrow": "Book direct with me",
-    "priceFrom": "From €180",
-    "priceUnit": "per night, the whole house for 8 people. About €22 each.",
+    "priceFrom": "The whole house for 8",
+    "priceUnit": "with a private pool and barbecue. Message me and I will tell you the price and whether it is free.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
       "pets": "Your dog stays free",
@@ -704,7 +704,7 @@
   "nearbySights": {
     "breadcrumb": "What to see nearby",
     "seoTitle": "What to see nearby: windmills, wine caves and Ruidera",
-    "seoDescription": "Campo de Criptana 13 km away, the Tomelloso wine caves a quarter of an hour, El Toboso 30, Argamasilla 35 and the Ruidera lakes 70. Sleep in the middle of it all.",
+    "seoDescription": "Campo de Criptana 13 km away, the Tomelloso caves a quarter of an hour, El Toboso 30 and the Ruidera lakes 70. Sleep in the middle of it all.",
     "seoKeywords": "where to stay near Lagunas de Ruidera, what to see in La Mancha, rural house near El Toboso, Campo de Criptana windmills, Don Quixote route",
     "h1": "What to see nearby: windmills, caves, lakes and Don Quixote",
     "lead": "The house is in Arenales de San Gregorio, in the middle of everything. These are the five trips our guests make, with the real distances.",
@@ -770,14 +770,14 @@
       }
     ],
     "ctaTitle": "Sleep in the middle of it all",
-    "ctaBody": "The whole house for eight, with a private pool and a barbecue, from €180 a night. Tell me your dates and I will tell you if it is free.",
+    "ctaBody": "The whole house for eight, with a private pool and a barbecue. Tell me your dates and I will tell you the price and whether it is free.",
     "cta": "Ask on WhatsApp",
     "whatsappMessage": "Hello Silvia, I saw your what-to-see-nearby page and I am interested in the house. Is it free?",
     "faqsTitle": "Questions",
     "faqs": [
       {
         "question": "Can I stay near the Lagunas de Ruidera?",
-        "answer": "Yes. The house is 70 km from the lakes, in Arenales de San Gregorio. It is the whole house for eight people, with a private pool and a barbecue, from €180 a night, and from here you can also reach Campo de Criptana, Tomelloso, El Toboso and Argamasilla de Alba."
+        "answer": "Yes. The house is 70 km from the lakes, in Arenales de San Gregorio. It is the whole house for eight people, with a private pool and a barbecue, and from here you can also reach Campo de Criptana, Tomelloso, El Toboso and Argamasilla de Alba."
       },
       {
         "question": "How long does it take to Campo de Criptana?",
