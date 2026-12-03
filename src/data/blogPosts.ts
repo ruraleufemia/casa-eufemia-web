@@ -4,7 +4,7 @@ export interface BlogPost {
   titleKey: string;
   excerptKey: string;
   contentKey: string;
-  image: string;
+  image?: string;
   images?: string[];
 }
 
@@ -16,7 +16,7 @@ export const blogPosts: BlogPost[] = [
     excerptKey: "posts.cooperativaVinas.excerpt",
     contentKey: "posts.cooperativaVinas.content",
     image: "/fotos/cueva-tinajas-tomelloso.webp",
-    images: ["/fotos/tinajas-pintadas-tomelloso.webp"]
+    images: ["/fotos/tinajas-pintadas-tomelloso.webp", "/fotos/bombo-tomelloso.webp"]
   },
   {
     id: 1,
@@ -34,6 +34,13 @@ export const blogPosts: BlogPost[] = [
     excerptKey: "posts.casaMedrano.excerpt",
     contentKey: "posts.casaMedrano.content",
     image: "/fotos/cueva-de-medrano.webp"
+  },
+  {
+    id: 5,
+    slug: "el-toboso-casa-de-dulcinea",
+    titleKey: "posts.toboso.title",
+    excerptKey: "posts.toboso.excerpt",
+    contentKey: "posts.toboso.content"
   },
   {
     id: 3,

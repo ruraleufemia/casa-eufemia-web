@@ -162,12 +162,16 @@ const BlogPost = () => {
       
       {/* Hero Image */}
       <div className="relative h-[60vh] min-h-[400px] mt-20 md:mt-24">
-        <img
+        {post.image ? (
+<img
           src={post.image}
           alt={title}
           loading="eager"
           className="w-full h-full object-cover"
         />
+) : (
+<div className="w-full h-full bg-primary" />
+)}
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60" />
         
         <div className="absolute inset-0 flex items-end">
@@ -240,12 +244,16 @@ const BlogPost = () => {
                   className="group bg-card rounded-lg overflow-hidden border border-border hover:shadow-lg transition-all duration-300"
                 >
                   <div className="relative h-48 overflow-hidden">
-                    <img
+                    {relatedPost.image ? (
+<img
                       src={relatedPost.image}
                       alt={relatedPost.title}
                       loading="lazy"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
+) : (
+<div className="w-full h-full bg-primary" />
+)}
                   </div>
                   
                   <div className="p-6">

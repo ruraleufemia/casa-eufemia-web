@@ -29,6 +29,7 @@ const AboutSection = () => {
                 <p key={key}>{t(`about.${key}`)}</p>
               ))}
             </div>
+            <p className="mt-7 text-lg font-medium text-primary">{t("about.welcomeDirect")}</p>
             <p className="mt-7 text-lg font-display text-foreground">{t("about.welcomeSignoff")}</p>
           </div>
 

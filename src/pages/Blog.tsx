@@ -52,12 +52,16 @@ const Blog = () => {
                   className="group bg-card rounded-lg overflow-hidden border border-border hover:shadow-lg transition-all duration-300 block"
                 >
                   <div className="relative h-64 overflow-hidden">
-                    <img
+                    {post.image ? (
+<img
                       src={post.image}
                       alt={post.title}
                       loading="lazy"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
+) : (
+<div className="w-full h-full bg-primary" />
+)}
                   </div>
                   
                   <div className="p-6">

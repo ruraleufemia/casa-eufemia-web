@@ -7,7 +7,7 @@ export interface ResolvedPost {
   title: string;
   excerpt: string;
   content: string;
-  image: string;
+  image?: string;
   images: string[];
 }
 
