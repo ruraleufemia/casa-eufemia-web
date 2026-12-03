@@ -320,8 +320,8 @@ export const galleryImages: GalleryImage[] = [
     category: "alrededores",
   },
   {
-    src: "/fotos/cueva-altosa-piramide-barricas.webp",
-    srcSmall: "/fotos/cueva-altosa-piramide-barricas-800.webp",
+    src: "/fotos/cueva-tomelloso-piramide-barricas.webp",
+    srcSmall: "/fotos/cueva-tomelloso-piramide-barricas-800.webp",
     width: 1200,
     height: 1600,
     alt: "Pirámide de barricas en una bodega subterránea de Tomelloso",

@@ -48,7 +48,7 @@ const FICHAS: Record<string, Ficha> = {
     to: "/casa-rural-cerca-de-campo-de-criptana",
   },
   tomelloso: {
-    image: "/fotos/cueva-altosa-galeria-tinajas",
+    image: "/fotos/cueva-tomelloso-galeria-tinajas",
     imageWidth: 1600,
     imageHeight: 1200,
     alt: "Tinajas de barro y barricas en una cueva de Tomelloso",

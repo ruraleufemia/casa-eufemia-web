@@ -16,12 +16,12 @@ import enLocale from "@/i18n/locales/en.json";
 const SITE_URL = "https://www.casaeufemia.com";
 const WHATSAPP = "34638014458";
 
-const FOTO = "/fotos/cueva-altosa-tinajas-barricas.webp";
-const FOTO_800 = "/fotos/cueva-altosa-tinajas-barricas-800.webp";
+const FOTO = "/fotos/cueva-tomelloso-tinajas-barricas.webp";
+const FOTO_800 = "/fotos/cueva-tomelloso-tinajas-barricas-800.webp";
 const FOTO_ANCHO = 1200;
 const FOTO_ALTO = 1600;
 
-// Fotos de las cuevas de Altosa (Tomelloso), cedidas por sus dueños.
+// Fotos de una cueva de Tomelloso, cedidas por sus dueños.
 // Sin precios ni horarios suyos: eso cambia y no es nuestro.
 interface FotoCueva {
   slug: string;
@@ -31,32 +31,32 @@ interface FotoCueva {
 
 const FOTOS_CUEVA: FotoCueva[] = [
   {
-    slug: "cueva-altosa-conos-de-madera",
+    slug: "cueva-tomelloso-conos-de-madera",
     alt: "Galería de conos de madera en una cueva de Tomelloso",
     altEn: "Gallery of wooden vats inside a wine cave in Tomelloso",
   },
   {
-    slug: "cueva-altosa-galeria-barricas",
+    slug: "cueva-tomelloso-galeria-barricas",
     alt: "Pasillo de barricas excavado a doce metros bajo Tomelloso",
     altEn: "Corridor of oak barrels dug twelve metres below Tomelloso",
   },
   {
-    slug: "cueva-altosa-barricas-firmadas",
+    slug: "cueva-tomelloso-barricas-firmadas",
     alt: "Barricas firmadas a mano en una cueva de Tomelloso",
     altEn: "Hand-signed barrels in a wine cave in Tomelloso",
   },
   {
-    slug: "cueva-altosa-sala-de-catas",
+    slug: "cueva-tomelloso-sala-de-catas",
     alt: "Sala de catas tras la reja de una cueva de Tomelloso",
     altEn: "Tasting room behind the iron gate of a Tomelloso wine cave",
   },
   {
-    slug: "cueva-altosa-piramide-barricas",
-    alt: "Pirámide de barricas en la bodega subterránea de Altosa, Tomelloso",
-    altEn: "Pyramid of barrels in the Altosa underground cellar, Tomelloso",
+    slug: "cueva-tomelloso-piramide-barricas",
+    alt: "Pirámide de barricas en una bodega subterránea de Tomelloso",
+    altEn: "Pyramid of barrels in an underground cellar in Tomelloso",
   },
   {
-    slug: "cueva-altosa-visita-guiada",
+    slug: "cueva-tomelloso-visita-guiada",
     alt: "Visita a una cueva de Tomelloso entre dos conos de madera",
     altEn: "Visiting a Tomelloso wine cave between two wooden vats",
   },
@@ -102,8 +102,8 @@ interface ExperiencesCopy {
   categories: Categoria[];
   howTitle: string;
   howBullets: string[];
-  altosaTitle: string;
-  altosaBody: string;
+  variedadTitle: string;
+  variedadBody: string;
   photosTitle: string;
   photosCaption: string;
   ctaTitle: string;
@@ -321,9 +321,9 @@ const Experiences = () => {
               </ul>
 
               <h2 className="mt-14 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">
-                {copy.altosaTitle}
+                {copy.variedadTitle}
               </h2>
-              <p className="font-light leading-relaxed text-muted-foreground">{copy.altosaBody}</p>
+              <p className="font-light leading-relaxed text-muted-foreground">{copy.variedadBody}</p>
 
               {/* Las fotos van aquí y no antes: primero se cuenta que cada
                   cueva es distinta y después se ve. Sin lightbox, que esta

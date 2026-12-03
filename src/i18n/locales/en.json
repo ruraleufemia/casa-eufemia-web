@@ -629,10 +629,10 @@
       "Tell me when you book, not the day before: some of them take arranging.",
       "Several depend on the time of year. If the one you fancy is out of season, I will suggest the best one for those days."
     ],
-    "altosaTitle": "No two caves are alike",
-    "altosaBody": "Some date from 1845 and some from 1950, and it shows. One is a narrow passage that holds twelve people; another is a hall that takes seventy. Some still have the clay jars the wine was made in, others the winch and the tools, and in all of them you can see the pick marks on the walls, because they were dug by hand. Which one you can see depends on the time of year and how many of you there are, so I will not tell you which until I have your dates: we choose together whichever is best those days and I take care of the booking.",
+    "variedadTitle": "No two caves are alike",
+    "variedadBody": "Some date from 1845 and some from 1950, and it shows. One is a narrow passage that holds twelve people; another is a hall that takes seventy. Some still have the clay jars the wine was made in, others the winch and the tools, and in all of them you can see the pick marks on the walls, because they were dug by hand. Which one you can see depends on the time of year and how many of you there are, so I will not tell you which until I have your dates: we choose together whichever is best those days and I take care of the booking.",
     "photosTitle": "What they look like inside",
-    "photosCaption": "These photographs were taken in the Altosa caves in Tomelloso and shared by their owners. Twelve metres below the street, with the clay jars still in place.",
+    "photosCaption": "These photographs were taken in a Tomelloso wine cave and shared by its owners. Twelve metres below the street, with the clay jars still in place.",
     "ctaTitle": "Fancy one of them?",
     "ctaBody": "Tell me the dates you have in mind and which one appeals, and I will tell you what we can do on those days.",
     "cta": "Message me on WhatsApp",
@@ -775,7 +775,7 @@
         "distance": "a quarter of an hour",
         "body": [
           "Beneath the houses there are more than two thousand caves cut by hand, some twelve metres down, where the wine was made and kept. Sixteen of them can be visited and I handle the booking.",
-          "Up at street level the painted wine jars and the chimneys of the old distilleries are still there. And there are the wineries: Altosa, with its galleries of barrels underground, and the Virgen de las Viñas cooperative, one of the largest in Spain."
+          "Up at street level the painted wine jars and the chimneys of the old distilleries are still there. And there are the wineries, some with galleries of barrels underground, and the Virgen de las Viñas cooperative, one of the largest in Spain."
         ]
       },
       {
