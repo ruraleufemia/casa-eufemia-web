@@ -756,9 +756,9 @@
     "seoDescription": "Campo de Criptana a 13 km, las cuevas de Tomelloso a un cuarto de hora, El Toboso a 30 y las Lagunas de Ruidera a 70. Dormid en el centro de todo.",
     "seoKeywords": "qué ver cerca de las Lagunas de Ruidera, dónde dormir cerca de Ruidera, casa rural cerca de El Toboso, qué ver en La Mancha, casa rural cerca de Campo de Criptana",
     "h1": "Qué ver cerca: molinos, cuevas, lagunas y el Quijote",
-    "lead": "La casa está en Arenales de San Gregorio, en mitad de todo. Estas son las cinco salidas que hacen nuestros huéspedes, con los kilómetros de verdad.",
+    "lead": "La casa está en Arenales de San Gregorio, en mitad de todo. Estas son cuatro salidas que hacen nuestros huéspedes, con los kilómetros de verdad.",
     "intro": "Casi todo lo que se viene a ver de La Mancha cabe en un círculo de setenta kilómetros, y esta casa está en el centro. Por eso funciona tan bien como campamento base: se sale por la mañana, se vuelve a comer o a bañarse en la piscina, y se sale otra vez por la tarde. No hay que hacer y deshacer maletas.",
-    "placesTitle": "Los cinco sitios",
+    "placesTitle": "Los cuatro sitios",
     "places": [
       {
         "id": "criptana",
@@ -776,15 +776,6 @@
         "body": [
           "Debajo de las casas hay más de dos mil cuevas excavadas a mano, a unos doce metros, donde se hacía y se guardaba el vino. Dieciséis se pueden visitar y de reservarlas me encargo yo.",
           "Arriba, en la calle, quedan las tinajas pintadas y las chimeneas de las antiguas destilerías. Y están las bodegas, algunas con galerías de barricas bajo tierra, y la cooperativa Virgen de las Viñas, que es una de las más grandes de España."
-        ]
-      },
-      {
-        "id": "toboso",
-        "name": "El Toboso",
-        "distance": "30 km",
-        "body": [
-          "El pueblo de Dulcinea, ya en la provincia de Toledo. La Casa de Dulcinea es un caserón de labranza del siglo XVI al que llaman La Casa de la Torrecilla, por la torre que lo remata, y la tradición dice que fue de doña Ana Martínez Zarco de Morales, la mujer en la que se piensa cuando se piensa en Dulcinea.",
-          "Lo que más impresiona no es la leyenda sino el patio: hay una de las mayores prensas de aceite de la provincia de Toledo, con una viga de más de quince metros. En la oficina de turismo está además el Museo Cervantino, con ediciones del Quijote en muchísimos idiomas, firmadas por gente ilustre de todo el mundo."
         ]
       },
       {
@@ -846,6 +837,17 @@
       }
     ],
     "sourceNote": "Datos de las lagunas, los molinos y las casas museo según las páginas oficiales de turismo de Castilla-La Mancha y de la Junta. Los kilómetros, medidos desde la puerta.",
-    "moreLabel": "Más sobre"
+    "moreLabel": "Más sobre",
+    "placesHidden": [
+      {
+        "id": "toboso",
+        "name": "El Toboso",
+        "distance": "30 km",
+        "body": [
+          "El pueblo de Dulcinea, ya en la provincia de Toledo. La Casa de Dulcinea es un caserón de labranza del siglo XVI al que llaman La Casa de la Torrecilla, por la torre que lo remata, y la tradición dice que fue de doña Ana Martínez Zarco de Morales, la mujer en la que se piensa cuando se piensa en Dulcinea.",
+          "Lo que más impresiona no es la leyenda sino el patio: hay una de las mayores prensas de aceite de la provincia de Toledo, con una viga de más de quince metros. En la oficina de turismo está además el Museo Cervantino, con ediciones del Quijote en muchísimos idiomas, firmadas por gente ilustre de todo el mundo."
+        ]
+      }
+    ]
   }
 }

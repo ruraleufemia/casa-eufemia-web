@@ -756,9 +756,9 @@
     "seoDescription": "Campo de Criptana 13 km away, the Tomelloso caves a quarter of an hour, El Toboso 30 and the Ruidera lakes 70. Sleep in the middle of it all.",
     "seoKeywords": "where to stay near Lagunas de Ruidera, what to see in La Mancha, rural house near El Toboso, Campo de Criptana windmills, Don Quixote route",
     "h1": "What to see nearby: windmills, caves, lakes and Don Quixote",
-    "lead": "The house is in Arenales de San Gregorio, in the middle of everything. These are the five trips our guests make, with the real distances.",
+    "lead": "The house is in Arenales de San Gregorio, in the middle of everything. These are four trips our guests make, with the real distances.",
     "intro": "Almost everything people come to La Mancha for fits inside a seventy-kilometre circle, and this house sits at the centre of it. That is what makes it work as a base: out in the morning, back for lunch or a swim, out again in the afternoon. No packing and unpacking.",
-    "placesTitle": "The five places",
+    "placesTitle": "The four places",
     "places": [
       {
         "id": "criptana",
@@ -776,15 +776,6 @@
         "body": [
           "Beneath the houses there are more than two thousand caves cut by hand, some twelve metres down, where the wine was made and kept. Sixteen of them can be visited and I handle the booking.",
           "Up at street level the painted wine jars and the chimneys of the old distilleries are still there. And there are the wineries, some with galleries of barrels underground, and the Virgen de las Viñas cooperative, one of the largest in Spain."
-        ]
-      },
-      {
-        "id": "toboso",
-        "name": "El Toboso",
-        "distance": "30 km",
-        "body": [
-          "Dulcinea's village, just over the line into Toledo province. The Casa de Dulcinea is a sixteenth-century farming mansion known as La Casa de la Torrecilla, for the tower that crowns it, and tradition holds that it belonged to doña Ana Martínez Zarco de Morales, the woman people think of when they think of Dulcinea.",
-          "What stays with you is not the legend but the courtyard: it holds one of the largest olive presses in the province of Toledo, with a beam over fifteen metres long. The tourist office also houses the Museo Cervantino, with editions of Don Quixote in a great many languages, signed by well-known figures from all over the world."
         ]
       },
       {
@@ -846,6 +837,17 @@
       }
     ],
     "sourceNote": "Figures for the lakes, the windmills and the house-museums follow the official tourism pages of Castilla-La Mancha and its regional government. The distances are measured from the door.",
-    "moreLabel": "More about"
+    "moreLabel": "More about",
+    "placesHidden": [
+      {
+        "id": "toboso",
+        "name": "El Toboso",
+        "distance": "30 km",
+        "body": [
+          "Dulcinea's village, just over the line into Toledo province. The Casa de Dulcinea is a sixteenth-century farming mansion known as La Casa de la Torrecilla, for the tower that crowns it, and tradition holds that it belonged to doña Ana Martínez Zarco de Morales, the woman people think of when they think of Dulcinea.",
+          "What stays with you is not the legend but the courtyard: it holds one of the largest olive presses in the province of Toledo, with a beam over fifteen metres long. The tourist office also houses the Museo Cervantino, with editions of Don Quixote in a great many languages, signed by well-known figures from all over the world."
+        ]
+      }
+    ]
   }
 }

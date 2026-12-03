@@ -36,13 +36,6 @@ export const blogPosts: BlogPost[] = [
     image: "/fotos/cueva-de-medrano.webp"
   },
   {
-    id: 5,
-    slug: "el-toboso-casa-de-dulcinea",
-    titleKey: "posts.toboso.title",
-    excerptKey: "posts.toboso.excerpt",
-    contentKey: "posts.toboso.content"
-  },
-  {
     id: 3,
     slug: "lagunas-de-ruidera",
     titleKey: "posts.lagunasRuidera.title",
