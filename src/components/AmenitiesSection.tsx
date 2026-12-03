@@ -71,13 +71,13 @@ const AmenitiesSection = () => {
   ];
 
   return (
-    <section id="amenities" className="py-20 bg-background">
+    <section id="amenities" className="py-20 bg-primary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-light tracking-tight text-foreground mb-6">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-light tracking-tight text-primary-foreground mb-6">
             {t('amenities.title')}
           </h2>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto font-light">
+          <p className="text-base sm:text-lg text-primary-foreground/85 max-w-2xl mx-auto font-light">
             {t('amenities.subtitle')}
           </p>
         </div>
@@ -109,7 +109,7 @@ const AmenitiesSection = () => {
         <p className="mt-12 text-center text-sm font-light text-muted-foreground">
           <Link
             to={ruta("/casa-rural-con-piscina-y-barbacoa")}
-            className="text-primary underline-offset-4 hover:underline"
+            className="text-secondary underline underline-offset-4"
           >
             {t("amenities.poolBbqLink")}
           </Link>

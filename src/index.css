@@ -150,3 +150,9 @@ All colors MUST be HSL.
     }
   }
 }
+
+/* Luz cálida en las fotos reales de la casa: no cambia lo que se ve, solo el tono. */
+img[src^="/fotos/"],
+img[src^="/galeria/"] {
+  filter: brightness(1.04) contrast(1.03) saturate(1.08) sepia(0.08);
+}

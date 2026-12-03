@@ -1,16 +1,8 @@
-import { Home, Users, Bed, MapPin } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 const AboutSection = () => {
   const { t } = useTranslation();
   const imageUrl = t("about.welcomeImage");
-
-  const features = [
-    { icon: Home, title: "290m²", description: t("about.space") },
-    { icon: Users, title: t("about.capacity"), description: t("about.maxCapacity") },
-    { icon: Bed, title: t("about.bedrooms"), description: t("about.comfortableBedrooms") },
-    { icon: MapPin, title: t("about.location"), description: t("about.inTheHeart") },
-  ];
 
   return (
     <section id="about" className="py-20 bg-background">
@@ -19,7 +11,7 @@ const AboutSection = () => {
           {t("about.title")}
         </h2>
 
-        <div className="grid lg:grid-cols-2 items-center gap-10 lg:gap-16 mb-16">
+        <div className="grid lg:grid-cols-2 items-center gap-10 lg:gap-16 ">
           <div className="order-last lg:order-first animate-fade-in">
             <h3 className="text-2xl sm:text-3xl lg:text-4xl font-display font-light tracking-tight text-foreground mb-7">
               {t("about.welcomeHeading")}
@@ -45,22 +37,6 @@ const AboutSection = () => {
             />
             <figcaption className="px-5 py-3 text-sm text-muted-foreground">{t("about.welcomeImageCaption")}</figcaption>
           </figure>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {features.map((feature, index) => (
-            <div
-              key={feature.title}
-              className="text-center group hover:transform hover:scale-105 transition-all duration-300 animate-fade-in"
-              style={{ animationDelay: `${index * 100}ms` }}
-            >
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/5 text-primary mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300">
-                <feature.icon size={24} strokeWidth={1.5} />
-              </div>
-              <h3 className="text-xl font-display font-light text-foreground mb-2">{feature.title}</h3>
-              <p className="text-sm text-muted-foreground font-light">{feature.description}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

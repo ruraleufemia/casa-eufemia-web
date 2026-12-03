@@ -6,7 +6,7 @@ import {
   Instagram,
   Mail,
   MapPin,
-  MessageCircle,
+  
   Phone,
   Star,
 } from "lucide-react";
@@ -17,9 +17,6 @@ import { nearbyTowns } from "@/data/nearbyTowns";
 
 const GOOGLE_MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Casa+Rural+Eufemia,+Calle+Juan+Jos%C3%A9+Jim%C3%A9nez+4,+13619+Arenales+de+San+Gregorio,+Ciudad+Real,+Espa%C3%B1a";
-const WHATSAPP_URL =
-  "https://wa.me/34638014458?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20en%20Casa%20Rural%20Eufemia.";
-
 const Footer = () => {
   const { t, i18n } = useTranslation();
   const copy = i18n.language?.startsWith("en")
@@ -28,7 +25,6 @@ const Footer = () => {
         description: "A pet-friendly rural house for up to 8 guests with a private pool, garden, barbecue and two bathrooms.",
         locationText: "A peaceful getaway near Tomelloso, Campo de Criptana and the Lagunas de Ruidera.",
         explore: "Explore the house",
-        whatsapp: "Book on WhatsApp",
         availability: "View pricing",
       }
     : {
@@ -36,7 +32,6 @@ const Footer = () => {
         description: "Una casa rural pet friendly para hasta 8 personas con piscina privada, jardín, barbacoa y dos baños.",
         locationText: "Una escapada tranquila cerca de Tomelloso, Campo de Criptana y las Lagunas de Ruidera.",
         explore: "Explora la casa",
-        whatsapp: "Reservar por WhatsApp",
         availability: "Ver precios",
       };
 
@@ -74,7 +69,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="overflow-hidden bg-foreground text-background">
+    <footer className="overflow-hidden bg-primary text-background">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
@@ -100,18 +95,9 @@ const Footer = () => {
               {copy.locationText}
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-              >
-                <MessageCircle className="h-4 w-4" />
-                {copy.whatsapp}
-              </a>
               <Link
                 to={ruta("/pricing")}
-                className="inline-flex items-center gap-2 rounded-full border border-background/25 px-5 py-3 text-sm font-medium text-background transition-colors hover:border-background/50 hover:bg-background/10"
+                className="inline-flex items-center gap-2 rounded-full border border-secondary px-5 py-3 text-sm font-medium text-background transition-colors hover:border-background/50 hover:bg-background/10"
               >
                 <CalendarCheck2 className="h-4 w-4" />
                 {copy.availability}
@@ -131,7 +117,7 @@ const Footer = () => {
                       to={to}
                       className="group inline-flex items-center gap-2 text-sm text-background/75 transition-colors hover:text-background"
                     >
-                      {Icon && <Icon className="h-4 w-4 text-primary" />}
+                      {Icon && <Icon className="h-4 w-4 text-secondary" />}
                       <span>{label}</span>
                       <ArrowUpRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
                     </Link>
@@ -169,14 +155,14 @@ const Footer = () => {
                 href="mailto:ruraleufemia@gmail.com"
                 className="flex items-center gap-3 text-background/75 transition-colors hover:text-background"
               >
-                <Mail className="h-[18px] w-[18px] shrink-0 text-primary" />
+                <Mail className="h-[18px] w-[18px] shrink-0 text-secondary" />
                 <span>ruraleufemia@gmail.com</span>
               </a>
               <a
                 href="tel:+34638014458"
                 className="flex items-center gap-3 text-background/75 transition-colors hover:text-background"
               >
-                <Phone className="h-[18px] w-[18px] shrink-0 text-primary" />
+                <Phone className="h-[18px] w-[18px] shrink-0 text-secondary" />
                 <span>+34 638 014 458</span>
               </a>
               <a
@@ -185,7 +171,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="flex items-start gap-3 text-background/75 transition-colors hover:text-background"
               >
-                <MapPin className="mt-0.5 h-[18px] w-[18px] shrink-0 text-primary" />
+                <MapPin className="mt-0.5 h-[18px] w-[18px] shrink-0 text-secondary" />
                 <span>{t("pricing.address")}</span>
               </a>
             </div>
@@ -221,7 +207,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-background/75 transition-colors hover:text-background"
             >
-              <Star className="h-[18px] w-[18px] fill-primary text-primary" />
+              <Star className="h-[18px] w-[18px] fill-primary text-secondary" />
               <span>{t("footer.reviewUs")}</span>
             </a>
           </div>

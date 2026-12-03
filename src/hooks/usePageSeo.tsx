@@ -9,8 +9,8 @@ type SeoDefaults = Record<SeoPage, SeoValues>;
 const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
   es: {
     home: {
-      title: "Casa rural con piscina privada para 8",
-      description: "Casa entera para 8 con piscina privada, jardín y barbacoa, a dos horas de Madrid. En Arenales de San Gregorio, a 13 km de los molinos de Campo de Criptana.",
+      title: "Casa rural para 8 con piscina y barbacoa",
+      description: "Casa rural familiar para 8 con piscina privada y barbacoa, a dos horas de Madrid. En Arenales de San Gregorio, a 13 km de los molinos de Campo de Criptana.",
       keywords: "casa rural eufemia, casa rural cerca de Madrid con piscina, escapada rural desde Madrid, casa rural a dos horas de Madrid, casa rural cerca de Campo de Criptana, casa rural cerca de Tomelloso, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural pet friendly, casa rural con dos baños, casa rural con baño exterior, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa",
     },
     gallery: {

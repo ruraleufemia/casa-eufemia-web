@@ -7,7 +7,7 @@
   },
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
-    "title": "Casa rural con piscina privada y barbacoa, a 13 km de Campo de Criptana",
+    "title": "Casa rural familiar para 8 personas con piscina y barbacoa, a 13 km de Campo de Criptana",
     "lead": "Soy Silvia y alquilo entera la casa de mi abuela Eufemia, en Arenales de San Gregorio. Tres dormitorios, hasta ocho personas, patio manchego, horno de leña y una piscina que no vais a compartir con nadie. Desde Madrid, poco más de dos horas en coche.",
     "ctaAvailability": "Ver fechas libres",
     "ctaGallery": "Ver la casa",
@@ -20,7 +20,7 @@
     "welcomeHeading": "La casa de mi abuela, para que la disfrutéis vosotros",
     "welcomeP1": "Esta casa era de mi abuela Eufemia, y aquí pasé todos los veranos de mi infancia. Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
     "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa con horno de leña y la piscina.",
-    "welcomeP3": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche, y a un cuarto de hora de Tomelloso. Escríbeme por WhatsApp y te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
+    "welcomeP3": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche, y a un cuarto de hora de Tomelloso. Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
     "welcomeSignoff": "Casa Eufemia. Donde nacen los recuerdos.",
     "welcomeImage": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
     "welcomeImageAlt": "Silvia, anfitriona de Casa Rural Eufemia, con su perra Maya en el patio de la casa",
@@ -284,7 +284,7 @@
       "intro": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche. Es una buena base si quieres ver los molinos y volver a dormir a una casa entera, con piscina privada, barbacoa y sitio para aparcar en la puerta. Sin vecinos de pared, sin pasillos de hotel: la casa es toda para tu grupo.",
       "whyTitle": "Por qué alojarte aquí y no en el casco urbano",
       "bullets": [
-        "Casa completa para tu grupo: 290 m² en una sola planta, 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa completa para tu grupo: 130 m² de casa en una sola planta, 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de uso exclusivo, jardín y patio con mesas de piedra.",
         "Barbacoa y horno de leña en un porche cubierto, para comer al aire libre.",
         "Aparcamiento gratis en la misma puerta, sin buscar sitio al volver de los molinos.",
@@ -301,7 +301,7 @@
         },
         {
           "question": "¿Se alquila la casa entera o por habitaciones?",
-          "answer": "Siempre la casa entera. Son 290 m² en una planta, con 3 dormitorios y 2 baños, para un solo grupo de hasta 8 personas."
+          "answer": "Siempre la casa entera. Son 130 m² de casa en una planta, con 3 dormitorios y 2 baños, para un solo grupo de hasta 8 personas."
         },
         {
           "question": "¿Puedo ir con mi perro?",
@@ -327,7 +327,7 @@
       "intro": "Arenales de San Gregorio está a 15-20 minutos en coche de Tomelloso, así que puedes pasar el día de bodegas y cuevas y volver a una casa entera, tranquila, con piscina privada y sitio para aparcar. Si venís en grupo, cabéis los ocho sin apreturas y con dos baños.",
       "whyTitle": "Por qué os va a encajar",
       "bullets": [
-        "Casa completa para un solo grupo: 290 m² en una planta, 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa completa para un solo grupo: 130 m² de casa en una planta, 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada, jardín y patio manchego con mesas de piedra.",
         "Barbacoa y horno de leña bajo porche, que es donde se acaban haciendo las sobremesas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
@@ -370,7 +370,7 @@
       "intro": "Socuéllamos está a 25 km de la casa, un cuarto de hora largo de carretera llana. Da para un buen plan de medio día: el museo del vino por la mañana y una bodega después de comer, y de vuelta aquí para la piscina.",
       "whyTitle": "Por qué os va a encajar",
       "bullets": [
-        "Casa completa para un solo grupo: 290 m² en una planta, 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa completa para un solo grupo: 130 m² de casa en una planta, 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de cloración salina, que no pica en los ojos ni reseca la piel.",
         "Barbacoa y horno de leña bajo porche, para las sobremesas largas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
@@ -517,7 +517,7 @@
     },
     "surface": {
       "value": "290 m²",
-      "label": "en una sola planta"
+      "label": "en total, con piscina y jardín"
     },
     "pool": {
       "value": "Piscina",
@@ -539,14 +539,14 @@
   "direct": {
     "eyebrow": "Reserva directa conmigo",
     "priceFrom": "La casa entera para 8",
-    "priceUnit": "con piscina privada y barbacoa. Escríbeme y te digo el precio y si está libre.",
+    "priceUnit": "con piscina privada y barbacoa. Mira las fechas libres y reserva directamente conmigo.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Tu mascota, sin suplemento",
       "experience": "Experiencia manchega gratis desde 5 noches"
     },
     "note": "Sin comisión de portales: reservas conmigo y lo que te ahorras se queda en tu viaje.",
-    "cta": "Escríbeme por WhatsApp",
+    "cta": "Ver fechas libres",
     "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia."
   },
   "madrid": {
