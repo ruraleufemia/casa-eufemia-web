@@ -38,7 +38,7 @@ const FaqSection = () => {
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
-            answer: "Yes, by prior arrangement. If you book directly with me, one pet is free. Please let me know before booking; I only accept dogs that are not aggressive.",
+            answer: "Yes, by prior arrangement. If you book directly with me, one pet is free.",
           },
           {
             question: "What can I visit near Arenales de San Gregorio?",
@@ -77,7 +77,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
-            answer: "Sí, bajo petición. Si reservas directamente conmigo, una mascota es gratis. Avísame antes de reservar; solo admito perros no agresivos.",
+            answer: "Sí, bajo petición. Si reservas directamente conmigo, una mascota es gratis.",
           },
           {
             question: "¿Qué se puede visitar cerca de Arenales de San Gregorio?",

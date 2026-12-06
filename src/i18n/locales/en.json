@@ -307,7 +307,7 @@
         },
         {
           "question": "Can I bring my dog?",
-          "answer": "Yes, by prior arrangement: one pet free if you book directly with me. Let me know before booking; I only accept dogs that are not aggressive."
+          "answer": "Yes, by prior arrangement: one pet free if you book directly with me."
         },
         {
           "question": "What is the minimum stay?",
@@ -463,14 +463,14 @@
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
     "seoTitle": "Dog-friendly holiday home in La Mancha",
-    "seoDescription": "Whole house with an enclosed courtyard and garden where your dog stays free if you book directly: one pet, by prior arrangement. Up to 8 guests, private pool, in La Mancha.",
+    "seoDescription": "Whole house with an enclosed courtyard and garden where your pet stays free if you book directly: one pet, by prior arrangement. Up to 8 guests, private pool, in La Mancha.",
     "seoKeywords": "dog friendly country house Spain, pet friendly rural house Ciudad Real, rural house with dogs La Mancha, pet friendly accommodation Campo de Criptana",
     "h1": "A country house that welcomes dogs, with an enclosed courtyard and garden",
-    "lead": "Maya lives here, so I know what it is to look for somewhere with a dog. Book directly with me and one pet is free.",
+    "lead": "Maya lives here, so I know what it is to look for somewhere with a pet. Book directly with me and one pet is free.",
     "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they charge per night, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
     "rulesTitle": "How it works, no small print",
     "bullets": [
-      "One pet free if you book directly with me, by prior arrangement and letting me know before booking.",
+      "One pet free if you book directly with me, by prior arrangement.",
       "The courtyard and garden are enclosed, so your dog can be off the lead without escaping.",
       "The whole house is yours: no crossing paths with other guests or other animals.",
       "Everything is on one floor, no stairs, which older dogs appreciate.",
@@ -483,11 +483,11 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "Nothing, if you book directly with me: one pet is free, by prior arrangement. Let me know before booking. I only accept dogs that are not aggressive."
+        "answer": "Nothing, if you book directly with me: one pet is free, by prior arrangement."
       },
       {
         "question": "Is there a size or number limit?",
-        "answer": "One dog per booking. On size I have no fixed rule: message me on WhatsApp and tell me about yours. I only accept dogs that are not aggressive."
+        "answer": "One pet per booking, free and by prior arrangement. On size I have no fixed rule: message me on WhatsApp and tell me about yours."
       },
       {
         "question": "Can the dog be off the lead?",

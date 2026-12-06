@@ -307,7 +307,7 @@
         },
         {
           "question": "¿Puedo ir con mi perro?",
-          "answer": "Sí, bajo petición: una mascota gratis si reservas directamente conmigo. Avísame antes de reservar; solo admito perros no agresivos."
+          "answer": "Sí, bajo petición: una mascota gratis si reservas directamente conmigo."
         },
         {
           "question": "¿Cuál es la estancia mínima?",
@@ -463,14 +463,14 @@
   "dogs": {
     "breadcrumb": "Casa rural que admite perros",
     "seoTitle": "Casa rural que admite perros en Ciudad Real",
-    "seoDescription": "Casa entera con patio y jardín cerrados donde tu perro entra gratis si reservas directamente: una mascota, bajo petición. Hasta 8 personas, piscina privada, en La Mancha.",
+    "seoDescription": "Casa entera con patio y jardín cerrados donde tu mascota entra gratis si reservas directamente: una mascota, bajo petición. Hasta 8 personas, piscina privada, en La Mancha.",
     "seoKeywords": "casa rural que admite perros, casa rural pet friendly Ciudad Real, casa rural con perros La Mancha, alojamiento que admite mascotas Campo de Criptana, casa rural perros Tomelloso",
     "h1": "Casa rural que admite perros, con patio y jardín cerrados",
-    "lead": "Aquí vive Maya, así que sé lo que es buscar sitio con perro. Si reservas directamente conmigo, una mascota es gratis.",
+    "lead": "Aquí vive Maya, así que sé lo que es buscar sitio con mascota. Si reservas directamente conmigo, una mascota es gratis.",
     "intro": "Buscar casa rural con perro suele ser un lío: o no los admiten, o te cobran un suplemento por noche, o te dicen que sí y luego resulta que el animal no puede pasar de la puerta. Aquí no. Maya es mi perra y esta es su casa también, así que está pensada para que vengáis los dos tranquilos.",
     "rulesTitle": "Cómo funciona, sin letra pequeña",
     "bullets": [
-      "Una mascota gratis si reservas directamente conmigo, bajo petición y avisando antes de reservar.",
+      "Una mascota gratis si reservas directamente conmigo, bajo petición.",
       "El patio y el jardín están cerrados, así que puede andar suelto sin que se escape.",
       "La casa entera es vuestra: no se cruza con otros huéspedes ni con otros animales.",
       "Todo está en una planta, sin escaleras, que para perros mayores se agradece.",
@@ -483,11 +483,11 @@
     "faqs": [
       {
         "question": "¿Cuánto cuesta traer al perro?",
-        "answer": "Nada, si reservas directamente conmigo: una mascota es gratis, bajo petición. Avísame antes de reservar. Solo admito perros no agresivos."
+        "answer": "Nada, si reservas directamente conmigo: una mascota es gratis, bajo petición."
       },
       {
         "question": "¿Hay límite de tamaño o de número de perros?",
-        "answer": "Admito un perro por reserva. De tamaño no tengo norma fija: escríbeme por WhatsApp y cuéntame cómo es el tuyo. Solo admito perros no agresivos."
+        "answer": "Se admite una mascota por reserva, gratis y bajo petición. De tamaño no tengo norma fija: escríbeme por WhatsApp y cuéntame cómo es."
       },
       {
         "question": "¿Puede andar suelto?",
