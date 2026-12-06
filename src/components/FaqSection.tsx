@@ -48,6 +48,10 @@ const FaqSection = () => {
             question: "How can I check availability and prices?",
             answer: "You can check availability and prices on the pricing page, via WhatsApp or by sending a booking request through the website contact form.",
           },
+          {
+            question: "Can I cancel my booking?",
+            answer: "Yes. If you book directly with me, cancellation is free up to 14 days before your arrival.",
+          },
         ],
       }
     : {
@@ -86,6 +90,10 @@ const FaqSection = () => {
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
             answer: "Puedes consultar disponibilidad y precio desde la página de precios, por WhatsApp o enviando una solicitud de reserva desde el formulario de contacto de la web.",
+          },
+          {
+            question: "¿Puedo cancelar la reserva?",
+            answer: "Sí. Si reservas directamente conmigo, la cancelación es gratuita hasta 14 días antes de la llegada.",
           },
         ],
       };
