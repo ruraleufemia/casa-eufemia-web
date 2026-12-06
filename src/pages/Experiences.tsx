@@ -372,7 +372,7 @@ const Experiences = () => {
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     {copy.cta}
                   </a>
-                  <Link to={ruta("/pricing")}>
+                  <Link to={`${ruta("/pricing")}#disponibilidad`}>
                     <Button variant="outline" className="font-light">
                       {t("nearby.checkAvailability")}
                     </Button>

@@ -138,12 +138,13 @@
   },
   "pricing": {
     "title": "Rates and Pricing",
-    "subtitle": "Check price and availability via WhatsApp",
+    "subtitle": "The whole house for 8 guests from €25 per person a night, depending on the season.",
     "directBookingNote": "We improve prices and conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
     "locationTitle": "Location",
-    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real"
+    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
+    "ctaDates": "See free dates"
   },
   "notFound": {
     "title": "404",
@@ -160,7 +161,11 @@
   "blogPost": {
     "backToExperiences": "Back to experiences",
     "moreExperiences": "More Experiences",
-    "imageAlt": "Image"
+    "imageAlt": "Image",
+    "sleepTitle": "Where to stay to see all this?",
+    "sleepText": "Casa Rural Eufemia is a whole house for 8 guests, with a private pool, in Arenales de San Gregorio, in the heart of La Mancha. From €25 per person a night, depending on the season, when you book direct with me.",
+    "seePricing": "See price and availability",
+    "seeSights": "What to see near the house"
   },
   "localSeo": {
     "eyebrow": "Getaways in La Mancha",
@@ -280,7 +285,7 @@
     "campoDeCriptana": {
       "breadcrumb": "Country house near Campo de Criptana",
       "seoTitle": "Country house near Campo de Criptana with pool",
-      "seoDescription": "Whole house for 8 guests with a private pool, 13 km from the Campo de Criptana windmills. Garden, barbecue, two bathrooms and pets by prior arrangement.",
+      "seoDescription": "Whole house for 8 with a private pool 13 km from the Campo de Criptana windmills, under ten minutes. From €25 per person a night, book direct.",
       "seoKeywords": "country house near Campo de Criptana, accommodation Campo de Criptana, windmills rural house, rural house private pool Ciudad Real, rural house for 8 people La Mancha",
       "h1": "Country house near Campo de Criptana, with pool and barbecue",
       "lead": "13 km from Don Quixote's windmills. Whole house for 8 guests with a private pool, in Arenales de San Gregorio.",
@@ -323,7 +328,7 @@
     "tomelloso": {
       "breadcrumb": "Country house near Tomelloso",
       "seoTitle": "Country house near Tomelloso with private pool",
-      "seoDescription": "Whole house for 8 guests with a private pool, 15-20 minutes from Tomelloso. Wineries, caves and La Mancha food. Pets by arrangement.",
+      "seoDescription": "Whole house for 8 with a private pool a quarter of an hour from Tomelloso: wineries, caves and La Mancha food. From €25 per person a night, book direct.",
       "seoKeywords": "country house near Tomelloso, accommodation Tomelloso, wine tourism Tomelloso, rural house wineries La Mancha, rural house private pool Ciudad Real, rural house for 8 people",
       "h1": "Country house near Tomelloso, for a wine and table escape",
       "lead": "15-20 minutes from Tomelloso. Whole house for 8 guests, with a private pool and barbecue, in Arenales de San Gregorio.",
@@ -410,7 +415,7 @@
   "poolBbq": {
     "breadcrumb": "Country house with pool and barbecue",
     "seoTitle": "Country house with pool and barbecue in Ciudad Real",
-    "seoDescription": "Whole house with a private pool, barbecue and wood oven under a covered porch. Up to 8 guests, in La Mancha. Courtyard, garden and equipped kitchen.",
+    "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven, from €25 per person a night. Book direct, no portal commission.",
     "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool",
     "h1": "Country house with a private pool and barbecue, for eating outdoors all day",
     "lead": "The pool is for your group alone and the barbecue sits under a covered porch, so it works whether it rains or the sun beats down. In Arenales de San Gregorio, in the heart of La Mancha.",
@@ -545,9 +550,8 @@
   },
   "direct": {
     "eyebrow": "Book direct",
-    "priceFrom": "From €180 a night",
-    "pricePerPerson": "From about €22 per person per night with 8",
-    "priceUnit": "the whole house, no booking-site commission.",
+    "priceFrom": "From €25 per person a night",
+    "priceUnit": "with 8 guests, depending on the season. The whole house, no booking-site commission.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
       "pets": "Your pet, free if you book direct",

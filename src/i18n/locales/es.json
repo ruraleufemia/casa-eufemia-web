@@ -138,12 +138,13 @@
   },
   "pricing": {
     "title": "Tarifas y Precios",
-    "subtitle": "Consulta precio y disponibilidad a través de WhatsApp",
+    "subtitle": "La casa entera para 8 personas desde 25 € por persona y noche, según temporada.",
     "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
     "whatsappCta": "Consultar por WhatsApp",
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
     "locationTitle": "Ubicación",
-    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real"
+    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
+    "ctaDates": "Ver fechas libres"
   },
   "notFound": {
     "title": "404",
@@ -160,7 +161,11 @@
   "blogPost": {
     "backToExperiences": "Volver a experiencias",
     "moreExperiences": "Más Experiencias",
-    "imageAlt": "Imagen"
+    "imageAlt": "Imagen",
+    "sleepTitle": "¿Dónde dormir para ver todo esto?",
+    "sleepText": "Casa Rural Eufemia es una casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio, en el centro de La Mancha. Desde 25 € por persona y noche, según temporada, reservando directamente conmigo.",
+    "seePricing": "Ver precio y disponibilidad",
+    "seeSights": "Qué ver cerca de la casa"
   },
   "localSeo": {
     "eyebrow": "Escapadas en La Mancha",
@@ -280,7 +285,7 @@
     "campoDeCriptana": {
       "breadcrumb": "Casa rural cerca de Campo de Criptana",
       "seoTitle": "Casa rural cerca de Campo de Criptana con piscina",
-      "seoDescription": "Casa entera para 8 personas con piscina privada a 13 km de los molinos de Campo de Criptana. Jardín, barbacoa, dos baños y mascotas bajo consulta.",
+      "seoDescription": "Casa entera para 8 con piscina privada a 13 km de los molinos de Campo de Criptana, menos de diez minutos. Desde 25 € por persona y noche, reserva directa.",
       "seoKeywords": "casa rural cerca de Campo de Criptana, alojamiento Campo de Criptana, casa rural molinos de viento, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha",
       "h1": "Casa rural cerca de Campo de Criptana, con piscina y barbacoa",
       "lead": "A 13 km de los molinos, menos de diez minutos de Don Quijote. Casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio.",
@@ -323,7 +328,7 @@
     "tomelloso": {
       "breadcrumb": "Casa rural cerca de Tomelloso",
       "seoTitle": "Casa rural cerca de Tomelloso con piscina privada",
-      "seoDescription": "Casa entera para 8 personas con piscina privada a 15-20 minutos de Tomelloso. Bodegas, cuevas y gastronomía manchega. Mascotas bajo consulta.",
+      "seoDescription": "Casa entera para 8 con piscina privada a un cuarto de hora de Tomelloso: bodegas, cuevas y cocina manchega. Desde 25 € por persona y noche, reserva directa.",
       "seoKeywords": "casa rural cerca de Tomelloso, alojamiento Tomelloso, enoturismo Tomelloso, casa rural bodegas La Mancha, casa rural con piscina Ciudad Real, casa rural para 8 personas",
       "h1": "Casa rural cerca de Tomelloso, para una escapada de vino y mesa",
       "lead": "A 15-20 minutos de Tomelloso. Casa entera para 8 personas, con piscina privada y barbacoa, en Arenales de San Gregorio.",
@@ -410,7 +415,7 @@
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
     "seoTitle": "Casa rural con piscina y barbacoa en Ciudad Real",
-    "seoDescription": "Casa entera con piscina privada, barbacoa y horno de leña en un porche cubierto. Hasta 8 personas, en La Mancha. Patio, jardín y cocina equipada.",
+    "seoDescription": "Casa entera para 8 con piscina privada de cloración salina, barbacoa y horno de leña, desde 25 € por persona y noche. Reserva directa, sin comisiones.",
     "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina",
     "h1": "Casa rural con piscina privada y barbacoa, para comer fuera todo el día",
     "lead": "La piscina es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
@@ -545,9 +550,8 @@
   },
   "direct": {
     "eyebrow": "Reserva directa",
-    "priceFrom": "Desde 180 € la noche",
-    "pricePerPerson": "Desde unos 22 € por persona y noche con 8",
-    "priceUnit": "la casa entera, sin comisión de portales.",
+    "priceFrom": "Desde 25 € por persona y noche",
+    "priceUnit": "con 8 personas, según temporada. La casa entera, sin comisión de portales.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Tu mascota, gratis si reservas directo",

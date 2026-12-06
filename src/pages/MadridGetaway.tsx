@@ -202,7 +202,7 @@ const MadridGetaway = () => {
                   <WhatsAppIcon className="h-5 w-5" />
                   {t("whatsapp.long")}
                 </a>
-                <Link to={ruta("/pricing")}>
+                <Link to={`${ruta("/pricing")}#disponibilidad`}>
                   <Button className="font-light">{t("nearby.checkAvailability")}</Button>
                 </Link>
                 <Link to={ruta("/gallery")}>

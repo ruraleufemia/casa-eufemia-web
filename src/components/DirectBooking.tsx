@@ -12,7 +12,7 @@ type CompareRow = { label: string; portals: string; direct: string };
  * serias, y la comparativa con los portales. Un solo botón, al calendario:
  * WhatsApp ya está en el botón flotante y no se repite.
  */
-const DirectBooking = () => {
+const DirectBooking = ({ showCta = true }: { showCta?: boolean }) => {
   const { t } = useTranslation();
   const ruta = useLocalePath();
   const rows = t("direct.compare.rows", { returnObjects: true }) as CompareRow[];
@@ -33,9 +33,6 @@ const DirectBooking = () => {
               <span className="text-base font-light text-primary-foreground/85 sm:text-lg">
                 {t("direct.priceUnit")}
               </span>
-            </p>
-            <p className="mt-2 text-base text-primary-foreground/90 sm:text-lg">
-              {t("direct.pricePerPerson")}
             </p>
             <div className="mt-7 max-w-3xl overflow-hidden rounded-lg border border-primary-foreground/25">
               <div className="hidden grid-cols-3 bg-primary-foreground/10 text-sm uppercase tracking-wider sm:grid">
@@ -71,14 +68,16 @@ const DirectBooking = () => {
             </div>
           </div>
 
-          <div className="flex flex-col gap-3 lg:items-stretch">
-            <Link
-              className="inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/85"
-              to={ruta("/pricing")}
-            >
-              {t("direct.cta")}
-            </Link>
-          </div>
+          {showCta && (
+            <div className="flex flex-col gap-3 lg:items-stretch">
+              <Link
+                className="inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/85"
+                to={`${ruta("/pricing")}#disponibilidad`}
+              >
+                {t("direct.cta")}
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

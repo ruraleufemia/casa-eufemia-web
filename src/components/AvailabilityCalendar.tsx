@@ -113,7 +113,7 @@ const AvailabilityCalendar = () => {
   };
 
   return (
-    <section id="disponibilidad" className="pb-20 px-4" aria-labelledby="availability-title">
+    <section id="disponibilidad" className="scroll-mt-24 pb-20 px-4" aria-labelledby="availability-title">
       <div className="max-w-5xl mx-auto rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-10">
         <div className="mx-auto mb-8 max-w-2xl text-center">
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-primary">
