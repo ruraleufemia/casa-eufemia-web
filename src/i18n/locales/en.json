@@ -144,7 +144,11 @@
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
     "locationTitle": "Location",
     "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
-    "ctaDates": "See free dates"
+    "ctaDates": "See free dates",
+    "exactTitle": "The exact price for your dates",
+    "exactText": "Choose your dates and the number of guests to see the price and whether the house is free. You can book from there too.",
+    "exactCta": "See price and book",
+    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability, one pet free on request, free cancellation up to 14 days before arrival and, from 5 nights, a free La Mancha experience."
   },
   "notFound": {
     "title": "404",

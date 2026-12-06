@@ -144,7 +144,11 @@
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
     "locationTitle": "Ubicación",
     "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
-    "ctaDates": "Ver fechas libres"
+    "ctaDates": "Ver fechas libres",
+    "exactTitle": "El precio exacto de tus fechas",
+    "exactText": "Elige las fechas y el número de personas y verás cuánto cuesta y si está libre. Desde ahí también puedes reservar.",
+    "exactCta": "Ver precio y reservar",
+    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad, una mascota gratis bajo petición, cancelación gratuita hasta 14 días antes y, desde 5 noches, una experiencia manchega de regalo."
   },
   "notFound": {
     "title": "404",
