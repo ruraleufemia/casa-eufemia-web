@@ -5,7 +5,6 @@ import { MessageCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import WhatsAppButton from "@/components/WhatsAppButton";
 import ContactForm from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { NEARBY_SIGHTS_SLUG } from "@/lib/slugs";
@@ -341,7 +340,6 @@ const NearbySights = () => {
         </main>
 
         <Footer />
-        <WhatsAppButton />
       </div>
     </>
   );

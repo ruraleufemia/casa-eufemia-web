@@ -44,6 +44,27 @@ const Pricing = () => {
         <DirectBooking showCta={false} />
         <RatesSection />
         <AvailabilityCalendar />
+        <section className="pb-14 px-4">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-8 text-center shadow-sm md:p-10">
+            <h2 className="font-display text-2xl font-light text-foreground sm:text-3xl">
+              {t('pricing.exactTitle')}
+            </h2>
+            <p className="mx-auto mt-3 max-w-2xl font-light leading-relaxed text-muted-foreground">
+              {t('pricing.exactText')}
+            </p>
+            <a
+              className="mt-6 inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
+              href="https://silvia-linares-suarez.holiduhost.com/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              {t('pricing.exactCta')}
+            </a>
+            <p className="mx-auto mt-5 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
+              {t('pricing.exactDirect')}
+            </p>
+          </div>
+        </section>
 
         {/* Location Section */}
         <section className="pb-20 px-4">

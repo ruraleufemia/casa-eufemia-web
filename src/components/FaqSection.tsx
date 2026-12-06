@@ -22,7 +22,7 @@ const FaqSection = () => {
           },
           {
             question: "How many people can stay at the rural house?",
-            answer: "The house can accommodate up to 8 people. It has three bedrooms and two bathrooms: one full indoor bathroom and an additional outdoor bathroom in the patio.",
+            answer: "The house can accommodate up to 8 people. It has three bedrooms and two bathrooms. The price is the same for 6 as for 8, because the whole house is rented: with 6 you have more room, and it is set up for 8.",
           },
           {
             question: "Does the rural house have a private pool?",
@@ -38,7 +38,7 @@ const FaqSection = () => {
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
-            answer: "Yes. Pets are accepted by prior arrangement. An additional supplement may apply, so please let us know before booking.",
+            answer: "Yes, by prior arrangement. If you book directly with me, one pet is free.",
           },
           {
             question: "What can I visit near Arenales de San Gregorio?",
@@ -47,6 +47,10 @@ const FaqSection = () => {
           {
             question: "How can I check availability and prices?",
             answer: "You can check availability and prices on the pricing page, via WhatsApp or by sending a booking request through the website contact form.",
+          },
+          {
+            question: "Can I cancel my booking?",
+            answer: "Yes. If you book directly with me, cancellation is free up to 14 days before your arrival.",
           },
         ],
       }
@@ -61,7 +65,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Para cuántas personas es la casa rural?",
-            answer: "La casa tiene capacidad para hasta 8 personas. Dispone de tres dormitorios y dos baños: uno completo interior y otro baño exterior en el patio.",
+            answer: "La casa tiene capacidad para hasta 8 personas. Tiene tres dormitorios y dos baños. El precio es el mismo para 6 que para 8, porque se alquila la casa entera: con 6 estáis más cómodos, y está preparada para 8.",
           },
           {
             question: "¿La casa rural tiene piscina privada?",
@@ -77,7 +81,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
-            answer: "Sí. Se aceptan mascotas bajo consulta previa. Puede aplicarse un suplemento adicional, por lo que conviene indicarlo antes de reservar.",
+            answer: "Sí, bajo petición. Si reservas directamente conmigo, una mascota es gratis.",
           },
           {
             question: "¿Qué se puede visitar cerca de Arenales de San Gregorio?",
@@ -86,6 +90,10 @@ const FaqSection = () => {
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
             answer: "Puedes consultar disponibilidad y precio desde la página de precios, por WhatsApp o enviando una solicitud de reserva desde el formulario de contacto de la web.",
+          },
+          {
+            question: "¿Puedo cancelar la reserva?",
+            answer: "Sí. Si reservas directamente conmigo, la cancelación es gratuita hasta 14 días antes de la llegada.",
           },
         ],
       };

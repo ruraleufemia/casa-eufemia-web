@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { HelmetProvider, type HelmetServerState } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 import ScrollToTop from "@/components/ScrollToTop";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { langOf } from "@/lib/locales";
 import Index from "./pages/Index";
 import Gallery from "./pages/Gallery";
@@ -18,12 +19,14 @@ import NearbyTown from "./pages/NearbyTown";
 import PoolAndBarbecue from "./pages/PoolAndBarbecue";
 import DogFriendly from "./pages/DogFriendly";
 import MadridGetaway from "./pages/MadridGetaway";
+import CentroEspana from "./pages/CentroEspana";
 import Experiences from "./pages/Experiences";
 import NearbySights from "./pages/NearbySights";
 import {
   DOGS_SLUG,
   EXPERIENCES_SLUG,
   MADRID_SLUG,
+  CENTRO_SLUG,
   NEARBY_SIGHTS_SLUG,
   POOL_BBQ_SLUG,
 } from "@/lib/slugs";
@@ -73,6 +76,7 @@ export const AppRoutes = () => {
         <Route path={`/${POOL_BBQ_SLUG}`} element={<PoolAndBarbecue />} />
         <Route path={`/${DOGS_SLUG}`} element={<DogFriendly />} />
         <Route path={`/${MADRID_SLUG}`} element={<MadridGetaway />} />
+        <Route path={`/${CENTRO_SLUG}`} element={<CentroEspana />} />
         <Route path={`/${EXPERIENCES_SLUG}`} element={<Experiences />} />
         <Route path={`/${NEARBY_SIGHTS_SLUG}`} element={<NearbySights />} />
         {nearbyTowns.map((town) => (
@@ -88,6 +92,7 @@ export const AppRoutes = () => {
         <Route path="/en/rural-house-with-pool-and-barbecue" element={<PoolAndBarbecue />} />
         <Route path="/en/dog-friendly-rural-house" element={<DogFriendly />} />
         <Route path="/en/rural-getaway-from-madrid" element={<MadridGetaway />} />
+        <Route path="/en/rural-house-centre-of-spain" element={<CentroEspana />} />
         <Route path="/en/la-mancha-experiences" element={<Experiences />} />
         <Route path="/en/what-to-see-nearby" element={<NearbySights />} />
         {nearbyTowns.map((town) => (
@@ -101,6 +106,7 @@ export const AppRoutes = () => {
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <WhatsAppButton />
     </Suspense>
   );
 };

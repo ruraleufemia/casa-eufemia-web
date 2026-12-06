@@ -8,7 +8,7 @@
   "hero": {
     "scrollDown": "Scroll down",
     "title": "Family country house for 8 with pool and barbecue, 13 km from Campo de Criptana",
-    "lead": "I'm Silvia, and I rent out my grandmother Eufemia's house in Arenales de San Gregorio, all of it just for you. Three bedrooms, sleeps up to eight, a La Mancha courtyard, a wood-fired oven and a pool you won't be sharing with anyone. Just over two hours' drive from Madrid.",
+    "lead": "The whole house for your group, with a La Mancha courtyard, a wood-fired oven and a pool you won't be sharing with anyone. Just over two hours' drive from Madrid.",
     "ctaAvailability": "See free dates",
     "ctaGallery": "See the house",
     "imageAlt": "Private pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
@@ -18,7 +18,7 @@
   "about": {
     "title": "Welcome",
     "welcomeHeading": "My grandmother's house, for you to enjoy",
-    "welcomeP1": "This was my grandmother Eufemia's house, and I spent every summer of my childhood here. Now I rent it out whole: for a few days it is yours, with no sharing the pool or the courtyard table with anyone.",
+    "welcomeP1": "Now I rent it out whole: for a few days it is yours, with no sharing the pool or the courtyard table with anyone.",
     "welcomeP2": "Everything is on one floor: three bedrooms, two bathrooms, a La Mancha sitting room and a kitchen you can really cook in. Outside there is the courtyard with its stone tables, the garden, the barbecue with a wood oven, and the pool.",
     "welcomeP3": "We are in Arenales de San Gregorio, 13 km from Campo de Criptana, under ten minutes by car, and fifteen from Tomelloso. I will help you settle the dates and work out what is worth seeing depending on when you come.",
     "welcomeSignoff": "Casa Rural Eufemia. Where memories begin.",
@@ -45,7 +45,7 @@
     "garden": "Extensive garden",
     "gardenDesc": "Green spaces with native plants",
     "ac": "Air conditioning",
-    "acDesc": "Climate control in the living-dining room.",
+    "acDesc": "Cooling and heating in the living-dining room and one bedroom, plus a pellet stove in the hallway.",
     "pool": "Private pool",
     "poolDesc": "Outdoor pool for exclusive use",
     "location": "Quiet location",
@@ -57,12 +57,14 @@
     "entertainment": "TV and entertainment",
     "entertainmentDesc": "TV in living room and board games",
     "outdoor": "Outdoor area",
-    "outdoorDesc": "Picnic area, barbecue and garden furniture",
+    "outdoorDesc": "Courtyard with stone tables and garden furniture",
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "One full indoor bathroom and an additional outdoor bathroom in the patio.",
     "petsTitle": "Pet friendly",
-    "petsDesc": "Pets are welcome by prior arrangement; an additional supplement may apply.",
-    "poolBbqLink": "See the pool, the barbecue and the wood oven"
+    "petsDesc": "One pet free if you book directly, by prior arrangement.",
+    "poolBbqLink": "See the pool, the barbecue and the wood oven",
+    "cribTitle": "Free cot",
+    "cribDesc": "Tell me when you book and I'll have it ready."
   },
   "gallery": {
     "title": "Gallery",
@@ -130,18 +132,23 @@
     "contact": "Contact",
     "followUs": "Follow Us",
     "reviewUs": "Rate us",
+    "registry": "Tourism Registry",
     "rights": "All rights reserved.",
     "theHouse": "The house"
   },
   "pricing": {
     "title": "Rates and Pricing",
-    "subtitle": "The whole house for 8 guests from €180 a night, about €22 each.",
-    "ctaDates": "See free dates",
+    "subtitle": "The whole house for 8 guests from €25 per person a night, depending on the season.",
     "directBookingNote": "We improve prices and conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
     "locationTitle": "Location",
-    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real"
+    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
+    "ctaDates": "See free dates",
+    "exactTitle": "The exact price for your dates",
+    "exactText": "Choose your dates and the number of guests to see the price and whether the house is free. You can book from there too.",
+    "exactCta": "See price and book",
+    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability, one pet free on request, free cancellation up to 14 days before arrival and, from 5 nights, a free La Mancha experience."
   },
   "notFound": {
     "title": "404",
@@ -160,14 +167,14 @@
     "moreExperiences": "More Experiences",
     "imageAlt": "Image",
     "sleepTitle": "Where to stay to see all this?",
-    "sleepText": "Casa Rural Eufemia is a whole house for 8 guests, with a private pool, in Arenales de San Gregorio, in the heart of La Mancha. From €180 a night when you book direct with me.",
+    "sleepText": "Casa Rural Eufemia is a whole house for 8 guests, with a private pool, in Arenales de San Gregorio, in the heart of La Mancha. From €25 per person a night, depending on the season, when you book direct with me.",
     "seePricing": "See price and availability",
     "seeSights": "What to see near the house"
   },
   "localSeo": {
     "eyebrow": "Getaways in La Mancha",
     "title": "Country house in Arenales de San Gregorio, in the heart of La Mancha",
-    "intro": "Casa Rural Eufemia is a rural house for up to 8 guests in Arenales de San Gregorio, Ciudad Real. It combines a private pool, garden, barbecue, two bathrooms and a pet-friendly stay with a convenient setting for a restful break, nature and La Mancha culture.",
+    "intro": "Casa Rural Eufemia is a whole rural house in Arenales de San Gregorio, Ciudad Real. It combines a private pool, garden, barbecue, two bathrooms and a pet-friendly stay with a convenient setting for a restful break, nature and La Mancha culture.",
     "readGuide": "Read local guide",
     "tomelloso": {
       "title": "What to see in Tomelloso",
@@ -253,8 +260,8 @@
   },
   "seo": {
     "home": {
-      "title": "Family house for 8 with pool and barbecue",
-      "description": "Family holiday home for 8 with a private pool, garden and barbecue, 13 km from the Campo de Criptana windmills and just over two hours from Madrid.",
+      "title": "Rural house for 8 with private pool and wood-fired oven",
+      "description": "Whole house for 8 with private pool, garden, barbecue and wood-fired oven, 2 hours from Madrid. Book direct, no commission.",
       "keywords": "rural house Ciudad Real, rural house Arenales de San Gregorio, rural house near Tomelloso, rural house for 8 people, private pool rural house Ciudad Real"
     },
     "gallery": {
@@ -282,7 +289,7 @@
     "campoDeCriptana": {
       "breadcrumb": "Country house near Campo de Criptana",
       "seoTitle": "Country house near Campo de Criptana with pool",
-      "seoDescription": "Whole house for 8 with a private pool 13 km from the Campo de Criptana windmills, under ten minutes. From €180 a night, book direct.",
+      "seoDescription": "Whole house for 8 with a private pool 13 km from the Campo de Criptana windmills, under ten minutes. From €25 per person a night, book direct.",
       "seoKeywords": "country house near Campo de Criptana, accommodation Campo de Criptana, windmills rural house, rural house private pool Ciudad Real, rural house for 8 people La Mancha",
       "h1": "Country house near Campo de Criptana, with pool and barbecue",
       "lead": "13 km from Don Quixote's windmills. Whole house for 8 guests with a private pool, in Arenales de San Gregorio.",
@@ -294,7 +301,7 @@
         "Barbecue and wood oven under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
         "Village quiet, with the windmills still a short drive away.",
-        "Pets by prior arrangement, with no surcharge when you book directly with us."
+        "One pet free if you book directly, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Campo de Criptana",
       "whatToSee": "The windmills on the ridge and their sunset are the main draw, but the whitewashed Albaicín quarter is worth a walk, and El Toboso is very close. From the house you can also reach Tomelloso, with its wine caves and wineries, and the Lagunas de Ruidera.",
@@ -310,7 +317,7 @@
         },
         {
           "question": "Can I bring my dog?",
-          "answer": "Yes, by prior arrangement. If you book directly with us there is no pet surcharge; just let me know beforehand."
+          "answer": "Yes, by prior arrangement: one pet free if you book directly with me."
         },
         {
           "question": "What is the minimum stay?",
@@ -325,7 +332,7 @@
     "tomelloso": {
       "breadcrumb": "Country house near Tomelloso",
       "seoTitle": "Country house near Tomelloso with private pool",
-      "seoDescription": "Whole house for 8 with a private pool a quarter of an hour from Tomelloso: wineries, caves and La Mancha food. From €180 a night, book direct.",
+      "seoDescription": "Whole house for 8 with a private pool a quarter of an hour from Tomelloso: wineries, caves and La Mancha food. From €25 per person a night, book direct.",
       "seoKeywords": "country house near Tomelloso, accommodation Tomelloso, wine tourism Tomelloso, rural house wineries La Mancha, rural house private pool Ciudad Real, rural house for 8 people",
       "h1": "Country house near Tomelloso, for a wine and table escape",
       "lead": "15-20 minutes from Tomelloso. Whole house for 8 guests, with a private pool and barbecue, in Arenales de San Gregorio.",
@@ -337,7 +344,7 @@
         "Barbecue and wood oven under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
         "Free parking at the door and a quiet village to sleep in.",
-        "Pets by prior arrangement, with no surcharge on direct bookings."
+        "One pet free if you book directly, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Tomelloso",
       "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
@@ -361,7 +368,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Better terms than the booking portals: your dog does not pay the €20 surcharge and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available, one pet free by prior arrangement and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     },
@@ -380,7 +387,7 @@
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
         "A properly equipped kitchen, for when you come back loaded from the winery.",
         "Free parking right at the door: the house opens onto two streets.",
-        "One pet welcome, with no surcharge if you book directly."
+        "One pet free if you book directly, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
@@ -404,7 +411,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Better terms than the booking portals: your dog does not pay the €20 surcharge and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available, one pet free by prior arrangement and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     }
@@ -412,7 +419,7 @@
   "poolBbq": {
     "breadcrumb": "Country house with pool and barbecue",
     "seoTitle": "Country house with pool and barbecue in Ciudad Real",
-    "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven, from €180 a night. Book direct, no portal commission.",
+    "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven, from €25 per person a night. Book direct, no portal commission.",
     "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool",
     "h1": "Country house with a private pool and barbecue, for eating outdoors all day",
     "lead": "The pool is for your group alone and the barbecue sits under a covered porch, so it works whether it rains or the sun beats down. In Arenales de San Gregorio, in the heart of La Mancha.",
@@ -466,14 +473,14 @@
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
     "seoTitle": "Dog-friendly holiday home in La Mancha",
-    "seoDescription": "Whole house with an enclosed courtyard and garden where your dog stays at no extra charge when you book directly. Up to 8 guests, private pool, in La Mancha.",
+    "seoDescription": "Whole house with an enclosed courtyard and garden where your pet stays free if you book directly: one pet, by prior arrangement. Up to 8 guests, private pool, in La Mancha.",
     "seoKeywords": "dog friendly country house Spain, pet friendly rural house Ciudad Real, rural house with dogs La Mancha, pet friendly accommodation Campo de Criptana",
     "h1": "A country house that welcomes dogs, with an enclosed courtyard and garden",
-    "lead": "Maya lives here, so I know what it is to look for somewhere with a dog. Book directly with me and your dog pays no surcharge.",
+    "lead": "Maya lives here, so I know what it is to look for somewhere with a pet. Book directly with me and one pet is free.",
     "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they charge per night, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
     "rulesTitle": "How it works, no small print",
     "bullets": [
-      "No pet surcharge when you book directly with me, by WhatsApp or through the form.",
+      "One pet free if you book directly with me, by prior arrangement.",
       "The courtyard and garden are enclosed, so your dog can be off the lead without escaping.",
       "The whole house is yours: no crossing paths with other guests or other animals.",
       "Everything is on one floor, no stairs, which older dogs appreciate.",
@@ -486,11 +493,11 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "Nothing, if you book directly with me, by WhatsApp or through the form. Through a booking portal it is €20, so coming here saves you that."
+        "answer": "Nothing, if you book directly with me: one pet is free, by prior arrangement."
       },
       {
         "question": "Is there a size or number limit?",
-        "answer": "One dog per booking. On size I have no fixed rule: message me on WhatsApp and tell me about yours. The only no is to breeds legally classed in Spain as potentially dangerous."
+        "answer": "One pet per booking, free and by prior arrangement. On size I have no fixed rule: message me on WhatsApp and tell me about yours."
       },
       {
         "question": "Can the dog be off the lead?",
@@ -539,20 +546,52 @@
     "pets": {
       "value": "Dogs",
       "label": "welcome"
+    },
+    "parking": {
+      "value": "Parking",
+      "label": "always at the door"
     }
   },
   "direct": {
-    "eyebrow": "Book direct with me",
-    "priceFrom": "The whole house for 8",
-    "priceUnit": "with private pool and barbecue. Check the free dates and book directly with me.",
+    "eyebrow": "Book direct",
+    "priceFrom": "From €25 per person a night",
+    "priceUnit": "with 8 guests, depending on the season. The whole house, no booking-site commission.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
-      "pets": "Your dog stays free",
+      "pets": "Your pet, free if you book direct",
       "experience": "A free La Mancha experience from 5 nights"
     },
     "note": "No booking-site commission: book with me and what you save stays in your trip.",
-    "cta": "See available dates",
-    "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia."
+    "cta": "Choose my dates",
+    "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia.",
+    "compare": {
+      "title": "What changes",
+      "portals": "On a booking site",
+      "direct": "With me",
+      "rows": [
+        {
+          "label": "Your pet",
+          "portals": "Depends on the booking site",
+          "direct": "One free, by prior arrangement"
+        },
+        {
+          "label": "Check-in and check-out",
+          "portals": "Check-in from 16:00, check-out before 11:00",
+          "direct": "Flexible, subject to availability"
+        },
+        {
+          "label": "La Mancha experience",
+          "portals": "Not included",
+          "direct": "Free from 5 nights, your pick"
+        },
+        {
+          "label": "Who you talk to",
+          "portals": "Through the booking site",
+          "direct": "Me, before and during your stay"
+        }
+      ]
+    },
+    "ctaSilvia": "Check availability directly with Silvia"
   },
   "madrid": {
     "breadcrumb": "Getaway from Madrid",
@@ -590,7 +629,28 @@
         "question": "How many nights are worth it from Madrid?",
         "answer": "Two nights work well, but from three the journey matters far less and you have time for the windmills, Tomelloso and Ruidera without rushing. From five nights I include a free La Mancha experience."
       }
-    ]
+    ],
+    "planTitle": "A Thursday-to-Sunday plan",
+    "planIntro": "This is how families coming from Madrid often make the most of it. It is an idea, not a timetable: I will help you adjust it to your ages and the season.",
+    "plan": [
+      {
+        "day": "Thursday",
+        "text": "Leave Madrid, arrive in daylight (check-in from 16:00), settle in and have a quiet dinner at the house."
+      },
+      {
+        "day": "Friday",
+        "text": "The windmills of Campo de Criptana, 13 km away, and a stroll through the Albaicín."
+      },
+      {
+        "day": "Saturday",
+        "text": "Tomelloso, a quarter of an hour away: the caves and a tapas route with wine, cheese, olive oil and pistachios. If you prefer water, the Lagunas de Ruidera, 70 km away, deserve a whole day."
+      },
+      {
+        "day": "Sunday",
+        "text": "An unhurried morning and the drive back to Madrid. If you book directly, check-out can be later when available."
+      }
+    ],
+    "ctaTitle": "Coming from Madrid?"
   },
   "experiences": {
     "breadcrumb": "Experiences",
@@ -852,6 +912,91 @@
           "Dulcinea's village, just over the line into Toledo province. The Casa de Dulcinea is a sixteenth-century farming mansion known as La Casa de la Torrecilla, for the tower that crowns it, and tradition holds that it belonged to doña Ana Martínez Zarco de Morales, the woman people think of when they think of Dulcinea.",
           "What stays with you is not the legend but the courtyard: it holds one of the largest olive presses in the province of Toledo, with a beam over fifteen metres long. The tourist office also houses the Museo Cervantino, with editions of Don Quixote in a great many languages, signed by well-known figures from all over the world."
         ]
+      }
+    ]
+  },
+  "whatsapp": {
+    "long": "Check availability directly with Silvia",
+    "short": "Chat with Silvia",
+    "message": "Hi Silvia, I'd like to check availability at Casa Rural Eufemia.",
+    "messageMadrid": "Hi Silvia, we're a family coming from Madrid and would like to check availability at Casa Rural Eufemia."
+  },
+  "story": {
+    "eyebrow": "The story of the house",
+    "title": "Eufemia was my grandmother",
+    "quote": "I spent every summer of my childhood here.",
+    "p1": "The house is called Eufemia after my maternal grandmother. As a child I spent all my holidays and summers here, with my grandparents.",
+    "p2": "That is why it is not just another rental for me. It is my family's house, and I rent it out whole so that for a few days it can be yours.",
+    "p3": "When you book with me, you talk to Eufemia's granddaughter.",
+    "help": "I'll help you settle the dates and work out what is worth seeing depending on when you come.",
+    "image": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
+    "imageAlt": "Silvia, your host at Casa Rural Eufemia, with her dog Maya in the courtyard",
+    "imageCaption": "Silvia and Maya welcome you"
+  },
+  "lamancha": {
+    "eyebrow": "La Mancha experiences",
+    "title": "Much more than a getaway: discover La Mancha with me",
+    "lead": "I don't hand you the keys and disappear. I tell you what is worth doing depending on the season and how many nights you stay, and I organise it with you.",
+    "items": [
+      "Food, cultural, farming and active experiences",
+      "Tomelloso wine caves and local wineries",
+      "The windmills of Campo de Criptana and the places I recommend",
+      "Activities tailored to the length of your stay"
+    ],
+    "stay": "Book direct for 5 nights or more and one experience is on me, your pick.",
+    "ctaExperiences": "See the experiences",
+    "ctaNearby": "What to see nearby"
+  },
+  "centro": {
+    "breadcrumb": "Meeting point in the centre of Spain",
+    "seoTitle": "Rural house in the heart of La Mancha, a meeting point",
+    "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha, halfway between Madrid, Valencia and Córdoba. A meeting point in the centre of Spain.",
+    "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house",
+    "imageAlt": "Private pool at Casa Rural Eufemia, in the heart of La Mancha",
+    "h1": "Rural house in the heart of La Mancha, within easy reach of Madrid, Valencia and Córdoba",
+    "lead": "If your family or friends live in different cities, this is where you meet halfway, in the centre of Spain, in a whole house with a private pool and nobody making an endless drive.",
+    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia or the Valencian Community. It is in Arenales de San Gregorio, in the heart of La Mancha, 13 km from the Campo de Criptana windmills, whose municipality it was part of until 1999. The nearest motorway is the Autovía de los Viñedos.",
+    "tableTitle": "How long it takes",
+    "tableNote": "Approximate driving times from the house.",
+    "rows": [
+      {
+        "from": "From Madrid",
+        "time": "A little over 2 hours"
+      },
+      {
+        "from": "From Valencia",
+        "time": "About 3 hours"
+      },
+      {
+        "from": "From Córdoba",
+        "time": "About 3 hours"
+      }
+    ],
+    "whyTitle": "Why it works for getting together",
+    "why": [
+      "A whole house for one group, up to 8 guests: nobody else in the house or the pool.",
+      "Everything on one floor and step-free, with parking always at the door.",
+      "A courtyard with a barbecue and a wood-fired oven to eat all together.",
+      "13 km from the Campo de Criptana windmills and a quarter of an hour from Tomelloso, so the weekend is not just the house."
+    ],
+    "calmTitle": "To be together and keep it calm",
+    "calm": "The house is for families and quiet groups, not for parties. You come to eat, talk and be together without disturbing anyone. Check-in is from 16:00 and check-out before 11:00, and booking directly with me gives more flexibility when available.",
+    "faqs": [
+      {
+        "question": "How long does it take from Valencia or Córdoba?",
+        "answer": "From Valencia, about 3 hours; from Córdoba, also about 3; from Madrid, a little over 2."
+      },
+      {
+        "question": "Which is the nearest motorway?",
+        "answer": "The Autovía de los Viñedos."
+      },
+      {
+        "question": "Are parties allowed?",
+        "answer": "No. The house is for families and quiet groups."
+      },
+      {
+        "question": "How many people does it sleep, and what if we are 6?",
+        "answer": "Up to 8, in 3 bedrooms with 2 bathrooms. The price is the same for 6 as for 8: the whole house is rented. With 6 you have more room, and it is set up for 8."
       }
     ]
   }

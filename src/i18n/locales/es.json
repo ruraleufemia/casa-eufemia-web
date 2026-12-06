@@ -8,7 +8,7 @@
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
     "title": "Casa rural familiar para 8 personas con piscina y barbacoa, a 13 km de Campo de Criptana",
-    "lead": "Soy Silvia y alquilo entera la casa de mi abuela Eufemia, en Arenales de San Gregorio. Tres dormitorios, hasta ocho personas, patio manchego, horno de leña y una piscina que no vais a compartir con nadie. Desde Madrid, poco más de dos horas en coche.",
+    "lead": "Casa entera para vuestro grupo, con patio manchego, horno de leña y una piscina que no vais a compartir con nadie. Desde Madrid, poco más de dos horas en coche.",
     "ctaAvailability": "Ver fechas libres",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
@@ -18,7 +18,7 @@
   "about": {
     "title": "Te doy la bienvenida",
     "welcomeHeading": "La casa de mi abuela, para que la disfrutéis vosotros",
-    "welcomeP1": "Esta casa era de mi abuela Eufemia, y aquí pasé todos los veranos de mi infancia. Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
+    "welcomeP1": "Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
     "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa con horno de leña y la piscina.",
     "welcomeP3": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche, y a un cuarto de hora de Tomelloso. Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
     "welcomeSignoff": "Casa Eufemia. Donde nacen los recuerdos.",
@@ -45,7 +45,7 @@
     "garden": "Jardín extenso",
     "gardenDesc": "Espacios verdes con plantas autóctonas",
     "ac": "Aire acondicionado",
-    "acDesc": "Climatización en el salon comedor.",
+    "acDesc": "Aire frío y calor en el comedor y un dormitorio, y estufa de pellets en el pasillo.",
     "pool": "Piscina privada",
     "poolDesc": "Piscina exterior para uso exclusivo",
     "location": "Ubicación tranquila",
@@ -57,12 +57,14 @@
     "entertainment": "TV y entretenimiento",
     "entertainmentDesc": "TV en salón y juegos de mesa",
     "outdoor": "Zona exterior",
-    "outdoorDesc": "Merendero, barbacoa y mobiliario de jardín",
+    "outdoorDesc": "Patio con mesas de piedra y mobiliario de jardín",
     "bathroomsTitle": "Dos baños",
     "bathroomsDesc": "Un baño completo interior y un baño exterior adicional en el patio.",
     "petsTitle": "Pet friendly",
-    "petsDesc": "Se aceptan mascotas bajo consulta, sin suplemento si reservas directamente.",
-    "poolBbqLink": "Ver la piscina, la barbacoa y el horno de leña"
+    "petsDesc": "Una mascota gratis si reservas directamente, bajo petición.",
+    "poolBbqLink": "Ver la piscina, la barbacoa y el horno de leña",
+    "cribTitle": "Cuna gratis",
+    "cribDesc": "Avísame al reservar y la dejo preparada."
   },
   "gallery": {
     "title": "Galería",
@@ -130,18 +132,23 @@
     "contact": "Contacto",
     "followUs": "Síguenos",
     "reviewUs": "Valóranos",
+    "registry": "Registro de Turismo",
     "rights": "Todos los derechos reservados.",
     "theHouse": "La casa"
   },
   "pricing": {
     "title": "Tarifas y Precios",
-    "subtitle": "La casa entera para 8 personas desde 180 € la noche, unos 22 € cada una.",
-    "ctaDates": "Ver fechas libres",
+    "subtitle": "La casa entera para 8 personas desde 25 € por persona y noche, según temporada.",
     "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
     "whatsappCta": "Consultar por WhatsApp",
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
     "locationTitle": "Ubicación",
-    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real"
+    "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
+    "ctaDates": "Ver fechas libres",
+    "exactTitle": "El precio exacto de tus fechas",
+    "exactText": "Elige las fechas y el número de personas y verás cuánto cuesta y si está libre. Desde ahí también puedes reservar.",
+    "exactCta": "Ver precio y reservar",
+    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad, una mascota gratis bajo petición, cancelación gratuita hasta 14 días antes y, desde 5 noches, una experiencia manchega de regalo."
   },
   "notFound": {
     "title": "404",
@@ -160,14 +167,14 @@
     "moreExperiences": "Más Experiencias",
     "imageAlt": "Imagen",
     "sleepTitle": "¿Dónde dormir para ver todo esto?",
-    "sleepText": "Casa Rural Eufemia es una casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio, en el centro de La Mancha. Desde 180 € la noche, reservando directamente conmigo.",
+    "sleepText": "Casa Rural Eufemia es una casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio, en el centro de La Mancha. Desde 25 € por persona y noche, según temporada, reservando directamente conmigo.",
     "seePricing": "Ver precio y disponibilidad",
     "seeSights": "Qué ver cerca de la casa"
   },
   "localSeo": {
     "eyebrow": "Escapadas en La Mancha",
     "title": "Casa rural en Arenales de San Gregorio, en el corazón de La Mancha",
-    "intro": "Casa Rural Eufemia es una casa rural para 8 personas en Arenales de San Gregorio, Ciudad Real. Combina piscina privada, jardín, barbacoa, dos baños y una estancia pet friendly con una ubicación cómoda para crear una escapada de descanso, naturaleza y cultura manchega.",
+    "intro": "Casa Rural Eufemia es una casa rural entera en Arenales de San Gregorio, Ciudad Real. Combina piscina privada, jardín, barbacoa, dos baños y una estancia pet friendly con una ubicación cómoda para crear una escapada de descanso, naturaleza y cultura manchega.",
     "readGuide": "Ver guía local",
     "tomelloso": {
       "title": "Qué ver en Tomelloso",
@@ -187,7 +194,7 @@
     "groups": {
       "title": "Una casa rural para familias y grupos",
       "description": "Si buscas una casa rural con jardín y barbacoa para compartir tiempo juntos, Casa Rural Eufemia ofrece espacio para reunirse, descansar y disfrutar de La Mancha en grupo.",
-      "cta": "Ver fechas libres"
+      "cta": "Consultar disponibilidad"
     },
     "stayNearby": "Dormir cerca",
     "seeAll": "Ver todo lo que hay cerca"
@@ -238,7 +245,7 @@
     "lagunasRuidera": {
       "title": "Lagunas de Ruidera en un día desde una casa con piscina",
       "excerpt": "Excursión a las Lagunas de Ruidera, a 70 km de Casa Rural Eufemia: casa entera para 8 con piscina privada y barbacoa en La Mancha.",
-      "content": "## Una excursión de un día desde Arenales de San Gregorio\n\nLas Lagunas de Ruidera están a 70 km de mi casa. No están al lado, y merece la pena dedicarles el día entero. Es una excursión que siempre recomiendo a las familias y grupos que se alojan conmigo.\n\n## Qué son las Lagunas de Ruidera\n\nQuince lagunas escalonadas que vierten unas en otras por cascadas, entre Ciudad Real y Albacete. Son Parque Natural desde 1979, con 3.772 hectáreas, y forman parte de la Reserva de la Biosfera de La Mancha Húmeda.\n\n## Qué hacer: baño, kayak, paddle surf y bicicleta\n\nEn verano podéis **bañaros** en las zonas habilitadas, salir en **kayak** o en **paddle surf**, recorrer el parque en **bicicleta** o caminar por sus rutas y miradores. En verano conviene llegar pronto para aparcar.\n\nEn el borde norte del parque está el castillo de Peñarroya, del siglo XII, que se puede juntar con las lagunas en el mismo día.\n\n## Lagunas de Ruidera con perro\n\nAl parque se puede ir con perro. Tiene que ir siempre controlado y no puede bañarse en las zonas de baño.\n\n## Y al volver, la casa para vosotros\n\nUna casa familiar y entera para 8 personas, con 3 dormitorios, 2 baños, piscina privada, barbacoa y sin escalones. Y el trato es directo conmigo, antes y durante la estancia.\n\nLos animales son siempre bienvenidos, bajo petición: una mascota por reserva, sin suplemento si reserváis directamente conmigo.\n\n## Más cosas cerca de la casa\n\nLos molinos de Campo de Criptana están a 13 km. En Tomelloso, a un cuarto de hora, tenéis las cuevas y la ruta del vino. La Casa de Dulcinea, en El Toboso, está a 30 km, y la Cueva de Medrano, en Argamasilla de Alba, a 35 km.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
+      "content": "## Una excursión de un día desde Arenales de San Gregorio\n\nLas Lagunas de Ruidera están a 70 km de mi casa. No están al lado, y merece la pena dedicarles el día entero. Es una excursión que siempre recomiendo a las familias y grupos que se alojan conmigo.\n\n## Qué son las Lagunas de Ruidera\n\nQuince lagunas escalonadas que vierten unas en otras por cascadas, entre Ciudad Real y Albacete. Son Parque Natural desde 1979, con 3.772 hectáreas, y forman parte de la Reserva de la Biosfera de La Mancha Húmeda.\n\n## Qué hacer: baño, kayak, paddle surf y bicicleta\n\nEn verano podéis **bañaros** en las zonas habilitadas, salir en **kayak** o en **paddle surf**, recorrer el parque en **bicicleta** o caminar por sus rutas y miradores. En verano conviene llegar pronto para aparcar.\n\nEn el borde norte del parque está el castillo de Peñarroya, del siglo XII, que se puede juntar con las lagunas en el mismo día.\n\n## Lagunas de Ruidera con perro\n\nAl parque se puede ir con perro. Tiene que ir siempre controlado y no puede bañarse en las zonas de baño.\n\n## Y al volver, la casa para vosotros\n\nUna casa familiar y entera para 8 personas, con 3 dormitorios, 2 baños, piscina privada, barbacoa y sin escalones. Y el trato es directo conmigo, antes y durante la estancia.\n\nLos animales son siempre bienvenidos, bajo petición: una mascota por reserva, gratis si reserváis directamente conmigo, bajo petición.\n\n## Más cosas cerca de la casa\n\nLos molinos de Campo de Criptana están a 13 km. En Tomelloso, a un cuarto de hora, tenéis las cuevas y la ruta del vino. La Casa de Dulcinea, en El Toboso, está a 30 km, y la Cueva de Medrano, en Argamasilla de Alba, a 35 km.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
     },
     "cooperativaVinas": {
       "title": "Cuevas de Tomelloso y ruta del vino en La Mancha",
@@ -253,8 +260,8 @@
   },
   "seo": {
     "home": {
-      "title": "Casa rural para 8 con piscina y barbacoa",
-      "description": "Casa rural familiar para 8 con piscina privada, jardín y barbacoa, a dos horas de Madrid. En Arenales de San Gregorio, a 13 km de los molinos de Campo de Criptana.",
+      "title": "Casa rural para 8 con piscina privada y horno de leña",
+      "description": "Casa entera para 8 con piscina privada, jardín, barbacoa y horno de leña, a 2 horas de Madrid. Reserva directo y sin comisiones.",
       "keywords": "casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural cerca de Tomelloso, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa"
     },
     "gallery": {
@@ -276,13 +283,13 @@
   "nearby": {
     "readGuide": "Leer la guía completa",
     "tipTitle": "El consejo de Silvia",
-    "checkAvailability": "Ver fechas libres",
+    "checkAvailability": "Consultar disponibilidad",
     "seeHouse": "Ver la casa",
     "faqTitle": "Preguntas frecuentes",
     "campoDeCriptana": {
       "breadcrumb": "Casa rural cerca de Campo de Criptana",
       "seoTitle": "Casa rural cerca de Campo de Criptana con piscina",
-      "seoDescription": "Casa entera para 8 con piscina privada a 13 km de los molinos de Campo de Criptana, menos de diez minutos. Desde 180 € la noche, reserva directa.",
+      "seoDescription": "Casa entera para 8 con piscina privada a 13 km de los molinos de Campo de Criptana, menos de diez minutos. Desde 25 € por persona y noche, reserva directa.",
       "seoKeywords": "casa rural cerca de Campo de Criptana, alojamiento Campo de Criptana, casa rural molinos de viento, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha",
       "h1": "Casa rural cerca de Campo de Criptana, con piscina y barbacoa",
       "lead": "A 13 km de los molinos, menos de diez minutos de Don Quijote. Casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio.",
@@ -294,7 +301,7 @@
         "Barbacoa y horno de leña en un porche cubierto, para comer al aire libre.",
         "Aparcamiento gratis en la misma puerta, sin buscar sitio al volver de los molinos.",
         "Tranquilidad de pueblo y, aun así, los molinos a un paseo en coche.",
-        "Mascotas bajo petición, sin suplemento si reservas directamente con nosotros."
+        "Una mascota gratis si reservas directamente, bajo petición."
       ],
       "whatToSeeTitle": "Qué ver en Campo de Criptana",
       "whatToSee": "Lo más conocido son los molinos de viento de la sierra y su atardecer, pero también merece la pena el barrio del Albaicín, con sus casas encaladas, y muy cerca tienes El Toboso. Desde casa llegas fácil a Tomelloso, con sus cuevas y bodegas, y a las Lagunas de Ruidera.",
@@ -310,7 +317,7 @@
         },
         {
           "question": "¿Puedo ir con mi perro?",
-          "answer": "Sí, bajo petición. Si reservas directamente con nosotros no hay suplemento por la mascota; solo avísame antes para organizarlo."
+          "answer": "Sí, bajo petición: una mascota gratis si reservas directamente conmigo."
         },
         {
           "question": "¿Cuál es la estancia mínima?",
@@ -325,7 +332,7 @@
     "tomelloso": {
       "breadcrumb": "Casa rural cerca de Tomelloso",
       "seoTitle": "Casa rural cerca de Tomelloso con piscina privada",
-      "seoDescription": "Casa entera para 8 con piscina privada a un cuarto de hora de Tomelloso: bodegas, cuevas y cocina manchega. Desde 180 € la noche, reserva directa.",
+      "seoDescription": "Casa entera para 8 con piscina privada a un cuarto de hora de Tomelloso: bodegas, cuevas y cocina manchega. Desde 25 € por persona y noche, reserva directa.",
       "seoKeywords": "casa rural cerca de Tomelloso, alojamiento Tomelloso, enoturismo Tomelloso, casa rural bodegas La Mancha, casa rural con piscina Ciudad Real, casa rural para 8 personas",
       "h1": "Casa rural cerca de Tomelloso, para una escapada de vino y mesa",
       "lead": "A 15-20 minutos de Tomelloso. Casa entera para 8 personas, con piscina privada y barbacoa, en Arenales de San Gregorio.",
@@ -337,7 +344,7 @@
         "Barbacoa y horno de leña bajo porche, que es donde se acaban haciendo las sobremesas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
         "Aparcamiento gratuito en la puerta y pueblo tranquilo para dormir.",
-        "Mascotas bajo petición, sin suplemento en reserva directa."
+        "Una mascota gratis si reservas directamente, bajo petición."
       ],
       "whatToSeeTitle": "Qué ver en Tomelloso",
       "whatToSee": "Tomelloso es tierra de vino: bodegas visitables, las cuevas excavadas bajo las casas y los bombos del campo. Añade el Museo del Carro y la gastronomía manchega, y tienes el fin de semana resuelto. Desde casa también llegas a Campo de Criptana y a las Lagunas de Ruidera.",
@@ -361,7 +368,7 @@
         },
         {
           "question": "¿Qué incluye la reserva directa?",
-          "answer": "Mejores condiciones que en los portales: tu perro no paga los 20 € de suplemento y, a partir de 5 noches, una experiencia manchega de regalo."
+          "answer": "Reservando directamente conmigo hablas conmigo, tienes más flexibilidad en la entrada y la salida si hay disponibilidad, una mascota gratis bajo petición y, a partir de 5 noches, una experiencia manchega de regalo."
         }
       ]
     },
@@ -380,7 +387,7 @@
         "Barbacoa y horno de leña bajo porche, para las sobremesas largas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
         "Aparcamiento gratis en la misma puerta: la casa da a dos calles.",
-        "Una mascota bienvenida, sin suplemento si reserváis directamente."
+        "Una mascota gratis si reservas directamente, bajo petición."
       ],
       "whatToSeeTitle": "Qué ver en Socuéllamos",
       "whatToSee": "A Socuéllamos la llaman la patria del vino, y tiene trece bodegas con denominación de origen de La Mancha. Lo más visitado es el Museo Torre del Vino, montado en una antigua estación de ferrocarril, con una torre mirador desde la que se ve el pueblo entero. A primeros de septiembre llega el Patio del Vino, junto con la vendimia. Y a las afueras está el Balneario de la Hijosa, de aguas sulfatadas.",
@@ -404,7 +411,7 @@
         },
         {
           "question": "¿Qué incluye la reserva directa?",
-          "answer": "Mejores condiciones que en los portales: tu perro no paga los 20 € de suplemento y, a partir de 5 noches, una experiencia manchega de regalo."
+          "answer": "Reservando directamente conmigo hablas conmigo, tienes más flexibilidad en la entrada y la salida si hay disponibilidad, una mascota gratis bajo petición y, a partir de 5 noches, una experiencia manchega de regalo."
         }
       ]
     }
@@ -412,7 +419,7 @@
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
     "seoTitle": "Casa rural con piscina y barbacoa en Ciudad Real",
-    "seoDescription": "Casa entera para 8 con piscina privada de cloración salina, barbacoa y horno de leña, desde 180 € la noche. Reserva directa, sin comisiones.",
+    "seoDescription": "Casa entera para 8 con piscina privada de cloración salina, barbacoa y horno de leña, desde 25 € por persona y noche. Reserva directa, sin comisiones.",
     "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina",
     "h1": "Casa rural con piscina privada y barbacoa, para comer fuera todo el día",
     "lead": "La piscina es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
@@ -466,14 +473,14 @@
   "dogs": {
     "breadcrumb": "Casa rural que admite perros",
     "seoTitle": "Casa rural que admite perros en Ciudad Real",
-    "seoDescription": "Casa entera con patio y jardín cerrados donde tu perro entra sin suplemento si reservas directamente. Hasta 8 personas, piscina privada, en La Mancha.",
+    "seoDescription": "Casa entera con patio y jardín cerrados donde tu mascota entra gratis si reservas directamente: una mascota, bajo petición. Hasta 8 personas, piscina privada, en La Mancha.",
     "seoKeywords": "casa rural que admite perros, casa rural pet friendly Ciudad Real, casa rural con perros La Mancha, alojamiento que admite mascotas Campo de Criptana, casa rural perros Tomelloso",
     "h1": "Casa rural que admite perros, con patio y jardín cerrados",
-    "lead": "Aquí vive Maya, así que sé lo que es buscar sitio con perro. Si reservas directamente conmigo, tu perro no paga suplemento.",
+    "lead": "Aquí vive Maya, así que sé lo que es buscar sitio con mascota. Si reservas directamente conmigo, una mascota es gratis.",
     "intro": "Buscar casa rural con perro suele ser un lío: o no los admiten, o te cobran un suplemento por noche, o te dicen que sí y luego resulta que el animal no puede pasar de la puerta. Aquí no. Maya es mi perra y esta es su casa también, así que está pensada para que vengáis los dos tranquilos.",
     "rulesTitle": "Cómo funciona, sin letra pequeña",
     "bullets": [
-      "Sin suplemento por mascota si reservas directamente conmigo, por WhatsApp o por el formulario.",
+      "Una mascota gratis si reservas directamente conmigo, bajo petición.",
       "El patio y el jardín están cerrados, así que puede andar suelto sin que se escape.",
       "La casa entera es vuestra: no se cruza con otros huéspedes ni con otros animales.",
       "Todo está en una planta, sin escaleras, que para perros mayores se agradece.",
@@ -486,11 +493,11 @@
     "faqs": [
       {
         "question": "¿Cuánto cuesta traer al perro?",
-        "answer": "Nada, si reservas directamente conmigo, por WhatsApp o por el formulario. Si reservas por un portal son 20 €, así que viniendo por aquí te los ahorras."
+        "answer": "Nada, si reservas directamente conmigo: una mascota es gratis, bajo petición."
       },
       {
         "question": "¿Hay límite de tamaño o de número de perros?",
-        "answer": "Admito un perro por reserva. De tamaño no tengo norma fija: escríbeme por WhatsApp y cuéntame cómo es el tuyo. Lo único a lo que digo que no es a las razas catalogadas como potencialmente peligrosas."
+        "answer": "Se admite una mascota por reserva, gratis y bajo petición. De tamaño no tengo norma fija: escríbeme por WhatsApp y cuéntame cómo es."
       },
       {
         "question": "¿Puede andar suelto?",
@@ -539,20 +546,52 @@
     "pets": {
       "value": "Mascotas",
       "label": "bienvenidas"
+    },
+    "parking": {
+      "value": "Aparcamiento",
+      "label": "siempre en la puerta"
     }
   },
   "direct": {
-    "eyebrow": "Reserva directa conmigo",
-    "priceFrom": "La casa entera para 8",
-    "priceUnit": "con piscina privada y barbacoa. Mira las fechas libres y reserva directamente conmigo.",
+    "eyebrow": "Reserva directa",
+    "priceFrom": "Desde 25 € por persona y noche",
+    "priceUnit": "con 8 personas, según temporada. La casa entera, sin comisión de portales.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
-      "pets": "Tu mascota, sin suplemento",
+      "pets": "Tu mascota, gratis si reservas directo",
       "experience": "Experiencia manchega gratis desde 5 noches"
     },
     "note": "Sin comisión de portales: reservas conmigo y lo que te ahorras se queda en tu viaje.",
-    "cta": "Ver fechas libres",
-    "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia."
+    "cta": "Elegir mis fechas",
+    "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia.",
+    "compare": {
+      "title": "Lo que cambia",
+      "portals": "En un portal",
+      "direct": "Conmigo",
+      "rows": [
+        {
+          "label": "Tu mascota",
+          "portals": "Según el portal",
+          "direct": "Una gratis, bajo petición"
+        },
+        {
+          "label": "Entrada y salida",
+          "portals": "Entrada desde las 16:00 y salida antes de las 11:00",
+          "direct": "Flexibles, según disponibilidad"
+        },
+        {
+          "label": "Experiencia manchega",
+          "portals": "No incluida",
+          "direct": "Gratis desde 5 noches, a elegir"
+        },
+        {
+          "label": "Con quién hablas",
+          "portals": "A través del portal",
+          "direct": "Conmigo, antes y durante tu estancia"
+        }
+      ]
+    },
+    "ctaSilvia": "Consulta disponibilidad directamente con Silvia"
   },
   "madrid": {
     "breadcrumb": "Escapada desde Madrid",
@@ -590,7 +629,28 @@
         "question": "¿Cuántas noches merece la pena desde Madrid?",
         "answer": "Con dos noches se disfruta, pero desde tres el viaje se nota mucho menos y da tiempo a ver los molinos, Tomelloso y Ruidera sin prisa. Desde cinco noches incluyo una experiencia manchega gratis."
       }
-    ]
+    ],
+    "planTitle": "Un plan de jueves a domingo",
+    "planIntro": "Así lo suelen aprovechar las familias que vienen de Madrid. Es una idea, no un horario: te ayudo a ajustarlo a vuestras edades y a la época.",
+    "plan": [
+      {
+        "day": "Jueves",
+        "text": "Salís de Madrid, llegáis con luz (entrada desde las 16:00), os instaláis y cenáis tranquilos en casa."
+      },
+      {
+        "day": "Viernes",
+        "text": "Los molinos de Campo de Criptana, a 13 km, y un paseo por el Albaicín."
+      },
+      {
+        "day": "Sábado",
+        "text": "Tomelloso, a un cuarto de hora: las cuevas y la ruta de tapas con vino, queso, aceite y pistachos. Si preferís agua, las Lagunas de Ruidera, a 70 km, piden el día entero."
+      },
+      {
+        "day": "Domingo",
+        "text": "Una mañana sin prisa y vuelta a Madrid. Si reserváis directamente, la salida puede ser más tarde si hay disponibilidad."
+      }
+    ],
+    "ctaTitle": "¿Venís desde Madrid?"
   },
   "experiences": {
     "breadcrumb": "Experiencias",
@@ -852,6 +912,91 @@
           "El pueblo de Dulcinea, ya en la provincia de Toledo. La Casa de Dulcinea es un caserón de labranza del siglo XVI al que llaman La Casa de la Torrecilla, por la torre que lo remata, y la tradición dice que fue de doña Ana Martínez Zarco de Morales, la mujer en la que se piensa cuando se piensa en Dulcinea.",
           "Lo que más impresiona no es la leyenda sino el patio: hay una de las mayores prensas de aceite de la provincia de Toledo, con una viga de más de quince metros. En la oficina de turismo está además el Museo Cervantino, con ediciones del Quijote en muchísimos idiomas, firmadas por gente ilustre de todo el mundo."
         ]
+      }
+    ]
+  },
+  "whatsapp": {
+    "long": "Consulta disponibilidad directamente con Silvia",
+    "short": "Habla con Silvia",
+    "message": "Hola Silvia, quería consultar disponibilidad en Casa Rural Eufemia.",
+    "messageMadrid": "Hola Silvia, somos una familia de Madrid y queríamos consultar disponibilidad en Casa Rural Eufemia."
+  },
+  "story": {
+    "eyebrow": "La historia de la casa",
+    "title": "Eufemia era mi abuela",
+    "quote": "Aquí pasé todos los veranos de mi infancia.",
+    "p1": "La casa se llama Eufemia por mi abuela materna. De pequeña pasaba aquí todas las vacaciones y todos los veranos, con mis abuelos.",
+    "p2": "Por eso no es un alojamiento más para mí. Es la casa de mi familia, y la alquilo entera para que durante unos días sea la vuestra.",
+    "p3": "Cuando reservas conmigo, hablas con la nieta de Eufemia.",
+    "help": "Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
+    "image": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
+    "imageAlt": "Silvia, anfitriona de Casa Rural Eufemia, con su perra Maya en el patio de la casa",
+    "imageCaption": "Silvia y Maya te dan la bienvenida"
+  },
+  "lamancha": {
+    "eyebrow": "Experiencias manchegas",
+    "title": "Mucho más que una escapada: descubre La Mancha de mi mano",
+    "lead": "No te entrego unas llaves y desaparezco. Te cuento qué merece la pena según la época y cuántas noches os quedéis, y lo organizo yo contigo.",
+    "items": [
+      "Experiencias gastronómicas, culturales, agrícolas y deportivas",
+      "Cuevas-bodega de Tomelloso y bodegas de la zona",
+      "Los molinos de Campo de Criptana y los sitios que te recomiendo",
+      "Actividades a medida de la duración de vuestra estancia"
+    ],
+    "stay": "Reservando directamente 5 noches o más, una experiencia de regalo, a elegir.",
+    "ctaExperiences": "Ver las experiencias",
+    "ctaNearby": "Qué ver cerca"
+  },
+  "centro": {
+    "breadcrumb": "Punto de encuentro en el centro de España",
+    "seoTitle": "Casa rural en el centro de La Mancha, punto de encuentro",
+    "seoDescription": "Casa entera para 8 con piscina privada en el centro de La Mancha, a media distancia de Madrid, Valencia y Córdoba. Punto de encuentro en el centro de España.",
+    "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía",
+    "imageAlt": "Piscina privada de Casa Rural Eufemia, en el centro de La Mancha",
+    "h1": "Casa rural en el centro de La Mancha, a media distancia de Madrid, Valencia y Córdoba",
+    "lead": "Si vuestra familia o vuestros amigos viven en ciudades distintas, aquí quedáis a medio camino, en el centro de España, en una casa entera con piscina privada y sin que nadie haga un viaje interminable.",
+    "intro": "Mi casa suele ser un punto de encuentro para gente que sale de Madrid, de Andalucía o de la Comunidad Valenciana. Está en Arenales de San Gregorio, en pleno centro de La Mancha, a 13 km de los molinos de Campo de Criptana, de cuyo municipio formó parte hasta 1999. La autovía más cercana es la de los Viñedos.",
+    "tableTitle": "Cuánto se tarda",
+    "tableNote": "Tiempos aproximados en coche desde la casa.",
+    "rows": [
+      {
+        "from": "Desde Madrid",
+        "time": "Poco más de 2 horas"
+      },
+      {
+        "from": "Desde Valencia",
+        "time": "Unas 3 horas"
+      },
+      {
+        "from": "Desde Córdoba",
+        "time": "Unas 3 horas"
+      }
+    ],
+    "whyTitle": "Por qué funciona para quedar",
+    "why": [
+      "Casa entera para un solo grupo, hasta 8 personas: nadie más en la casa ni en la piscina.",
+      "Todo en una planta y sin escalones, con aparcamiento siempre en la puerta.",
+      "Patio con barbacoa y horno de leña para comer todos juntos.",
+      "A 13 km de los molinos de Campo de Criptana y a un cuarto de hora de Tomelloso, para no pasar el fin de semana solo en la casa."
+    ],
+    "calmTitle": "Para estar juntos y tranquilos",
+    "calm": "La casa es para familias y grupos tranquilos, no para fiestas. Se viene a comer, charlar y estar juntos sin molestar a nadie. La entrada es desde las 16:00 y la salida antes de las 11:00, y reservando directamente conmigo hay más flexibilidad si hay disponibilidad.",
+    "faqs": [
+      {
+        "question": "¿Cuánto se tarda desde Valencia o desde Córdoba?",
+        "answer": "Desde Valencia, unas 3 horas; desde Córdoba, también unas 3; desde Madrid, poco más de 2."
+      },
+      {
+        "question": "¿Cuál es la autovía más cercana?",
+        "answer": "La autovía de los Viñedos."
+      },
+      {
+        "question": "¿Se pueden hacer fiestas?",
+        "answer": "No. La casa es para familias y grupos tranquilos."
+      },
+      {
+        "question": "¿Cuántas personas caben y cuánto cuesta si somos 6?",
+        "answer": "Hasta 8, en 3 dormitorios y con 2 baños. El precio es el mismo para 6 que para 8: se alquila la casa entera. Con 6 estáis más cómodos, y está preparada para 8."
       }
     ]
   }

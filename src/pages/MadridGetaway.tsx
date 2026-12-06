@@ -5,8 +5,9 @@ import { Check } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import WhatsAppButton from "@/components/WhatsAppButton";
 import ContactForm from "@/components/ContactForm";
+import DirectBooking from "@/components/DirectBooking";
+import { WhatsAppIcon, whatsappLink } from "@/components/WhatsAppButton";
 import { Button } from "@/components/ui/button";
 import { MADRID_SLUG } from "@/lib/slugs";
 import esLocale from "@/i18n/locales/es.json";
@@ -31,6 +32,10 @@ interface MadridCopy {
   familiesTitle: string;
   families: string;
   tip: string;
+  planTitle: string;
+  planIntro: string;
+  plan: { day: string; text: string }[];
+  ctaTitle: string;
   faqs: { question: string; answer: string }[];
 }
 
@@ -169,12 +174,34 @@ const MadridGetaway = () => {
                 />
               </div>
 
+              <h2 className="mt-14 mb-3 font-display text-2xl font-light text-foreground sm:text-3xl">
+                {copy.planTitle}
+              </h2>
+              <p className="mb-6 font-light leading-relaxed text-muted-foreground">{copy.planIntro}</p>
+              <ol className="space-y-4">
+                {copy.plan.map((step) => (
+                  <li className="rounded-lg border border-border bg-card p-5" key={step.day}>
+                    <p className="font-display text-lg text-primary">{step.day}</p>
+                    <p className="mt-1 font-light leading-relaxed text-muted-foreground">{step.text}</p>
+                  </li>
+                ))}
+              </ol>
+
               <aside className="mt-10 rounded-xl border border-border bg-accent p-6 sm:p-7">
                 <p className="mb-2 text-sm tracking-[0.2em] text-primary">{t("nearby.tipTitle")}</p>
                 <p className="font-light leading-relaxed text-muted-foreground">{copy.tip}</p>
               </aside>
 
               <div className="mt-10 flex flex-wrap gap-3">
+                <a
+                  className="inline-flex items-center gap-2 rounded-md bg-[#25D366] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#20BA5A]"
+                  href={whatsappLink(t("whatsapp.messageMadrid"))}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  <WhatsAppIcon className="h-5 w-5" />
+                  {t("whatsapp.long")}
+                </a>
                 <Link to={`${ruta("/pricing")}#disponibilidad`}>
                   <Button className="font-light">{t("nearby.checkAvailability")}</Button>
                 </Link>
@@ -206,11 +233,11 @@ const MadridGetaway = () => {
             </div>
           </section>
 
+          <DirectBooking />
           <ContactForm />
         </main>
 
         <Footer />
-        <WhatsAppButton />
       </div>
     </>
   );

@@ -57,6 +57,7 @@ const Footer = () => {
   const landingLinks = [
     { to: ruta("/casa-rural-con-piscina-y-barbacoa"), label: t("poolBbq.breadcrumb") },
     { to: ruta("/escapada-rural-desde-madrid"), label: t("madrid.breadcrumb") },
+    { to: ruta("/casa-rural-centro-de-espana"), label: t("centro.breadcrumb") },
     { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
     { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
     { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },
@@ -216,6 +217,9 @@ const Footer = () => {
         <div className="mt-12 flex flex-col gap-3 border-t border-background/15 pt-6 text-xs text-background/55 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} Casa Rural Eufemia. {t("footer.rights")}
+          </p>
+          <p>
+            {t("footer.registry")}: 13012120287
           </p>
           <p>{t("footer.tagline")}</p>
           {/* El otro idioma, también aquí abajo: mucha gente baja al pie a
