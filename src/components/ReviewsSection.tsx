@@ -6,6 +6,31 @@ import { Card, CardContent } from "@/components/ui/card";
 const GOOGLE_MAPS_REVIEW_URL =
   "https://www.google.com/maps/search/?api=1&query=Casa+Rural+Eufemia,+Calle+Juan+Jos%C3%A9+Jim%C3%A9nez+4,+13619+Arenales+de+San+Gregorio,+Ciudad+Real,+Espa%C3%B1a&query_place_id=ChIJbSYSx-1VaA0RKuoR6Iyw8fI";
 
+/**
+ * Reseñas reales de Google que los propios huéspedes escribieron, copiadas
+ * tal cual (Silvia las envió el 6/12/2026). Se muestran mientras no esté
+ * puesta la clave GOOGLE_MAPS_API_KEY; con la clave, mandan las de Google.
+ * No se retoca ni una palabra: son de quien las escribió.
+ */
+const RESENAS_DE_HUESPEDES: { author: string; text: string }[] = [
+  {
+    author: "Carlos G.",
+    text: "Estuvimos un fin de semana y nos gustó muchísimo la experiencia, la casa tiene de todo, camas muy cómodas, un salón muy acogedor con una decoración exquisita, cocina muy bien equipada y el patio con su piscina y barbacoa para disfrutarla, todo hecho con una decoración cuidada, además de estar en un pueblo muy tranquilo donde el silencio y la tranquilidad es muy agradable y muy cerca de sitios muy bonitos y turísticos como Campo de Criptana, lagunas de Ruidera, ah y Silvia la casera muy atenta y agradable, volveremos.",
+  },
+  {
+    author: "Salvador B.",
+    text: "Magnífico fin de semana en casa Eufemia. Silvia se ha portado genial con nosotros, siempre atenta a cualquier cosa que necesitásemos y hasta el último día siempre disponible. La casa es muy bonita y el patio trasero una maravilla, sobre todo la piscina. Fuimos para la Titán de la mancha y no descartamos volver, ya sea para carreras o de salida de fin de semana.",
+  },
+  {
+    author: "Diego M.",
+    text: "Pasamos un fin de semana en casa Eufemia y fue genial. Una casa muy recomendable y completa. Agradecer a Silvia por cada detalle y gesto que tuvo con nosotros. Pudimos disfrutar mucho del jardín, con barbacoa e incluso pudimos hacer una paella (la casa está completamente equipada). Muy cerca de los molinos de Campo de Criptana donde el ambiente y el atardecer es muy bonito! Ojalá repetir pronto!",
+  },
+  {
+    author: "Inma R.",
+    text: "Estuve hace unos meses con mi chico y me encantó. La casa es espectacular, se está muy tranquilo y los dueños son increíbles. Sin duda lo recomiendo 100%.",
+  },
+];
+
 type GoogleReview = {
   author: string;
   authorUri?: string | null;
@@ -49,6 +74,7 @@ const ReviewsSection = () => {
         ordering: "Google Maps selects up to five reviews by relevance. Only reviews with text are shown here.",
         reviewLink: "Read this review on Google Maps",
         viewAll: "View all reviews",
+        spanishNote: "Reviews written in Spanish by our guests on Google Maps.",
       }
     : {
         eyebrow: "Reseñas de Google Maps",
@@ -60,9 +86,10 @@ const ReviewsSection = () => {
         ordering: "Google Maps selecciona hasta cinco reseñas por relevancia. Aquí se muestran las que tienen texto.",
         reviewLink: "Leer esta reseña en Google Maps",
         viewAll: "Ver todas las reseñas",
+        spanishNote: "",
       };
   const [reviewsData, setReviewsData] = useState<ReviewsResponse | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(false);
   const reviewsSubtitle = t("reviews.subtitle").replace("Casa Eufemia", "Casa Rural Eufemia");
 
   useEffect(() => {
@@ -170,17 +197,23 @@ const ReviewsSection = () => {
             ))}
           </div>
         ) : (
-          <Card className="mx-auto max-w-3xl border-border bg-card shadow-sm">
-            <CardContent className="p-8 text-center sm:p-10">
-              <Quote className="mx-auto mb-5 h-8 w-8 text-primary" aria-hidden="true" />
-              <h3 className="mb-3 font-display text-2xl font-light text-foreground">
-                {copy.fallbackTitle}
-              </h3>
-              <p className="mx-auto max-w-xl font-light leading-relaxed text-muted-foreground">
-                {copy.fallbackText}
-              </p>
-            </CardContent>
-          </Card>
+          <div className="grid gap-6 md:grid-cols-2">
+            {RESENAS_DE_HUESPEDES.map((review) => (
+              <Card key={review.author} className="flex h-full border-border bg-card shadow-sm">
+                <CardContent className="flex h-full flex-col p-7">
+                  <Quote className="mb-5 h-7 w-7 text-primary/70" aria-hidden="true" />
+                  <RatingStars rating={5} label={copy.ratingAria(5)} />
+                  <blockquote className="mt-5 flex-1 text-sm font-light leading-relaxed text-muted-foreground">
+                    “{review.text}”
+                  </blockquote>
+                  <p className="mt-6 border-t border-border pt-4 font-medium text-foreground">{review.author}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        )}
+        {!hasLiveReviews && !isLoading && copy.spanishNote && (
+          <p className="mt-4 text-center text-xs text-muted-foreground">{copy.spanishNote}</p>
         )}
 
         <div className="mt-9 text-center">
