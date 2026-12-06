@@ -15,7 +15,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
     },
     gallery: {
       title: "Galería Casa Rural Eufemia | Arenales de San Gregorio",
-      description: "Fotos de Casa Rural Eufemia: piscina privada, jardín, barbacoa, dos baños y estancias para hasta 8 personas en Ciudad Real.",
+      description: "Fotos de Casa Rural Eufemia: piscina privada, patio con barbacoa, jardín, salón y dormitorios para 8 personas. Mira la casa antes de reservar.",
       keywords: "galería casa rural eufemia, fotos casa rural Ciudad Real, piscina privada casa rural, jardín y barbacoa, casa rural con dos baños, casa rural pet friendly",
     },
     blog: {
@@ -24,8 +24,8 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
       keywords: "turismo Ciudad Real, experiencias rurales, gastronomía La Mancha, que hacer en Ciudad Real, rutas turísticas, actividades rurales España",
     },
     pricing: {
-      title: "Precios y disponibilidad de la casa entera",
-      description: "La casa entera para 8 personas, con piscina privada y barbacoa. Dime tus fechas por WhatsApp y te digo el precio y si está libre, sin intermediarios.",
+      title: "Precio casa rural para 8 con piscina: desde 180 € la noche",
+      description: "Casa entera para 8 con piscina privada y barbacoa desde 180 € la noche, unos 22 € por persona. Reserva directa con Silvia, sin comisiones de portales.",
       keywords: "precios Casa Rural Eufemia, tarifas casa rural, alojamiento Ciudad Real, casa rural pet friendly, casa rural con dos baños, reservar casa rural",
     },
   },
@@ -37,7 +37,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
     },
     gallery: {
       title: "Casa Rural Eufemia gallery | Arenales de San Gregorio",
-      description: "Photos of Casa Rural Eufemia: private pool, garden, barbecue, two bathrooms and rooms for up to 8 guests in Ciudad Real.",
+      description: "Photos of Casa Rural Eufemia: private pool, patio with barbecue, garden, living room and bedrooms for 8 guests. See the house before you book.",
       keywords: "Casa Rural Eufemia gallery, rural house photos Ciudad Real, private pool rural house, garden and barbecue, pet friendly rural house, rural house two bathrooms",
     },
     blog: {
@@ -46,8 +46,8 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
       keywords: "tourism Ciudad Real, rural experiences, La Mancha gastronomy, what to do in Ciudad Real, tourist routes, rural activities Spain",
     },
     pricing: {
-      title: "Prices and availability for the whole house",
-      description: "The whole house for 8, with a private pool and barbecue. Send me your dates on WhatsApp and I will tell you the price and whether it is free.",
+      title: "Price: whole house for 8 with pool, from €180 a night",
+      description: "Whole house for 8 with a private pool and barbecue from €180 a night, about €22 each. Book direct with Silvia, no portal commission.",
       keywords: "Casa Rural Eufemia rates, rural house prices, Ciudad Real accommodation, pet friendly rural house, rural house two bathrooms, book rural house",
     },
   },

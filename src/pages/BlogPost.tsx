@@ -7,6 +7,7 @@ import SEO from "@/components/SEO";
 import { useBlogPosts } from "@/hooks/useBlogPosts";
 import NotFound from "@/pages/NotFound";
 import { useLocalePath } from "@/hooks/useLocalePath";
+import { nearbyTowns } from "@/data/nearbyTowns";
 
 
 const BlogPost = () => {
@@ -35,6 +36,9 @@ const BlogPost = () => {
   }
 
   const { title, excerpt, content } = post;
+  // La página de la casa cercana a este lugar, si la hay (Campo de Criptana,
+  // Tomelloso). Si no, se enlaza «qué ver cerca».
+  const nearbyTown = nearbyTowns.find((town) => town.guideSlug === post.id);
 
 
   const formatContent = (text: string) => {
@@ -225,6 +229,34 @@ const BlogPost = () => {
           </div>
         </div>
       </article>
+
+      {/* Dónde dormir: lleva al lector de la guía a la página de la casa */}
+      <section className="py-14">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto rounded-2xl border border-border bg-card p-8 md:p-10 text-center">
+            <h2 className="text-2xl md:text-3xl font-light tracking-tight text-foreground mb-4">
+              {t('blogPost.sleepTitle')}
+            </h2>
+            <p className="text-muted-foreground font-light leading-relaxed max-w-2xl mx-auto mb-8">
+              {t('blogPost.sleepText')}
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <Link
+                to={ruta("/pricing")}
+                className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
+              >
+                {t('blogPost.seePricing')}
+              </Link>
+              <Link
+                to={ruta(nearbyTown ? `/${nearbyTown.slug}` : "/que-ver-cerca")}
+                className="inline-flex items-center justify-center rounded-md border border-primary px-7 py-3.5 text-sm font-medium text-primary transition-colors hover:bg-primary/10"
+              >
+                {nearbyTown ? t(`nearby.${nearbyTown.key}.breadcrumb`) : t('blogPost.seeSights')}
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Related Posts */}
       <section className="py-16 bg-muted/30">
