@@ -936,5 +936,66 @@
     "stay": "Reservando directamente 5 noches o más, una experiencia de regalo, a elegir.",
     "ctaExperiences": "Ver las experiencias",
     "ctaNearby": "Qué ver cerca"
+  },
+  "centro": {
+    "breadcrumb": "Punto de encuentro en el centro de España",
+    "seoTitle": "Casa rural en el centro de España, punto de encuentro",
+    "seoDescription": "Casa entera para 8 con piscina privada en el centro de La Mancha: a 2 horas de Madrid y a unas 3 de Valencia y Córdoba. Punto de encuentro para familias y amigos.",
+    "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía",
+    "imageAlt": "Piscina privada de Casa Rural Eufemia, en el centro de La Mancha",
+    "h1": "Casa rural en el centro de España: el punto de encuentro de La Mancha",
+    "lead": "Si vuestra familia o vuestros amigos viven en ciudades distintas, aquí quedáis a unas horas de cada uno, en una casa entera y con piscina privada, sin que nadie haga un viaje interminable.",
+    "intro": "Mi casa suele ser un punto de encuentro para gente que sale de Madrid, de Andalucía, de la Comunidad Valenciana o de Extremadura. Está en Arenales de San Gregorio, junto a Campo de Criptana, en pleno centro de La Mancha, y la autovía más cercana es la de los Viñedos.",
+    "tableTitle": "Cuánto se tarda desde cada sitio",
+    "tableNote": "Distancias en coche desde la casa, aproximadas.",
+    "rows": [
+      {
+        "from": "Madrid",
+        "km": "176 km",
+        "time": "Poco más de 2 horas"
+      },
+      {
+        "from": "Valencia",
+        "km": "269 km",
+        "time": "3 horas"
+      },
+      {
+        "from": "Córdoba",
+        "km": "288 km",
+        "time": "2 h 58 min"
+      },
+      {
+        "from": "Mérida",
+        "km": "426 km",
+        "time": "4 horas"
+      }
+    ],
+    "whyTitle": "Por qué funciona para quedar",
+    "why": [
+      "Casa entera para un solo grupo, hasta 8 personas: nadie más en la casa ni en la piscina.",
+      "Todo en una planta y sin escalones, con aparcamiento siempre en la puerta.",
+      "Patio con barbacoa y horno de leña para comer todos juntos.",
+      "A 13 km de los molinos de Campo de Criptana y a un cuarto de hora de Tomelloso, para no pasar el fin de semana solo en la casa."
+    ],
+    "calmTitle": "Para estar juntos y tranquilos",
+    "calm": "La casa es para familias y grupos tranquilos, no para fiestas. Se viene a comer, charlar y estar juntos sin molestar a nadie. La entrada es desde las 16:00 y la salida antes de las 11:00, y reservando directamente conmigo hay más flexibilidad si hay disponibilidad.",
+    "faqs": [
+      {
+        "question": "¿Cuánto se tarda desde Valencia o desde Córdoba?",
+        "answer": "Desde Valencia, unos 269 km y 3 horas. Desde Córdoba, unos 288 km y 2 horas y 58 minutos. Desde Madrid, 176 km y poco más de 2 horas."
+      },
+      {
+        "question": "¿Cuál es la autovía más cercana?",
+        "answer": "La autovía de los Viñedos."
+      },
+      {
+        "question": "¿Se pueden hacer fiestas?",
+        "answer": "No. La casa es para familias y grupos tranquilos."
+      },
+      {
+        "question": "¿Cuántas personas caben?",
+        "answer": "Hasta 8, en 3 dormitorios y con 2 baños. Se alquila siempre entera, para un solo grupo."
+      }
+    ]
   }
 }

@@ -936,5 +936,66 @@
     "stay": "Book direct for 5 nights or more and one experience is on me, your pick.",
     "ctaExperiences": "See the experiences",
     "ctaNearby": "What to see nearby"
+  },
+  "centro": {
+    "breadcrumb": "Meeting point in the centre of Spain",
+    "seoTitle": "Rural house in the centre of Spain, a meeting point",
+    "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha: 2 hours from Madrid and about 3 from Valencia and Córdoba. A meeting point for families and friends.",
+    "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house",
+    "imageAlt": "Private pool at Casa Rural Eufemia, in the heart of La Mancha",
+    "h1": "Rural house in the centre of Spain: La Mancha's meeting point",
+    "lead": "If your family or friends live in different cities, this is where you meet, a few hours from each of you, in a whole house with a private pool and nobody making an endless drive.",
+    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia, the Valencian Community or Extremadura. It is in Arenales de San Gregorio, next to Campo de Criptana, in the heart of La Mancha, and the nearest motorway is the Autovía de los Viñedos.",
+    "tableTitle": "How long it takes from each place",
+    "tableNote": "Approximate driving distances from the house.",
+    "rows": [
+      {
+        "from": "Madrid",
+        "km": "176 km",
+        "time": "A little over 2 hours"
+      },
+      {
+        "from": "Valencia",
+        "km": "269 km",
+        "time": "3 hours"
+      },
+      {
+        "from": "Córdoba",
+        "km": "288 km",
+        "time": "2 h 58 min"
+      },
+      {
+        "from": "Mérida",
+        "km": "426 km",
+        "time": "4 hours"
+      }
+    ],
+    "whyTitle": "Why it works for getting together",
+    "why": [
+      "A whole house for one group, up to 8 guests: nobody else in the house or the pool.",
+      "Everything on one floor and step-free, with parking always at the door.",
+      "A courtyard with a barbecue and a wood-fired oven to eat all together.",
+      "13 km from the Campo de Criptana windmills and a quarter of an hour from Tomelloso, so the weekend is not just the house."
+    ],
+    "calmTitle": "To be together and keep it calm",
+    "calm": "The house is for families and quiet groups, not for parties. You come to eat, talk and be together without disturbing anyone. Check-in is from 16:00 and check-out before 11:00, and booking directly with me gives more flexibility when available.",
+    "faqs": [
+      {
+        "question": "How long does it take from Valencia or Córdoba?",
+        "answer": "From Valencia, about 269 km and 3 hours. From Córdoba, about 288 km and 2 hours 58 minutes. From Madrid, 176 km and a little over 2 hours."
+      },
+      {
+        "question": "Which is the nearest motorway?",
+        "answer": "The Autovía de los Viñedos."
+      },
+      {
+        "question": "Are parties allowed?",
+        "answer": "No. The house is for families and quiet groups."
+      },
+      {
+        "question": "How many people does it sleep?",
+        "answer": "Up to 8, in 3 bedrooms with 2 bathrooms. It is always rented whole, for one group only."
+      }
+    ]
   }
 }
