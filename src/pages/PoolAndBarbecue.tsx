@@ -5,7 +5,6 @@ import { Check } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import WhatsAppButton from "@/components/WhatsAppButton";
 import ContactForm from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { POOL_BBQ_SLUG } from "@/lib/slugs";
@@ -188,7 +187,6 @@ const PoolAndBarbecue = () => {
         </main>
 
         <Footer />
-        <WhatsAppButton />
       </div>
     </>
   );

@@ -18,7 +18,7 @@
   "about": {
     "title": "Te doy la bienvenida",
     "welcomeHeading": "La casa de mi abuela, para que la disfrutéis vosotros",
-    "welcomeP1": "Esta casa era de mi abuela Eufemia, y aquí pasé todos los veranos de mi infancia. Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
+    "welcomeP1": "Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
     "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa con horno de leña y la piscina.",
     "welcomeP3": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche, y a un cuarto de hora de Tomelloso. Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
     "welcomeSignoff": "Casa Eufemia. Donde nacen los recuerdos.",
@@ -547,7 +547,35 @@
     },
     "note": "Sin comisión de portales: reservas conmigo y lo que te ahorras se queda en tu viaje.",
     "cta": "Ver fechas libres",
-    "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia."
+    "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia.",
+    "compare": {
+      "title": "Reservar directamente conmigo",
+      "portals": "En un portal",
+      "direct": "Conmigo",
+      "rows": [
+        {
+          "label": "Tu mascota",
+          "portals": "20 € de suplemento",
+          "direct": "Sin suplemento"
+        },
+        {
+          "label": "Entrada y salida",
+          "portals": "Entrada desde las 16:00 y salida antes de las 11:00",
+          "direct": "Flexibles, según disponibilidad"
+        },
+        {
+          "label": "Experiencia manchega",
+          "portals": "No incluida",
+          "direct": "Gratis: una desde 5 noches, dos desde 10"
+        },
+        {
+          "label": "Con quién hablas",
+          "portals": "A través del portal",
+          "direct": "Conmigo, antes y durante tu estancia"
+        }
+      ]
+    },
+    "ctaSilvia": "Consulta disponibilidad directamente con Silvia"
   },
   "madrid": {
     "breadcrumb": "Escapada desde Madrid",
@@ -585,7 +613,28 @@
         "question": "¿Cuántas noches merece la pena desde Madrid?",
         "answer": "Con dos noches se disfruta, pero desde tres el viaje se nota mucho menos y da tiempo a ver los molinos, Tomelloso y Ruidera sin prisa. Desde cinco noches incluyo una experiencia manchega gratis."
       }
-    ]
+    ],
+    "planTitle": "Un plan de jueves a domingo",
+    "planIntro": "Así lo suelen aprovechar las familias que vienen de Madrid. Es una idea, no un horario: te ayudo a ajustarlo a vuestras edades y a la época.",
+    "plan": [
+      {
+        "day": "Jueves",
+        "text": "Salís de Madrid, llegáis con luz (entrada desde las 16:00), os instaláis y cenáis tranquilos en casa."
+      },
+      {
+        "day": "Viernes",
+        "text": "Los molinos de Campo de Criptana, a 13 km, y un paseo por el Albaicín."
+      },
+      {
+        "day": "Sábado",
+        "text": "Tomelloso, a un cuarto de hora: las cuevas y la ruta de tapas con vino, queso, aceite y pistachos. Si preferís agua, las Lagunas de Ruidera, a 70 km, piden el día entero."
+      },
+      {
+        "day": "Domingo",
+        "text": "Una mañana sin prisa y vuelta a Madrid. Si reserváis directamente, la salida puede ser más tarde si hay disponibilidad."
+      }
+    ],
+    "ctaTitle": "¿Venís desde Madrid?"
   },
   "experiences": {
     "breadcrumb": "Experiencias",
@@ -849,5 +898,33 @@
         ]
       }
     ]
+  },
+  "whatsapp": {
+    "long": "Consulta disponibilidad directamente con Silvia",
+    "short": "Habla con Silvia",
+    "message": "Hola Silvia, quería consultar disponibilidad en Casa Rural Eufemia.",
+    "messageMadrid": "Hola Silvia, somos una familia de Madrid y queríamos consultar disponibilidad en Casa Rural Eufemia."
+  },
+  "story": {
+    "eyebrow": "La historia de la casa",
+    "title": "Eufemia era mi abuela",
+    "quote": "Aquí pasé todos los veranos de mi infancia.",
+    "p1": "La casa se llama Eufemia por mi abuela materna. De pequeña pasaba aquí todas las vacaciones y todos los veranos, con mis abuelos.",
+    "p2": "Por eso no es un alojamiento más para mí. Es la casa de mi familia, y la alquilo entera para que durante unos días sea la vuestra.",
+    "p3": "Cuando reservas conmigo, hablas con la nieta de Eufemia."
+  },
+  "lamancha": {
+    "eyebrow": "Experiencias manchegas",
+    "title": "Mucho más que una escapada: descubre La Mancha de mi mano",
+    "lead": "No te entrego unas llaves y desaparezco. Te cuento qué merece la pena según la época y cuántas noches os quedéis, y lo organizo yo contigo.",
+    "items": [
+      "Experiencias gastronómicas, culturales, agrícolas y deportivas",
+      "Cuevas-bodega de Tomelloso y bodegas de la zona",
+      "Los molinos de Campo de Criptana y los sitios que te recomiendo",
+      "Actividades a medida de la duración de vuestra estancia"
+    ],
+    "stay": "Con 5 noches reservando directamente, una experiencia de regalo; con 10, dos.",
+    "ctaExperiences": "Ver las experiencias",
+    "ctaNearby": "Qué ver cerca"
   }
 }

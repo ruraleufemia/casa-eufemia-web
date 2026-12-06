@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { HelmetProvider, type HelmetServerState } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 import ScrollToTop from "@/components/ScrollToTop";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { langOf } from "@/lib/locales";
 import Index from "./pages/Index";
 import Gallery from "./pages/Gallery";
@@ -101,6 +102,7 @@ export const AppRoutes = () => {
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <WhatsAppButton />
     </Suspense>
   );
 };

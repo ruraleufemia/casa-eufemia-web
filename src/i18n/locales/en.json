@@ -18,7 +18,7 @@
   "about": {
     "title": "Welcome",
     "welcomeHeading": "My grandmother's house, for you to enjoy",
-    "welcomeP1": "This was my grandmother Eufemia's house, and I spent every summer of my childhood here. Now I rent it out whole: for a few days it is yours, with no sharing the pool or the courtyard table with anyone.",
+    "welcomeP1": "Now I rent it out whole: for a few days it is yours, with no sharing the pool or the courtyard table with anyone.",
     "welcomeP2": "Everything is on one floor: three bedrooms, two bathrooms, a La Mancha sitting room and a kitchen you can really cook in. Outside there is the courtyard with its stone tables, the garden, the barbecue with a wood oven, and the pool.",
     "welcomeP3": "We are in Arenales de San Gregorio, 13 km from Campo de Criptana, under ten minutes by car, and fifteen from Tomelloso. I will help you settle the dates and work out what is worth seeing depending on when you come.",
     "welcomeSignoff": "Casa Rural Eufemia. Where memories begin.",
@@ -547,7 +547,35 @@
     },
     "note": "No booking-site commission: book with me and what you save stays in your trip.",
     "cta": "See available dates",
-    "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia."
+    "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia.",
+    "compare": {
+      "title": "Booking directly with me",
+      "portals": "On a booking site",
+      "direct": "With me",
+      "rows": [
+        {
+          "label": "Your dog",
+          "portals": "€20 surcharge",
+          "direct": "No surcharge"
+        },
+        {
+          "label": "Check-in and check-out",
+          "portals": "Check-in from 16:00, check-out before 11:00",
+          "direct": "Flexible, subject to availability"
+        },
+        {
+          "label": "La Mancha experience",
+          "portals": "Not included",
+          "direct": "Free: one from 5 nights, two from 10"
+        },
+        {
+          "label": "Who you talk to",
+          "portals": "Through the booking site",
+          "direct": "Me, before and during your stay"
+        }
+      ]
+    },
+    "ctaSilvia": "Check availability directly with Silvia"
   },
   "madrid": {
     "breadcrumb": "Getaway from Madrid",
@@ -585,7 +613,28 @@
         "question": "How many nights are worth it from Madrid?",
         "answer": "Two nights work well, but from three the journey matters far less and you have time for the windmills, Tomelloso and Ruidera without rushing. From five nights I include a free La Mancha experience."
       }
-    ]
+    ],
+    "planTitle": "A Thursday-to-Sunday plan",
+    "planIntro": "This is how families coming from Madrid often make the most of it. It is an idea, not a timetable: I will help you adjust it to your ages and the season.",
+    "plan": [
+      {
+        "day": "Thursday",
+        "text": "Leave Madrid, arrive in daylight (check-in from 16:00), settle in and have a quiet dinner at the house."
+      },
+      {
+        "day": "Friday",
+        "text": "The windmills of Campo de Criptana, 13 km away, and a stroll through the Albaicín."
+      },
+      {
+        "day": "Saturday",
+        "text": "Tomelloso, a quarter of an hour away: the caves and a tapas route with wine, cheese, olive oil and pistachios. If you prefer water, the Lagunas de Ruidera, 70 km away, deserve a whole day."
+      },
+      {
+        "day": "Sunday",
+        "text": "An unhurried morning and the drive back to Madrid. If you book directly, check-out can be later when available."
+      }
+    ],
+    "ctaTitle": "Coming from Madrid?"
   },
   "experiences": {
     "breadcrumb": "Experiences",
@@ -849,5 +898,33 @@
         ]
       }
     ]
+  },
+  "whatsapp": {
+    "long": "Check availability directly with Silvia",
+    "short": "Chat with Silvia",
+    "message": "Hi Silvia, I'd like to check availability at Casa Rural Eufemia.",
+    "messageMadrid": "Hi Silvia, we're a family coming from Madrid and would like to check availability at Casa Rural Eufemia."
+  },
+  "story": {
+    "eyebrow": "The story of the house",
+    "title": "Eufemia was my grandmother",
+    "quote": "I spent every summer of my childhood here.",
+    "p1": "The house is called Eufemia after my maternal grandmother. As a child I spent all my holidays and summers here, with my grandparents.",
+    "p2": "That is why it is not just another rental for me. It is my family's house, and I rent it out whole so that for a few days it can be yours.",
+    "p3": "When you book with me, you talk to Eufemia's granddaughter."
+  },
+  "lamancha": {
+    "eyebrow": "La Mancha experiences",
+    "title": "Much more than a getaway: discover La Mancha with me",
+    "lead": "I don't hand you the keys and disappear. I tell you what is worth doing depending on the season and how many nights you stay, and I organise it with you.",
+    "items": [
+      "Food, cultural, farming and active experiences",
+      "Tomelloso wine caves and local wineries",
+      "The windmills of Campo de Criptana and the places I recommend",
+      "Activities tailored to the length of your stay"
+    ],
+    "stay": "Book direct for 5 nights and one experience is on me; for 10 nights, two.",
+    "ctaExperiences": "See the experiences",
+    "ctaNearby": "What to see nearby"
   }
 }
