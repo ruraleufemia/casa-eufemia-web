@@ -218,6 +218,9 @@ const Footer = () => {
           <p>
             © {new Date().getFullYear()} Casa Rural Eufemia. {t("footer.rights")}
           </p>
+          <p>
+            {t("footer.registry")}: 13012120287
+          </p>
           <p>{t("footer.tagline")}</p>
           {/* El otro idioma, también aquí abajo: mucha gente baja al pie a
               buscar precisamente esto, y a Google le da un enlace más por

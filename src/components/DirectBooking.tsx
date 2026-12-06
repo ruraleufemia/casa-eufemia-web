@@ -34,6 +34,9 @@ const DirectBooking = () => {
                 {t("direct.priceUnit")}
               </span>
             </p>
+            <p className="mt-2 text-base text-primary-foreground/90 sm:text-lg">
+              {t("direct.pricePerPerson")}
+            </p>
             <div className="mt-7 max-w-3xl overflow-hidden rounded-lg border border-primary-foreground/25">
               <div className="hidden grid-cols-3 bg-primary-foreground/10 text-sm uppercase tracking-wider sm:grid">
                 <p className="px-4 py-2.5 font-medium text-primary-foreground">{t("direct.compare.title")}</p>

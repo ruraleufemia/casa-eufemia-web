@@ -132,6 +132,7 @@
     "contact": "Contact",
     "followUs": "Follow Us",
     "reviewUs": "Rate us",
+    "registry": "Tourism Registry",
     "rights": "All rights reserved.",
     "theHouse": "The house"
   },
@@ -545,6 +546,7 @@
   "direct": {
     "eyebrow": "Book direct",
     "priceFrom": "From €180 a night",
+    "pricePerPerson": "From about €22 per person per night with 8",
     "priceUnit": "the whole house, no booking-site commission.",
     "perks": {
       "flexible": "Flexible check-in and check-out",

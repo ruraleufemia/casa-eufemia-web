@@ -132,6 +132,7 @@
     "contact": "Contacto",
     "followUs": "Síguenos",
     "reviewUs": "Valóranos",
+    "registry": "Registro de Turismo",
     "rights": "Todos los derechos reservados.",
     "theHouse": "La casa"
   },
@@ -545,6 +546,7 @@
   "direct": {
     "eyebrow": "Reserva directa",
     "priceFrom": "Desde 180 € la noche",
+    "pricePerPerson": "Desde unos 22 € por persona y noche con 8",
     "priceUnit": "la casa entera, sin comisión de portales.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
