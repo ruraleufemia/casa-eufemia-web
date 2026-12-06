@@ -61,7 +61,7 @@
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "One full indoor bathroom and an additional outdoor bathroom in the patio.",
     "petsTitle": "Pet friendly",
-    "petsDesc": "Pets are welcome by prior arrangement; an additional supplement may apply.",
+    "petsDesc": "One pet free per booking, by prior arrangement.",
     "poolBbqLink": "See the pool, the barbecue and the wood oven",
     "cribTitle": "Free cot",
     "cribDesc": "Tell me when you book and I'll have it ready."
@@ -250,8 +250,8 @@
   },
   "seo": {
     "home": {
-      "title": "Family house for 8 with pool and barbecue",
-      "description": "Family holiday home for 8 with a private pool, garden and barbecue, 13 km from the Campo de Criptana windmills and just over two hours from Madrid.",
+      "title": "Rural house for 8 with private pool and wood-fired oven",
+      "description": "Whole house for 8 with private pool, garden, barbecue and wood-fired oven, 2 hours from Madrid. Book direct, no commission.",
       "keywords": "rural house Ciudad Real, rural house Arenales de San Gregorio, rural house near Tomelloso, rural house for 8 people, private pool rural house Ciudad Real"
     },
     "gallery": {
@@ -291,7 +291,7 @@
         "Barbecue and wood oven under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
         "Village quiet, with the windmills still a short drive away.",
-        "Pets by prior arrangement, with no surcharge when you book directly with us."
+        "One pet free, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Campo de Criptana",
       "whatToSee": "The windmills on the ridge and their sunset are the main draw, but the whitewashed Albaicín quarter is worth a walk, and El Toboso is very close. From the house you can also reach Tomelloso, with its wine caves and wineries, and the Lagunas de Ruidera.",
@@ -307,7 +307,7 @@
         },
         {
           "question": "Can I bring my dog?",
-          "answer": "Yes, by prior arrangement. If you book directly with us there is no pet surcharge; just let me know beforehand."
+          "answer": "Yes, by prior arrangement: one pet per booking, free of charge, small or calm. Let me know beforehand so I can arrange it."
         },
         {
           "question": "What is the minimum stay?",
@@ -334,7 +334,7 @@
         "Barbecue and wood oven under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
         "Free parking at the door and a quiet village to sleep in.",
-        "Pets by prior arrangement, with no surcharge on direct bookings."
+        "One pet free, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Tomelloso",
       "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
@@ -358,7 +358,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Better terms than the booking portals: your dog does not pay the €20 surcharge and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     },
@@ -377,7 +377,7 @@
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
         "A properly equipped kitchen, for when you come back loaded from the winery.",
         "Free parking right at the door: the house opens onto two streets.",
-        "One pet welcome, with no surcharge if you book directly."
+        "One pet free, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
@@ -401,7 +401,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Better terms than the booking portals: your dog does not pay the €20 surcharge and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     }
@@ -463,14 +463,14 @@
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
     "seoTitle": "Dog-friendly holiday home in La Mancha",
-    "seoDescription": "Whole house with an enclosed courtyard and garden where your dog stays at no extra charge when you book directly. Up to 8 guests, private pool, in La Mancha.",
+    "seoDescription": "Whole house with an enclosed courtyard and garden where your dog stays free: one pet per booking, by prior arrangement. Up to 8 guests, private pool, in La Mancha.",
     "seoKeywords": "dog friendly country house Spain, pet friendly rural house Ciudad Real, rural house with dogs La Mancha, pet friendly accommodation Campo de Criptana",
     "h1": "A country house that welcomes dogs, with an enclosed courtyard and garden",
-    "lead": "Maya lives here, so I know what it is to look for somewhere with a dog. Book directly with me and your dog pays no surcharge.",
+    "lead": "Maya lives here, so I know what it is to look for somewhere with a dog. One pet per booking is free, with no surcharge.",
     "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they charge per night, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
     "rulesTitle": "How it works, no small print",
     "bullets": [
-      "No pet surcharge when you book directly with me, by WhatsApp or through the form.",
+      "One pet free per booking, no surcharge, by prior arrangement: small or calm dogs.",
       "The courtyard and garden are enclosed, so your dog can be off the lead without escaping.",
       "The whole house is yours: no crossing paths with other guests or other animals.",
       "Everything is on one floor, no stairs, which older dogs appreciate.",
@@ -483,7 +483,7 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "Nothing, if you book directly with me, by WhatsApp or through the form. Through a booking portal it is €20, so coming here saves you that."
+        "answer": "Nothing: one pet per booking is free, however you book. Just ask beforehand. I accept small or calm dogs, and not breeds classed as potentially dangerous."
       },
       {
         "question": "Is there a size or number limit?",
@@ -548,7 +548,7 @@
     "priceUnit": "the whole house, no booking-site commission.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
-      "pets": "Your dog stays free",
+      "pets": "Your pet, free",
       "experience": "A free La Mancha experience from 5 nights"
     },
     "note": "No booking-site commission: book with me and what you save stays in your trip.",
@@ -559,11 +559,6 @@
       "portals": "On a booking site",
       "direct": "With me",
       "rows": [
-        {
-          "label": "Your dog",
-          "portals": "€20 surcharge",
-          "direct": "No surcharge"
-        },
         {
           "label": "Check-in and check-out",
           "portals": "Check-in from 16:00, check-out before 11:00",
@@ -939,35 +934,27 @@
   },
   "centro": {
     "breadcrumb": "Meeting point in the centre of Spain",
-    "seoTitle": "Rural house in the centre of Spain, a meeting point",
-    "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha: 2 hours from Madrid and about 3 from Valencia and Córdoba. A meeting point for families and friends.",
+    "seoTitle": "Rural house in the heart of La Mancha, a meeting point",
+    "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha, halfway between Madrid, Valencia and Córdoba. A meeting point in the centre of Spain.",
     "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house",
     "imageAlt": "Private pool at Casa Rural Eufemia, in the heart of La Mancha",
-    "h1": "Rural house in the centre of Spain: La Mancha's meeting point",
-    "lead": "If your family or friends live in different cities, this is where you meet, a few hours from each of you, in a whole house with a private pool and nobody making an endless drive.",
-    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia, the Valencian Community or Extremadura. It is in Arenales de San Gregorio, next to Campo de Criptana, in the heart of La Mancha, and the nearest motorway is the Autovía de los Viñedos.",
-    "tableTitle": "How long it takes from each place",
-    "tableNote": "Approximate driving distances from the house.",
+    "h1": "Rural house in the heart of La Mancha, within easy reach of Madrid, Valencia and Córdoba",
+    "lead": "If your family or friends live in different cities, this is where you meet halfway, in the centre of Spain, in a whole house with a private pool and nobody making an endless drive.",
+    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia or the Valencian Community. It is in Arenales de San Gregorio, in the heart of La Mancha, 13 km from the Campo de Criptana windmills, whose municipality it was part of until 1999. The nearest motorway is the Autovía de los Viñedos.",
+    "tableTitle": "How long it takes",
+    "tableNote": "Approximate driving times from the house.",
     "rows": [
       {
-        "from": "Madrid",
-        "km": "176 km",
+        "from": "From Madrid",
         "time": "A little over 2 hours"
       },
       {
-        "from": "Valencia",
-        "km": "269 km",
-        "time": "3 hours"
+        "from": "From Valencia",
+        "time": "About 3 hours"
       },
       {
-        "from": "Córdoba",
-        "km": "288 km",
-        "time": "2 h 58 min"
-      },
-      {
-        "from": "Mérida",
-        "km": "426 km",
-        "time": "4 hours"
+        "from": "From Córdoba",
+        "time": "About 3 hours"
       }
     ],
     "whyTitle": "Why it works for getting together",
@@ -982,7 +969,7 @@
     "faqs": [
       {
         "question": "How long does it take from Valencia or Córdoba?",
-        "answer": "From Valencia, about 269 km and 3 hours. From Córdoba, about 288 km and 2 hours 58 minutes. From Madrid, 176 km and a little over 2 hours."
+        "answer": "From Valencia, about 3 hours; from Córdoba, also about 3; from Madrid, a little over 2."
       },
       {
         "question": "Which is the nearest motorway?",
@@ -993,8 +980,8 @@
         "answer": "No. The house is for families and quiet groups."
       },
       {
-        "question": "How many people does it sleep?",
-        "answer": "Up to 8, in 3 bedrooms with 2 bathrooms. It is always rented whole, for one group only."
+        "question": "How many people does it sleep, and what if we are 6?",
+        "answer": "Up to 8, in 3 bedrooms with 2 bathrooms. The price is the same for 6 as for 8: the whole house is rented. With 6 you have more room, and it is set up for 8."
       }
     ]
   }

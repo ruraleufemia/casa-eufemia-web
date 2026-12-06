@@ -28,7 +28,7 @@ interface CentroCopy {
   intro: string;
   tableTitle: string;
   tableNote: string;
-  rows: { from: string; km: string; time: string }[];
+  rows: { from: string; time: string }[];
   whyTitle: string;
   why: string[];
   calmTitle: string;
@@ -38,8 +38,8 @@ interface CentroCopy {
 
 /**
  * Para quien busca un sitio donde quedar: gente de Madrid, Andalucía,
- * Valencia o Extremadura que se junta a medio camino. Las distancias las
- * midió Silvia desde la casa; no se añaden ciudades sin medirlas.
+ * Valencia o Extremadura que se junta a medio camino. Sin kilómetros exactos
+ * (Silvia: quien viaja ya sabe cuántos son); solo tiempos aproximados.
  * No se vende como sitio de fiestas: la casa es para grupos tranquilos.
  */
 const CentroEspana = () => {
@@ -113,10 +113,9 @@ const CentroEspana = () => {
               <h2 className="mt-12 mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.tableTitle}</h2>
               <div className="overflow-hidden rounded-lg border border-border">
                 {copy.rows.map((row) => (
-                  <div className="grid grid-cols-[1fr_auto_auto] gap-4 border-t border-border px-4 py-3.5 first:border-t-0 sm:grid-cols-3" key={row.from}>
+                  <div className="flex items-center justify-between gap-4 border-t border-border px-4 py-3.5 first:border-t-0" key={row.from}>
                     <p className="font-medium text-foreground">{row.from}</p>
-                    <p className="font-light text-muted-foreground sm:text-center">{row.km}</p>
-                    <p className="font-light text-primary sm:text-right">{row.time}</p>
+                    <p className="font-light text-primary">{row.time}</p>
                   </div>
                 ))}
               </div>

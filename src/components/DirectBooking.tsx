@@ -54,7 +54,7 @@ const DirectBooking = () => {
                     <Check aria-hidden="true" className="mt-0.5 shrink-0 text-secondary" size={16} strokeWidth={2} />
                     <span>
                       <span className="mr-1 text-xs uppercase tracking-wider text-secondary sm:hidden">{t("direct.compare.direct")}:</span>
-                      {row.label === rows[2].label ? (
+                      {row.label === rows[1].label ? (
                         <Link className="text-secondary underline underline-offset-4" to={ruta("/experiencias-manchegas")}>
                           {row.direct}
                         </Link>

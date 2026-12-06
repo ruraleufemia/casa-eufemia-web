@@ -23,10 +23,9 @@ export const RatesCards = ({ rates, language }: { rates: Rates; language: string
           </Card>
         ))}
       </div>
-      {(rates.minNights || rates.petFee || rates.noteEs || rates.noteEn) && (
+      {(rates.minNights || rates.noteEs || rates.noteEn) && (
         <div className="mt-5 space-y-1 text-sm leading-relaxed text-muted-foreground">
           {rates.minNights && <p>{en ? "Minimum stay" : "Estancia mínima"}: {rates.minNights} {en ? "nights" : "noches"}.</p>}
-          {rates.petFee && isValidRate(rates.petFee) && <p>{en ? "Pet supplement" : "Suplemento por mascota"}: {formatRate(rates.petFee, language)}. {en ? "Ask about the conditions before booking." : "Consulta las condiciones antes de reservar."}</p>}
           {(en ? rates.noteEn || rates.noteEs : rates.noteEs) && <p>{en ? rates.noteEn || rates.noteEs : rates.noteEs}</p>}
         </div>
       )}
