@@ -61,7 +61,7 @@
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "One full indoor bathroom and an additional outdoor bathroom in the patio.",
     "petsTitle": "Pet friendly",
-    "petsDesc": "One pet free per booking, by prior arrangement.",
+    "petsDesc": "One pet free if you book directly, by prior arrangement.",
     "poolBbqLink": "See the pool, the barbecue and the wood oven",
     "cribTitle": "Free cot",
     "cribDesc": "Tell me when you book and I'll have it ready."
@@ -291,7 +291,7 @@
         "Barbecue and wood oven under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
         "Village quiet, with the windmills still a short drive away.",
-        "One pet free, by prior arrangement."
+        "One pet free if you book directly, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Campo de Criptana",
       "whatToSee": "The windmills on the ridge and their sunset are the main draw, but the whitewashed Albaicín quarter is worth a walk, and El Toboso is very close. From the house you can also reach Tomelloso, with its wine caves and wineries, and the Lagunas de Ruidera.",
@@ -307,7 +307,7 @@
         },
         {
           "question": "Can I bring my dog?",
-          "answer": "Yes, by prior arrangement: one pet per booking, free of charge, small or calm. Let me know beforehand so I can arrange it."
+          "answer": "Yes, by prior arrangement: one pet free if you book directly with me. Let me know before booking; I only accept dogs that are not aggressive."
         },
         {
           "question": "What is the minimum stay?",
@@ -334,7 +334,7 @@
         "Barbecue and wood oven under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
         "Free parking at the door and a quiet village to sleep in.",
-        "One pet free, by prior arrangement."
+        "One pet free if you book directly, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Tomelloso",
       "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
@@ -358,7 +358,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available, one pet free by prior arrangement and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     },
@@ -377,7 +377,7 @@
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
         "A properly equipped kitchen, for when you come back loaded from the winery.",
         "Free parking right at the door: the house opens onto two streets.",
-        "One pet free, by prior arrangement."
+        "One pet free if you book directly, by prior arrangement."
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
@@ -401,7 +401,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available, one pet free by prior arrangement and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     }
@@ -463,14 +463,14 @@
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
     "seoTitle": "Dog-friendly holiday home in La Mancha",
-    "seoDescription": "Whole house with an enclosed courtyard and garden where your dog stays free: one pet per booking, by prior arrangement. Up to 8 guests, private pool, in La Mancha.",
+    "seoDescription": "Whole house with an enclosed courtyard and garden where your dog stays free if you book directly: one pet, by prior arrangement. Up to 8 guests, private pool, in La Mancha.",
     "seoKeywords": "dog friendly country house Spain, pet friendly rural house Ciudad Real, rural house with dogs La Mancha, pet friendly accommodation Campo de Criptana",
     "h1": "A country house that welcomes dogs, with an enclosed courtyard and garden",
-    "lead": "Maya lives here, so I know what it is to look for somewhere with a dog. One pet per booking is free, with no surcharge.",
+    "lead": "Maya lives here, so I know what it is to look for somewhere with a dog. Book directly with me and one pet is free.",
     "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they charge per night, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
     "rulesTitle": "How it works, no small print",
     "bullets": [
-      "One pet free per booking, no surcharge, by prior arrangement: small or calm dogs.",
+      "One pet free if you book directly with me, by prior arrangement and letting me know before booking.",
       "The courtyard and garden are enclosed, so your dog can be off the lead without escaping.",
       "The whole house is yours: no crossing paths with other guests or other animals.",
       "Everything is on one floor, no stairs, which older dogs appreciate.",
@@ -483,7 +483,7 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "Nothing: one pet per booking is free, however you book. Just ask beforehand. I accept small or calm dogs, and not breeds classed as potentially dangerous."
+        "answer": "Nothing, if you book directly with me: one pet is free, by prior arrangement. Let me know before booking. I only accept dogs that are not aggressive, and not breeds classed as potentially dangerous."
       },
       {
         "question": "Is there a size or number limit?",
@@ -548,7 +548,7 @@
     "priceUnit": "the whole house, no booking-site commission.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
-      "pets": "Your pet, free",
+      "pets": "Your pet, free if you book direct",
       "experience": "A free La Mancha experience from 5 nights"
     },
     "note": "No booking-site commission: book with me and what you save stays in your trip.",
@@ -559,6 +559,11 @@
       "portals": "On a booking site",
       "direct": "With me",
       "rows": [
+        {
+          "label": "Your pet",
+          "portals": "Depends on the booking site",
+          "direct": "One free, by prior arrangement"
+        },
         {
           "label": "Check-in and check-out",
           "portals": "Check-in from 16:00, check-out before 11:00",
