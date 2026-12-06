@@ -135,7 +135,8 @@
   },
   "pricing": {
     "title": "Tarifas y Precios",
-    "subtitle": "Consulta precio y disponibilidad a través de WhatsApp",
+    "subtitle": "La casa entera para 8 personas desde 180 € la noche, unos 22 € cada una.",
+    "ctaDates": "Ver fechas libres",
     "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
     "whatsappCta": "Consultar por WhatsApp",
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
@@ -186,7 +187,7 @@
     "groups": {
       "title": "Una casa rural para familias y grupos",
       "description": "Si buscas una casa rural con jardín y barbacoa para compartir tiempo juntos, Casa Rural Eufemia ofrece espacio para reunirse, descansar y disfrutar de La Mancha en grupo.",
-      "cta": "Consultar disponibilidad"
+      "cta": "Ver fechas libres"
     },
     "stayNearby": "Dormir cerca",
     "seeAll": "Ver todo lo que hay cerca"
@@ -275,7 +276,7 @@
   "nearby": {
     "readGuide": "Leer la guía completa",
     "tipTitle": "El consejo de Silvia",
-    "checkAvailability": "Consultar disponibilidad",
+    "checkAvailability": "Ver fechas libres",
     "seeHouse": "Ver la casa",
     "faqTitle": "Preguntas frecuentes",
     "campoDeCriptana": {

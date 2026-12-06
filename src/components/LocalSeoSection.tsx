@@ -125,7 +125,7 @@ const LocalSeoSection = () => {
               {t("localSeo.groups.description")}
             </p>
           </div>
-          <Link to={ruta("/pricing")} className="shrink-0">
+          <Link to={`${ruta("/pricing")}#disponibilidad`} className="shrink-0">
             <Button variant="outline" className="font-light">
               {t("localSeo.groups.cta")}
             </Button>

@@ -55,7 +55,7 @@ const Hero = () => {
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
           <Link
-            to={ruta("/pricing")}
+            to={`${ruta("/pricing")}#disponibilidad`}
             className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
           >
             {t("hero.ctaAvailability")}

@@ -12,14 +12,14 @@ const VENTAJAS = ["flexible", "pets", "experience"] as const;
  * serias, y las tres ventajas de la reserva directa. El botón lleva a las fechas libres: para
  * WhatsApp ya está el botón flotante.
  */
-const DirectBooking = () => {
+const DirectBooking = ({ showCta = true }: { showCta?: boolean }) => {
   const { t } = useTranslation();
   const ruta = useLocalePath();
 
   return (
     <section className="bg-primary text-primary-foreground border-t border-primary-foreground/15" aria-labelledby="reserva-directa">
       <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-14 lg:px-12">
-        <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-16">
+        <div className={showCta ? "grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-16" : "grid gap-8"}>
           <div>
             <p
               className="text-sm uppercase tracking-[0.2em] text-secondary"
@@ -63,12 +63,14 @@ const DirectBooking = () => {
             </p>
           </div>
 
+          {showCta && (
           <Link
             className="inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/85"
-            to={ruta("/pricing")}
+            to={`${ruta("/pricing")}#disponibilidad`}
           >
             {t("direct.cta")}
           </Link>
+          )}
         </div>
       </div>
     </section>
