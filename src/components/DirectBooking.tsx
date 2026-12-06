@@ -2,7 +2,6 @@ import { Check } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useLocalePath } from "@/hooks/useLocalePath";
-import { WhatsAppIcon, whatsappLink } from "@/components/WhatsAppButton";
 
 type CompareRow = { label: string; portals: string; direct: string };
 
@@ -10,8 +9,8 @@ type CompareRow = { label: string; portals: string; direct: string };
  * El motivo para reservar conmigo y no por un portal.
  *
  * Aquí está el precio "desde", que filtra curiosos y trae consultas más
- * serias, y las tres ventajas de la reserva directa. El botón lleva a las fechas libres: para
- * WhatsApp ya está el botón flotante.
+ * serias, y la comparativa con los portales. Un solo botón, al calendario:
+ * WhatsApp ya está en el botón flotante y no se repite.
  */
 const DirectBooking = () => {
   const { t } = useTranslation();
@@ -36,34 +35,37 @@ const DirectBooking = () => {
               </span>
             </p>
             <div className="mt-7 max-w-3xl overflow-hidden rounded-lg border border-primary-foreground/25">
-              <div className="grid grid-cols-[1fr_1fr_1fr] bg-primary-foreground/10 text-xs uppercase tracking-wider sm:text-sm">
-                <p className="px-3 py-2.5 font-medium text-primary-foreground sm:px-4">{t("direct.compare.title")}</p>
-                <p className="px-3 py-2.5 text-primary-foreground/80 sm:px-4">{t("direct.compare.portals")}</p>
-                <p className="px-3 py-2.5 font-medium text-secondary sm:px-4">{t("direct.compare.direct")}</p>
+              <div className="hidden grid-cols-3 bg-primary-foreground/10 text-sm uppercase tracking-wider sm:grid">
+                <p className="px-4 py-2.5 font-medium text-primary-foreground">{t("direct.compare.title")}</p>
+                <p className="px-4 py-2.5 text-primary-foreground/80">{t("direct.compare.portals")}</p>
+                <p className="px-4 py-2.5 font-medium text-secondary">{t("direct.compare.direct")}</p>
               </div>
               {rows.map((row) => (
                 <div
-                  className="grid grid-cols-[1fr_1fr_1fr] border-t border-primary-foreground/20 text-sm font-light"
+                  className="grid gap-1 border-t border-primary-foreground/20 px-4 py-3.5 text-sm font-light first:border-t-0 sm:grid-cols-3 sm:gap-0 sm:p-0 sm:first:border-t"
                   key={row.label}
                 >
-                  <p className="px-3 py-3 font-medium text-primary-foreground sm:px-4">{row.label}</p>
-                  <p className="px-3 py-3 text-primary-foreground/80 sm:px-4">{row.portals}</p>
-                  <p className="flex items-start gap-2 px-3 py-3 text-primary-foreground sm:px-4">
+                  <p className="font-medium text-primary-foreground sm:px-4 sm:py-3">{row.label}</p>
+                  <p className="text-primary-foreground/75 sm:px-4 sm:py-3">
+                    <span className="mr-1 text-xs uppercase tracking-wider sm:hidden">{t("direct.compare.portals")}:</span>
+                    {row.portals}
+                  </p>
+                  <p className="flex items-start gap-2 text-primary-foreground sm:px-4 sm:py-3">
                     <Check aria-hidden="true" className="mt-0.5 shrink-0 text-secondary" size={16} strokeWidth={2} />
-                    {row.label === rows[2].label ? (
-                      <Link className="text-secondary underline underline-offset-4" to={ruta("/experiencias-manchegas")}>
-                        {row.direct}
-                      </Link>
-                    ) : (
-                      row.direct
-                    )}
+                    <span>
+                      <span className="mr-1 text-xs uppercase tracking-wider text-secondary sm:hidden">{t("direct.compare.direct")}:</span>
+                      {row.label === rows[2].label ? (
+                        <Link className="text-secondary underline underline-offset-4" to={ruta("/experiencias-manchegas")}>
+                          {row.direct}
+                        </Link>
+                      ) : (
+                        row.direct
+                      )}
+                    </span>
                   </p>
                 </div>
               ))}
             </div>
-            <p className="mt-5 max-w-[60ch] text-sm font-light leading-relaxed text-primary-foreground/80">
-              {t("direct.note")}
-            </p>
           </div>
 
           <div className="flex flex-col gap-3 lg:items-stretch">
@@ -73,15 +75,6 @@ const DirectBooking = () => {
             >
               {t("direct.cta")}
             </Link>
-            <a
-              className="inline-flex items-center justify-center gap-2 rounded-md border border-primary-foreground/40 px-6 py-3.5 text-center text-sm font-medium text-primary-foreground transition-colors hover:bg-primary-foreground/10"
-              href={whatsappLink(t("direct.whatsappMessage"))}
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              <WhatsAppIcon className="h-5 w-5 shrink-0" />
-              {t("direct.ctaSilvia")}
-            </a>
           </div>
         </div>
       </div>

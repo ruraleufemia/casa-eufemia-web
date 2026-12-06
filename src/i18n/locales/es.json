@@ -8,7 +8,7 @@
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
     "title": "Casa rural familiar para 8 personas con piscina y barbacoa, a 13 km de Campo de Criptana",
-    "lead": "Soy Silvia y alquilo entera la casa de mi abuela Eufemia, en Arenales de San Gregorio. Tres dormitorios, hasta ocho personas, patio manchego, horno de leña y una piscina que no vais a compartir con nadie. Desde Madrid, poco más de dos horas en coche.",
+    "lead": "Casa entera para vuestro grupo, con patio manchego, horno de leña y una piscina que no vais a compartir con nadie. Desde Madrid, poco más de dos horas en coche.",
     "ctaAvailability": "Ver fechas libres",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
@@ -45,7 +45,7 @@
     "garden": "Jardín extenso",
     "gardenDesc": "Espacios verdes con plantas autóctonas",
     "ac": "Aire acondicionado",
-    "acDesc": "Climatización en el salon comedor.",
+    "acDesc": "Aire frío y calor en el comedor y un dormitorio, y estufa de pellets en el pasillo.",
     "pool": "Piscina privada",
     "poolDesc": "Piscina exterior para uso exclusivo",
     "location": "Ubicación tranquila",
@@ -57,12 +57,14 @@
     "entertainment": "TV y entretenimiento",
     "entertainmentDesc": "TV en salón y juegos de mesa",
     "outdoor": "Zona exterior",
-    "outdoorDesc": "Merendero, barbacoa y mobiliario de jardín",
+    "outdoorDesc": "Patio con mesas de piedra y mobiliario de jardín",
     "bathroomsTitle": "Dos baños",
     "bathroomsDesc": "Un baño completo interior y un baño exterior adicional en el patio.",
     "petsTitle": "Pet friendly",
     "petsDesc": "Se aceptan mascotas bajo consulta, sin suplemento si reservas directamente.",
-    "poolBbqLink": "Ver la piscina, la barbacoa y el horno de leña"
+    "poolBbqLink": "Ver la piscina, la barbacoa y el horno de leña",
+    "cribTitle": "Cuna gratis",
+    "cribDesc": "Avísame al reservar y la dejo preparada."
   },
   "gallery": {
     "title": "Galería",
@@ -162,7 +164,7 @@
   "localSeo": {
     "eyebrow": "Escapadas en La Mancha",
     "title": "Casa rural en Arenales de San Gregorio, en el corazón de La Mancha",
-    "intro": "Casa Rural Eufemia es una casa rural para 8 personas en Arenales de San Gregorio, Ciudad Real. Combina piscina privada, jardín, barbacoa, dos baños y una estancia pet friendly con una ubicación cómoda para crear una escapada de descanso, naturaleza y cultura manchega.",
+    "intro": "Casa Rural Eufemia es una casa rural entera en Arenales de San Gregorio, Ciudad Real. Combina piscina privada, jardín, barbacoa, dos baños y una estancia pet friendly con una ubicación cómoda para crear una escapada de descanso, naturaleza y cultura manchega.",
     "readGuide": "Ver guía local",
     "tomelloso": {
       "title": "Qué ver en Tomelloso",
@@ -534,22 +536,26 @@
     "pets": {
       "value": "Mascotas",
       "label": "bienvenidas"
+    },
+    "parking": {
+      "value": "Aparcamiento",
+      "label": "siempre en la puerta"
     }
   },
   "direct": {
-    "eyebrow": "Reserva directa conmigo",
-    "priceFrom": "La casa entera para 8",
-    "priceUnit": "con piscina privada y barbacoa. Mira las fechas libres y reserva directamente conmigo.",
+    "eyebrow": "Reserva directa",
+    "priceFrom": "Desde 180 € la noche",
+    "priceUnit": "la casa entera, sin comisión de portales.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Tu mascota, sin suplemento",
       "experience": "Experiencia manchega gratis desde 5 noches"
     },
     "note": "Sin comisión de portales: reservas conmigo y lo que te ahorras se queda en tu viaje.",
-    "cta": "Ver fechas libres",
+    "cta": "Elegir mis fechas",
     "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia.",
     "compare": {
-      "title": "Reservar directamente conmigo",
+      "title": "Lo que cambia",
       "portals": "En un portal",
       "direct": "Conmigo",
       "rows": [
@@ -566,7 +572,7 @@
         {
           "label": "Experiencia manchega",
           "portals": "No incluida",
-          "direct": "Gratis: una desde 5 noches, dos desde 10"
+          "direct": "Gratis desde 5 noches, a elegir"
         },
         {
           "label": "Con quién hablas",
@@ -911,7 +917,11 @@
     "quote": "Aquí pasé todos los veranos de mi infancia.",
     "p1": "La casa se llama Eufemia por mi abuela materna. De pequeña pasaba aquí todas las vacaciones y todos los veranos, con mis abuelos.",
     "p2": "Por eso no es un alojamiento más para mí. Es la casa de mi familia, y la alquilo entera para que durante unos días sea la vuestra.",
-    "p3": "Cuando reservas conmigo, hablas con la nieta de Eufemia."
+    "p3": "Cuando reservas conmigo, hablas con la nieta de Eufemia.",
+    "help": "Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
+    "image": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
+    "imageAlt": "Silvia, anfitriona de Casa Rural Eufemia, con su perra Maya en el patio de la casa",
+    "imageCaption": "Silvia y Maya te dan la bienvenida"
   },
   "lamancha": {
     "eyebrow": "Experiencias manchegas",
@@ -923,7 +933,7 @@
       "Los molinos de Campo de Criptana y los sitios que te recomiendo",
       "Actividades a medida de la duración de vuestra estancia"
     ],
-    "stay": "Con 5 noches reservando directamente, una experiencia de regalo; con 10, dos.",
+    "stay": "Reservando directamente 5 noches o más, una experiencia de regalo, a elegir.",
     "ctaExperiences": "Ver las experiencias",
     "ctaNearby": "Qué ver cerca"
   }

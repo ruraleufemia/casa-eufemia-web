@@ -5,7 +5,6 @@ import HouseFacts from "@/components/HouseFacts";
 import EufemiaStory from "@/components/EufemiaStory";
 import DirectBooking from "@/components/DirectBooking";
 import LaManchaSection from "@/components/LaManchaSection";
-import AboutSection from "@/components/AboutSection";
 import LocalSeoSection from "@/components/LocalSeoSection";
 import GalleryPreview from "@/components/GalleryPreview";
 import VideoSection from "@/components/VideoSection";
@@ -42,11 +41,10 @@ const Index = () => {
           <HouseFacts />
           <EufemiaStory />
           <DirectBooking />
-          <AboutSection />
-          <LaManchaSection />
           <GalleryPreview />
           <AmenitiesSection />
           <VideoSection />
+          <LaManchaSection />
           <LocalSeoSection />
           <FaqSection />
           <ReviewsSection />

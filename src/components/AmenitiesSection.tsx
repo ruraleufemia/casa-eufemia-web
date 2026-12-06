@@ -3,12 +3,10 @@ import {
   Trees, 
   Snowflake, 
   MapPin,
-  Waves,
   UtensilsCrossed,
   Tv,
-  Bath,
   Coffee,
-  PawPrint,
+  Baby,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
@@ -27,11 +25,6 @@ const AmenitiesSection = () => {
       icon: Snowflake,
       title: t('amenities.ac'),
       description: t('amenities.acDesc'),
-    },
-    {
-      icon: Waves,
-      title: t('amenities.pool'),
-      description: t('amenities.poolDesc'),
     },
     {
       icon: MapPin,
@@ -59,14 +52,9 @@ const AmenitiesSection = () => {
       description: t('amenities.outdoorDesc'),
     },
     {
-      icon: Bath,
-      title: t('amenities.bathroomsTitle'),
-      description: t('amenities.bathroomsDesc'),
-    },
-    {
-      icon: PawPrint,
-      title: t('amenities.petsTitle'),
-      description: t('amenities.petsDesc'),
+      icon: Baby,
+      title: t('amenities.cribTitle'),
+      description: t('amenities.cribDesc'),
     },
   ];
 
