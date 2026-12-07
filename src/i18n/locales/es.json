@@ -1052,7 +1052,11 @@
     ],
     "eat": [
       {
-        "name": "Pizzería Martinetti",
+        "name": "Restaurante Epílogo",
+        "text": "En Tomelloso, con una estrella Michelin."
+      },
+      {
+        "name": "Pizzería Marquinetti",
         "text": "En Tomelloso, con reserva previa."
       },
       {
