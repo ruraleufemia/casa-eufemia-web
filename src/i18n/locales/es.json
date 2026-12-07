@@ -951,11 +951,11 @@
     "breadcrumb": "Punto de encuentro en el centro de España",
     "seoTitle": "Casa rural en el centro de La Mancha, punto de encuentro",
     "seoDescription": "Casa entera para 8 con piscina privada en el centro de La Mancha, a media distancia de Madrid, Valencia y Córdoba. Punto de encuentro en el centro de España.",
-    "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía",
+    "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía, parada entre Galicia y Andalucía",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, en el centro de La Mancha",
     "h1": "Casa rural en el centro de La Mancha, a media distancia de Madrid, Valencia y Córdoba",
     "lead": "Si vuestra familia o vuestros amigos viven en ciudades distintas, aquí quedáis a medio camino, en el centro de España, en una casa entera con piscina privada y sin que nadie haga un viaje interminable.",
-    "intro": "Mi casa suele ser un punto de encuentro para gente que sale de Madrid, de Andalucía o de la Comunidad Valenciana. Está en Arenales de San Gregorio, en pleno centro de La Mancha, a 13 km de los molinos de Campo de Criptana, de cuyo municipio formó parte hasta 1999. La autovía más cercana es la de los Viñedos.",
+    "intro": "Mi casa suele ser un punto de encuentro para gente que sale de Madrid, de Andalucía o de la Comunidad Valenciana. Está en Arenales de San Gregorio, en pleno centro de La Mancha, a 13 km de los molinos de Campo de Criptana, de cuyo municipio formó parte hasta 1999. La autovía más cercana es la de los Viñedos. También para gente de Galicia que viaja al sur de Andalucía y quiere hacer una parada a mitad de camino.",
     "tableTitle": "Cuánto se tarda",
     "tableNote": "Tiempos aproximados en coche desde la casa.",
     "rows": [
@@ -987,6 +987,10 @@
         "answer": "Desde Valencia, unas 3 horas; desde Córdoba, también unas 3; desde Madrid, poco más de 2."
       },
       {
+        "question": "¿Sirve como parada en un viaje de Galicia a Andalucía?",
+        "answer": "Sí. Suele venir gente de Galicia que va hacia el sur de Andalucía y quiere parar a mitad de camino."
+      },
+      {
         "question": "¿Cuál es la autovía más cercana?",
         "answer": "La autovía de los Viñedos."
       },
@@ -1009,7 +1013,7 @@
     "h1": "Qué hacer en La Mancha con niños o amigos",
     "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
     "seeTitle": "Qué ver y hacer",
-    "eatTitle": "Dónde comer en Tomelloso",
+    "eatTitle": "Dónde comer",
     "ctaTitle": "¿Preparamos vuestra escapada?",
     "ctaText": "Consulta las fechas libres y reserva directamente conmigo.",
     "see": [
@@ -1049,11 +1053,19 @@
     "eat": [
       {
         "name": "Pizzería Martinetti",
-        "text": "Con reserva previa."
+        "text": "En Tomelloso, con reserva previa."
       },
       {
         "name": "Mercado de Abastos de Tomelloso",
         "text": "Varios restaurantes en un mismo sitio, con un ambiente más típico."
+      },
+      {
+        "name": "Restaurante Las Musas",
+        "text": "En Campo de Criptana."
+      },
+      {
+        "name": "Bar Lerele",
+        "text": "El bar de la piscina, en Arenales de San Gregorio."
       }
     ]
   }

@@ -951,11 +951,11 @@
     "breadcrumb": "Meeting point in the centre of Spain",
     "seoTitle": "Rural house in the heart of La Mancha, a meeting point",
     "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha, halfway between Madrid, Valencia and Córdoba. A meeting point in the centre of Spain.",
-    "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house",
+    "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house, stopover between Galicia and Andalusia",
     "imageAlt": "Private pool at Casa Rural Eufemia, in the heart of La Mancha",
     "h1": "Rural house in the heart of La Mancha, within easy reach of Madrid, Valencia and Córdoba",
     "lead": "If your family or friends live in different cities, this is where you meet halfway, in the centre of Spain, in a whole house with a private pool and nobody making an endless drive.",
-    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia or the Valencian Community. It is in Arenales de San Gregorio, in the heart of La Mancha, 13 km from the Campo de Criptana windmills, whose municipality it was part of until 1999. The nearest motorway is the Autovía de los Viñedos.",
+    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia or the Valencian Community. It is in Arenales de San Gregorio, in the heart of La Mancha, 13 km from the Campo de Criptana windmills, whose municipality it was part of until 1999. The nearest motorway is the Autovía de los Viñedos. It also suits people travelling from Galicia to southern Andalusia who want to break the journey halfway.",
     "tableTitle": "How long it takes",
     "tableNote": "Approximate driving times from the house.",
     "rows": [
@@ -987,6 +987,10 @@
         "answer": "From Valencia, about 3 hours; from Córdoba, also about 3; from Madrid, a little over 2."
       },
       {
+        "question": "Is it a good stop on a trip from Galicia to Andalusia?",
+        "answer": "Yes. People from Galicia heading to southern Andalusia often stay here to break the journey halfway."
+      },
+      {
         "question": "Which is the nearest motorway?",
         "answer": "The Autovía de los Viñedos."
       },
@@ -1009,7 +1013,7 @@
     "h1": "Things to do in La Mancha with kids or friends",
     "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
     "seeTitle": "What to see and do",
-    "eatTitle": "Where to eat in Tomelloso",
+    "eatTitle": "Where to eat",
     "ctaTitle": "Shall we plan your getaway?",
     "ctaText": "Check the free dates and book directly with me.",
     "see": [
@@ -1049,11 +1053,19 @@
     "eat": [
       {
         "name": "Pizzería Martinetti",
-        "text": "Booking required."
+        "text": "In Tomelloso, booking required."
       },
       {
         "name": "Tomelloso Food Market",
         "text": "Several restaurants in one place, with a more traditional feel."
+      },
+      {
+        "name": "Restaurante Las Musas",
+        "text": "In Campo de Criptana."
+      },
+      {
+        "name": "Bar Lerele",
+        "text": "The swimming pool bar, in Arenales de San Gregorio."
       }
     ]
   }
