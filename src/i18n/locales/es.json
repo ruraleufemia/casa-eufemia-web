@@ -1052,24 +1052,24 @@
     ],
     "eat": [
       {
-        "name": "Restaurante Epílogo",
-        "text": "En Tomelloso, con una estrella Michelin."
+        "name": "Bar de la piscina El Lerele",
+        "text": "Bar-restaurante en Arenales de San Gregorio."
       },
       {
         "name": "Pizzería Marquinetti",
         "text": "En Tomelloso, con reserva previa."
       },
       {
-        "name": "Mercado de Abastos de Tomelloso",
-        "text": "Varios restaurantes en un mismo sitio, con un ambiente más típico."
-      },
-      {
         "name": "Restaurante Las Musas",
         "text": "En Campo de Criptana."
       },
       {
-        "name": "Bar de la piscina El Lerele",
-        "text": "Bar-restaurante en Arenales de San Gregorio."
+        "name": "Restaurante Epílogo",
+        "text": "En Tomelloso, con una estrella Michelin."
+      },
+      {
+        "name": "Mercado de Abastos de Tomelloso",
+        "text": "Varios restaurantes en un mismo sitio, con un ambiente más típico."
       }
     ]
   }

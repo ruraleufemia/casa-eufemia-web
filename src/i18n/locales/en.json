@@ -1052,24 +1052,24 @@
     ],
     "eat": [
       {
-        "name": "Restaurante Epílogo",
-        "text": "In Tomelloso, with one Michelin star."
+        "name": "El Lerele pool bar",
+        "text": "Bar and restaurant in Arenales de San Gregorio."
       },
       {
         "name": "Pizzería Marquinetti",
         "text": "In Tomelloso, booking required."
       },
       {
-        "name": "Tomelloso Food Market",
-        "text": "Several restaurants in one place, with a more traditional feel."
-      },
-      {
         "name": "Restaurante Las Musas",
         "text": "In Campo de Criptana."
       },
       {
-        "name": "El Lerele pool bar",
-        "text": "Bar and restaurant in Arenales de San Gregorio."
+        "name": "Restaurante Epílogo",
+        "text": "In Tomelloso, with one Michelin star."
+      },
+      {
+        "name": "Tomelloso Food Market",
+        "text": "Several restaurants in one place, with a more traditional feel."
       }
     ]
   }
