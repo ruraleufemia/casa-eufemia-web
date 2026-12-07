@@ -1010,7 +1010,6 @@
     "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
     "seeTitle": "Qué ver y hacer",
     "eatTitle": "Dónde comer en Tomelloso",
-    "more": "Más información",
     "ctaTitle": "¿Preparamos vuestra escapada?",
     "ctaText": "Consulta las fechas libres y reserva directamente conmigo.",
     "see": [
@@ -1020,13 +1019,11 @@
       },
       {
         "name": "Cuevas de Altosa",
-        "text": "Unas cuevas impresionantes en Tomelloso.",
-        "url": "https://www.altosa.es"
+        "text": "Unas cuevas impresionantes en Tomelloso."
       },
       {
         "name": "Bodega Virgen de las Viñas y Museo Infanta Elena",
-        "text": "Vino y arte contemporáneo, también para ir con niños.",
-        "url": "https://vinostomillar.es/enoturismo-2/"
+        "text": "Vino y arte contemporáneo, también para ir con niños."
       },
       {
         "name": "Museo del Carro y Aperos de Labranza",
@@ -1034,8 +1031,7 @@
       },
       {
         "name": "Ruta de vinos por Tomelloso",
-        "text": "Para conocer los vinos de la zona.",
-        "url": "https://mercadoabastostomelloso.com/"
+        "text": "Para conocer los vinos de la zona."
       },
       {
         "name": "Cueva de Medrano",
@@ -1047,8 +1043,7 @@
       },
       {
         "name": "Lagunas de Ruidera",
-        "text": "A 70 km: os dejarán con la boca abierta.",
-        "url": "https://www.lagunasderuidera.es/"
+        "text": "A 70 km: os dejarán con la boca abierta."
       }
     ],
     "eat": [
@@ -1058,8 +1053,7 @@
       },
       {
         "name": "Mercado de Abastos de Tomelloso",
-        "text": "Varios restaurantes en un mismo sitio, con un ambiente más típico.",
-        "url": "https://mercadoabastostomelloso.com/"
+        "text": "Varios restaurantes en un mismo sitio, con un ambiente más típico."
       }
     ]
   }

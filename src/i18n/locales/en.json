@@ -1010,7 +1010,6 @@
     "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
     "seeTitle": "What to see and do",
     "eatTitle": "Where to eat in Tomelloso",
-    "more": "More information",
     "ctaTitle": "Shall we plan your getaway?",
     "ctaText": "Check the free dates and book directly with me.",
     "see": [
@@ -1020,13 +1019,11 @@
       },
       {
         "name": "Altosa caves",
-        "text": "Impressive caves in Tomelloso.",
-        "url": "https://www.altosa.es"
+        "text": "Impressive caves in Tomelloso."
       },
       {
         "name": "Virgen de las Viñas winery and Infanta Elena Museum",
-        "text": "Wine and contemporary art, good with children too.",
-        "url": "https://vinostomillar.es/enoturismo-2/"
+        "text": "Wine and contemporary art, good with children too."
       },
       {
         "name": "Cart and Farm Tools Museum",
@@ -1034,8 +1031,7 @@
       },
       {
         "name": "Tomelloso wine route",
-        "text": "Get to know the local wines.",
-        "url": "https://mercadoabastostomelloso.com/"
+        "text": "Get to know the local wines."
       },
       {
         "name": "Medrano Cave",
@@ -1047,8 +1043,7 @@
       },
       {
         "name": "Ruidera Lakes",
-        "text": "70 km away: they will take your breath away.",
-        "url": "https://www.lagunasderuidera.es/"
+        "text": "70 km away: they will take your breath away."
       }
     ],
     "eat": [
@@ -1058,8 +1053,7 @@
       },
       {
         "name": "Tomelloso Food Market",
-        "text": "Several restaurants in one place, with a more traditional feel.",
-        "url": "https://mercadoabastostomelloso.com/"
+        "text": "Several restaurants in one place, with a more traditional feel."
       }
     ]
   }

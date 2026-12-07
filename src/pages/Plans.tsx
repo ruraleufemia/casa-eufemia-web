@@ -16,7 +16,6 @@ const FOTO_800 = "/fotos/molino-atardecer-campo-de-criptana-800.webp";
 interface Plan {
   name: string;
   text: string;
-  url?: string;
 }
 
 interface PlansCopy {
@@ -29,14 +28,13 @@ interface PlansCopy {
   lead: string;
   seeTitle: string;
   eatTitle: string;
-  more: string;
   ctaTitle: string;
   ctaText: string;
   see: Plan[];
   eat: Plan[];
 }
 
-/** Planes que recomienda Silvia. Sin horarios ni fechas de terceros. */
+/** Planes que recomienda Silvia. Sin horarios ni fechas de terceros, y sin enlaces externos para no sacar a nadie de la web. */
 const Plans = () => {
   const { t, i18n } = useTranslation();
   const ruta = useLocalePath();
@@ -103,11 +101,6 @@ const Plans = () => {
                     <li className="rounded-lg border border-border bg-card p-5" key={plan.name}>
                       <h3 className="font-medium text-foreground">{plan.name}</h3>
                       <p className="mt-1 font-light leading-relaxed text-muted-foreground">{plan.text}</p>
-                      {plan.url && (
-                        <a href={plan.url} target="_blank" rel="noopener noreferrer" aria-label={`${copy.more}: ${plan.name}`} className="mt-2 inline-block text-sm text-primary underline underline-offset-4">
-                          {copy.more}
-                        </a>
-                      )}
                     </li>
                   ))}
                 </ul>
