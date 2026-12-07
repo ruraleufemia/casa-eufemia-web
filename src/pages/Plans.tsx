@@ -28,6 +28,7 @@ interface PlansCopy {
   lead: string;
   seeTitle: string;
   eatTitle: string;
+  eatNote: string;
   ctaTitle: string;
   ctaText: string;
   see: Plan[];
@@ -106,6 +107,8 @@ const Plans = () => {
                 </ul>
               </section>
             ))}
+
+            <p className="mb-12 font-light leading-relaxed text-foreground">{copy.eatNote}</p>
 
             <h2 className="mb-3 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.ctaTitle}</h2>
             <p className="mb-6 font-light text-muted-foreground">{copy.ctaText}</p>
