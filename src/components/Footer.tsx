@@ -58,6 +58,7 @@ const Footer = () => {
     { to: ruta("/casa-rural-con-piscina-y-barbacoa"), label: t("poolBbq.breadcrumb") },
     { to: ruta("/escapada-rural-desde-madrid"), label: t("madrid.breadcrumb") },
     { to: ruta("/casa-rural-centro-de-espana"), label: t("centro.breadcrumb") },
+    { to: ruta("/planes-a-medida"), label: t("planes.breadcrumb") },
     { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
     { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
     { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },

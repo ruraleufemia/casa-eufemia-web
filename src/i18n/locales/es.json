@@ -999,5 +999,68 @@
         "answer": "Hasta 8, en 3 dormitorios y con 2 baños. El precio es el mismo para 6 que para 8: se alquila la casa entera. Con 6 estáis más cómodos, y está preparada para 8."
       }
     ]
+  },
+  "planes": {
+    "breadcrumb": "Planes a medida",
+    "seoTitle": "Qué hacer en La Mancha con niños o amigos | Planes",
+    "seoDescription": "Planes en La Mancha para familias y amigos: molinos, cuevas de Tomelloso, Ruidera y dónde comer. Recomendados desde Casa Rural Eufemia.",
+    "seoKeywords": "qué hacer en La Mancha con niños, planes en La Mancha con amigos, qué hacer en Tomelloso, Ruta del Quijote con niños",
+    "imageAlt": "Molino de Campo de Criptana al atardecer",
+    "h1": "Qué hacer en La Mancha con niños o amigos",
+    "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
+    "seeTitle": "Qué ver y hacer",
+    "eatTitle": "Dónde comer en Tomelloso",
+    "more": "Más información",
+    "ctaTitle": "¿Preparamos vuestra escapada?",
+    "ctaText": "Consulta las fechas libres y reserva directamente conmigo.",
+    "see": [
+      {
+        "name": "Molinos de Campo de Criptana",
+        "text": "A 13 km de la casa. Quedaos a ver la puesta de sol: es un espectáculo."
+      },
+      {
+        "name": "Cuevas de Altosa",
+        "text": "Unas cuevas impresionantes en Tomelloso.",
+        "url": "https://www.altosa.es"
+      },
+      {
+        "name": "Bodega Virgen de las Viñas y Museo Infanta Elena",
+        "text": "Vino y arte contemporáneo, también para ir con niños.",
+        "url": "https://vinostomillar.es/enoturismo-2/"
+      },
+      {
+        "name": "Museo del Carro y Aperos de Labranza",
+        "text": "En Tomelloso, con entrada gratuita."
+      },
+      {
+        "name": "Ruta de vinos por Tomelloso",
+        "text": "Para conocer los vinos de la zona.",
+        "url": "https://mercadoabastostomelloso.com/"
+      },
+      {
+        "name": "Cueva de Medrano",
+        "text": "En Argamasilla de Alba, a 35 km. Visita con reserva."
+      },
+      {
+        "name": "Pantano de Peñarroya",
+        "text": "Con visita guiada. Si os interesa, llamo para reservaros."
+      },
+      {
+        "name": "Lagunas de Ruidera",
+        "text": "A 70 km: os dejarán con la boca abierta.",
+        "url": "https://www.lagunasderuidera.es/"
+      }
+    ],
+    "eat": [
+      {
+        "name": "Pizzería Martinetti",
+        "text": "Con reserva previa."
+      },
+      {
+        "name": "Restaurante La Parrilla",
+        "text": "Comida típica a buen precio.",
+        "url": "https://www.restaurante-laparrilla.es/producto/platos-manchegos"
+      }
+    ]
   }
 }

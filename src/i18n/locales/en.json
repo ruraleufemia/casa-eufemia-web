@@ -999,5 +999,68 @@
         "answer": "Up to 8, in 3 bedrooms with 2 bathrooms. The price is the same for 6 as for 8: the whole house is rented. With 6 you have more room, and it is set up for 8."
       }
     ]
+  },
+  "planes": {
+    "breadcrumb": "Plans for your stay",
+    "seoTitle": "Things to do in La Mancha with kids or friends",
+    "seoDescription": "Plans in La Mancha for families and friends: windmills, Tomelloso wine caves, Ruidera lakes and where to eat. Tips from Casa Rural Eufemia.",
+    "seoKeywords": "things to do in La Mancha with kids, La Mancha with friends, things to do in Tomelloso, Don Quixote Route with children",
+    "imageAlt": "Windmill in Campo de Criptana at sunset",
+    "h1": "Things to do in La Mancha with kids or friends",
+    "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
+    "seeTitle": "What to see and do",
+    "eatTitle": "Where to eat in Tomelloso",
+    "more": "More information",
+    "ctaTitle": "Shall we plan your getaway?",
+    "ctaText": "Check the free dates and book directly with me.",
+    "see": [
+      {
+        "name": "Campo de Criptana windmills",
+        "text": "13 km from the house. Stay for the sunset: it is quite a sight."
+      },
+      {
+        "name": "Altosa caves",
+        "text": "Impressive caves in Tomelloso.",
+        "url": "https://www.altosa.es"
+      },
+      {
+        "name": "Virgen de las Viñas winery and Infanta Elena Museum",
+        "text": "Wine and contemporary art, good with children too.",
+        "url": "https://vinostomillar.es/enoturismo-2/"
+      },
+      {
+        "name": "Cart and Farm Tools Museum",
+        "text": "In Tomelloso, free entry."
+      },
+      {
+        "name": "Tomelloso wine route",
+        "text": "Get to know the local wines.",
+        "url": "https://mercadoabastostomelloso.com/"
+      },
+      {
+        "name": "Medrano Cave",
+        "text": "In Argamasilla de Alba, 35 km away. Visits by booking."
+      },
+      {
+        "name": "Peñarroya reservoir",
+        "text": "With a guided visit. If you are interested, I can call and book it for you."
+      },
+      {
+        "name": "Ruidera Lakes",
+        "text": "70 km away: they will take your breath away.",
+        "url": "https://www.lagunasderuidera.es/"
+      }
+    ],
+    "eat": [
+      {
+        "name": "Pizzería Martinetti",
+        "text": "Booking required."
+      },
+      {
+        "name": "Restaurante La Parrilla",
+        "text": "Traditional food at a good price.",
+        "url": "https://www.restaurante-laparrilla.es/producto/platos-manchegos"
+      }
+    ]
   }
 }

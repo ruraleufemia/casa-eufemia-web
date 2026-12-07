@@ -1,6 +1,7 @@
 import { nearbyTowns } from "@/data/nearbyTowns";
 import {
   CENTRO_SLUG,
+  PLANS_SLUG,
   DOGS_SLUG,
   EXPERIENCES_SLUG,
   MADRID_SLUG,
@@ -39,6 +40,7 @@ export const ROUTE_PAIRS: RoutePair[] = [
   { es: `/${CENTRO_SLUG}`, en: "/en/rural-house-centre-of-spain" },
   { es: `/${EXPERIENCES_SLUG}`, en: "/en/la-mancha-experiences" },
   { es: `/${NEARBY_SIGHTS_SLUG}`, en: "/en/what-to-see-nearby" },
+  { es: `/${PLANS_SLUG}`, en: "/en/la-mancha-plans" },
   ...nearbyTowns.map((town) => ({ es: `/${town.slug}`, en: `/en/${town.slugEn}` })),
 ];
 
