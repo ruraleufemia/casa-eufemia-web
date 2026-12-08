@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Home, ImageIcon, Compass, Euro } from "lucide-react";
+import { Menu, X, Home, ImageIcon, Compass, Euro, Utensils } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { langOf, localizedPath } from "@/lib/locales";
@@ -51,12 +51,13 @@ const Navbar = () => {
 
   const navLinks = [
     { name: t('nav.home'), path: ruta("/"), icon: Home },
-    { name: t('nav.gallery'), path: ruta("/gallery"), icon: ImageIcon },
-    { name: t('nav.experiences'), path: ruta("/blog"), icon: Compass },
+    { name: t('nav.house'), path: ruta("/gallery"), icon: ImageIcon },
+    { name: t('nav.eat'), path: `${ruta("/planes-a-medida")}#donde-comer`, icon: Utensils },
+    { name: t('nav.todo'), path: `${ruta("/planes-a-medida")}#que-hacer`, icon: Compass },
     { name: t('nav.pricing'), path: ruta("/pricing"), icon: Euro },
   ];
 
-  const isActive = (path: string) => location.pathname === path;
+  const isActive = (path: string) => `${location.pathname}${location.hash}` === path;
 
   // Desde que la portada lleva la foto al lado del texto, todas las páginas
   // tienen fondo claro: la barra va siempre en sólido, nunca en blanco sobre foto.
@@ -84,7 +85,7 @@ const Navbar = () => {
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center gap-10 lg:gap-12">
+            <div className="hidden lg:flex items-center gap-7">
               {navLinks.map((link) => {
                 const Icon = link.icon;
                 return (
@@ -117,7 +118,7 @@ const Navbar = () => {
             </div>
 
             {/* Mobile: Language Switcher + Menu Button */}
-            <div className="flex md:hidden items-center gap-2">
+            <div className="flex lg:hidden items-center gap-2">
               <LanguageSwitcher isTransparent={!shouldShowSolidBackground} />
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -140,9 +141,9 @@ const Navbar = () => {
       {isMobileMenuOpen && (
         <div 
           id="mobile-menu" 
-          className="fixed inset-0 md:hidden bg-card dark:bg-background z-[60] animate-fade-in"
+          className="fixed inset-0 lg:hidden bg-card dark:bg-background z-[60] animate-fade-in"
         >
-          <div className="flex flex-col items-center justify-center h-full gap-12 px-6">
+          <div className="flex flex-col items-center justify-center h-full gap-7 px-6">
             {navLinks.map((link) => {
               const Icon = link.icon;
               return (
@@ -156,7 +157,7 @@ const Navbar = () => {
                       : "text-foreground hover:text-primary hover:scale-105"
                   }`}
                 >
-                  <Icon size={40} strokeWidth={1.5} />
+                  <Icon size={30} strokeWidth={1.5} />
                   <span>{link.name}</span>
                 </Link>
               );

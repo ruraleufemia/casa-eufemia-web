@@ -2,8 +2,11 @@
   "nav": {
     "home": "Home",
     "gallery": "Gallery",
-    "experiences": "Experiences",
-    "pricing": "Pricing"
+    "experiences": "Guides",
+    "pricing": "Pricing",
+    "house": "The house",
+    "eat": "Where to eat",
+    "todo": "Things to do"
   },
   "hero": {
     "scrollDown": "Scroll down",
@@ -1005,12 +1008,12 @@
     ]
   },
   "planes": {
-    "breadcrumb": "Plans for your stay",
-    "seoTitle": "Things to do in La Mancha with kids or friends",
-    "seoDescription": "Plans in La Mancha for families and friends: windmills, Tomelloso wine caves, Ruidera lakes and where to eat. Tips from Casa Rural Eufemia.",
+    "breadcrumb": "Where to eat and what to do",
+    "seoTitle": "Where to eat in Tomelloso and Campo de Criptana",
+    "seoDescription": "Where to eat and what to do near Tomelloso and Campo de Criptana. Tips from Casa Rural Eufemia, a house for 8 with private pool.",
     "seoKeywords": "things to do in La Mancha with kids, La Mancha with friends, things to do in Tomelloso, Don Quixote Route with children",
     "imageAlt": "Windmill in Campo de Criptana at sunset",
-    "h1": "Things to do in La Mancha with kids or friends",
+    "h1": "Where to eat and what to do in Tomelloso and Campo de Criptana",
     "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
     "seeTitle": "What to see and do",
     "eatTitle": "Where to eat",
@@ -1077,5 +1080,24 @@
       }
     ],
     "eatNote": "Rather stay in? The house has a barbecue and a wood-fired oven."
+  },
+  "quick": {
+    "title": "What are you looking for?",
+    "house": {
+      "title": "The house",
+      "text": "Photos of the house, patio and pool"
+    },
+    "eat": {
+      "title": "Where to eat",
+      "text": "In the village, Tomelloso and Campo de Criptana"
+    },
+    "todo": {
+      "title": "Things to do",
+      "text": "Windmills, wine caves, wineries and Ruidera"
+    },
+    "arrive": {
+      "title": "Where we are",
+      "text": "A halfway point to meet up"
+    }
   }
 }

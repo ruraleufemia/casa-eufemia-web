@@ -91,10 +91,10 @@ const Plans = () => {
         <main>
           <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
             {[
-              { title: copy.seeTitle, items: copy.see },
-              { title: copy.eatTitle, items: copy.eat },
+              { id: "que-hacer", title: copy.seeTitle, items: copy.see },
+              { id: "donde-comer", title: copy.eatTitle, items: copy.eat },
             ].map((block) => (
-              <section className="mb-12" key={block.title}>
+              <section id={block.id} className="mb-12 scroll-mt-28" key={block.id}>
                 <h2 className="mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">{block.title}</h2>
                 <ul className="space-y-4">
                   {block.items.map((plan) => (

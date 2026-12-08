@@ -2,8 +2,11 @@
   "nav": {
     "home": "Inicio",
     "gallery": "Galería",
-    "experiences": "Experiencias",
-    "pricing": "Precios"
+    "experiences": "Guías",
+    "pricing": "Precios",
+    "house": "La casa",
+    "eat": "Dónde comer",
+    "todo": "Qué hacer"
   },
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
@@ -1005,12 +1008,12 @@
     ]
   },
   "planes": {
-    "breadcrumb": "Planes a medida",
-    "seoTitle": "Qué hacer en La Mancha con niños o amigos | Planes",
-    "seoDescription": "Planes en La Mancha para familias y amigos: molinos, cuevas de Tomelloso, Ruidera y dónde comer. Recomendados desde Casa Rural Eufemia.",
+    "breadcrumb": "Dónde comer y qué hacer",
+    "seoTitle": "Dónde comer y qué hacer en Tomelloso y Campo de Criptana",
+    "seoDescription": "Dónde comer en Tomelloso y Campo de Criptana, molinos, cuevas, bodegas y Ruidera. Planes desde Casa Rural Eufemia, casa para 8 con piscina.",
     "seoKeywords": "qué hacer en La Mancha con niños, planes en La Mancha con amigos, qué hacer en Tomelloso, Ruta del Quijote con niños",
     "imageAlt": "Molino de Campo de Criptana al atardecer",
-    "h1": "Qué hacer en La Mancha con niños o amigos",
+    "h1": "Dónde comer y qué hacer en Tomelloso y Campo de Criptana",
     "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
     "seeTitle": "Qué ver y hacer",
     "eatTitle": "Dónde comer",
@@ -1077,5 +1080,24 @@
       }
     ],
     "eatNote": "¿Preferís no salir? En casa tenéis barbacoa y horno de leña."
+  },
+  "quick": {
+    "title": "¿Qué estás buscando?",
+    "house": {
+      "title": "La casa",
+      "text": "Fotos de la casa, el patio y la piscina"
+    },
+    "eat": {
+      "title": "Dónde comer",
+      "text": "En el pueblo, Tomelloso y Campo de Criptana"
+    },
+    "todo": {
+      "title": "Qué hacer",
+      "text": "Molinos, cuevas, bodegas y Ruidera"
+    },
+    "arrive": {
+      "title": "Dónde estamos",
+      "text": "A mitad de camino para reuniros"
+    }
   }
 }
