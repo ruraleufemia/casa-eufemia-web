@@ -1053,15 +1053,15 @@
     "eat": [
       {
         "name": "Bar de la piscina El Lerele",
-        "text": "Es el único bar del pueblo: reservad con antelación."
+        "text": "Es el único bar del pueblo: reserva previa."
       },
       {
         "name": "Pizzería Marquinetti",
-        "text": "En Tomelloso, con reserva previa."
+        "text": "En Tomelloso, pizzería de alta cocina recomendada por la Guía Repsol."
       },
       {
         "name": "Restaurante Las Musas",
-        "text": "En Campo de Criptana."
+        "text": "En Campo de Criptana, junto a los molinos."
       },
       {
         "name": "Restaurante Epílogo",
@@ -1069,7 +1069,11 @@
       },
       {
         "name": "Mercado de Abastos de Tomelloso",
-        "text": "Varios restaurantes en un mismo sitio, con un ambiente más típico."
+        "text": "Espacio comercial, gastronómico y cultural rehabilitado en el centro de la ciudad, que combina la compra tradicional de producto fresco con restauración, vinoteca y eventos."
+      },
+      {
+        "name": "Tapería EGB",
+        "text": "En Tomelloso: tapas en un ambiente de los años 80, con terraza."
       }
     ],
     "eatNote": "¿Preferís no salir? En casa tenéis barbacoa y horno de leña."

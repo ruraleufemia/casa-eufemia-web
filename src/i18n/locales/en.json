@@ -1053,15 +1053,15 @@
     "eat": [
       {
         "name": "El Lerele pool bar",
-        "text": "It is the only bar in the village: please book ahead."
+        "text": "It is the only bar in the village: advance booking required."
       },
       {
         "name": "Pizzería Marquinetti",
-        "text": "In Tomelloso, booking required."
+        "text": "In Tomelloso, a haute cuisine pizzeria recommended by the Repsol Guide."
       },
       {
         "name": "Restaurante Las Musas",
-        "text": "In Campo de Criptana."
+        "text": "In Campo de Criptana, next to the windmills."
       },
       {
         "name": "Restaurante Epílogo",
@@ -1069,7 +1069,11 @@
       },
       {
         "name": "Tomelloso Food Market",
-        "text": "Several restaurants in one place, with a more traditional feel."
+        "text": "A restored retail, food and cultural space in the city centre, combining traditional fresh-produce shopping with dining, a wine bar and events."
+      },
+      {
+        "name": "Tapería EGB",
+        "text": "In Tomelloso: tapas in an 80s-themed setting, with a terrace."
       }
     ],
     "eatNote": "Rather stay in? The house has a barbecue and a wood-fired oven."
