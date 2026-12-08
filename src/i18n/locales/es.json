@@ -658,165 +658,19 @@
   "experiences": {
     "breadcrumb": "Experiencias",
     "seoTitle": "Cuevas de Tomelloso y experiencias",
-    "seoDescription": "Te reservo la visita a una cueva-bodega de Tomelloso y eliges una experiencia de la casa: gachas, vendimia, azafrán o una ruta en bici. Desde 5 noches.",
-    "seoKeywords": "cuevas de Tomelloso, visita cuevas bodega Tomelloso, dormir cerca de las cuevas de Tomelloso, qué cuevas se pueden visitar en Tomelloso, experiencias manchegas, qué hacer en Tomelloso, enoturismo La Mancha, vendimia en La Mancha, recogida de azafrán, casa rural con experiencias",
-    "h1": "Bajar a una cueva de Tomelloso, y otras cosas que aquí hacemos de siempre",
-    "lead": "Te reservo la visita a una de las cuevas-bodega de Tomelloso, que casi nadie sabe que están ahí. Y si te quedas cinco noches, eliges además una experiencia de la casa.",
-    "intro": "Esto no es una actividad de folleto. Es lo que hacemos aquí de siempre, y lo hacemos con vosotros: una comida de las de antes, una mañana en el campo, una cueva de verdad o un paseo por donde no para el autobús. Me lo decís al reservar y lo organizo yo, que para eso conozco a todo el mundo en el pueblo.",
-    "chooseTitle": "Eliges una de estas cuatro",
-    "categories": [
-      {
-        "name": "Gastronómica",
-        "tagline": "Comer lo de aquí, hecho aquí",
-        "body": "Os preparo unas gachas manchegas o una caldereta de cordero, de las que se hacen despacio. Se come en el patio o junto a la chimenea, según el tiempo, y da igual la hora a la que acabéis de levantaros de la mesa.",
-        "when": "Todo el año"
-      },
-      {
-        "name": "Agrícola",
-        "tagline": "El campo por dentro, no desde el coche",
-        "body": "Salir a vendimiar en septiembre, o a coger la rosa del azafrán cuando toca, que es un trabajo de rodillas y de madrugada y no se olvida. Los niños alucinan. Esta depende de la época del año: no se puede vendimiar en febrero.",
-        "when": "Vendimia en septiembre · azafrán en otoño"
-      },
-      {
-        "name": "Cultural",
-        "tagline": "La Mancha por debajo del suelo",
-        "body": "Bajar a una cueva-bodega de Tomelloso, de las excavadas a mano bajo las casas hace cien o ciento cincuenta años. Os la reservo yo y, si queréis, os acompaño. También podemos cambiarla por la visita a una bodega de la zona.",
-        "when": "Todo el año, según qué cuevas estén abiertas"
-      },
-      {
-        "name": "Deportiva",
-        "tagline": "Salir a andar o a pedalear",
-        "body": "Una ruta guiada a pie o en bici por los caminos de aquí: viñas hasta donde se pierde la vista, el pinar del pueblo, los molinos al fondo. Llano, así que vale para casi todo el mundo.",
-        "when": "Mejor en primavera y otoño"
-      }
-    ],
-    "howTitle": "Cómo funciona",
-    "howBullets": [
-      "Desde 5 noches, eliges una experiencia. Desde 10 noches, dos.",
-      "Solo en reservas directas: por WhatsApp o por el formulario de la web. Por los portales no entra.",
-      "Me lo dices al reservar, no el día de antes: algunas hay que organizarlas con tiempo.",
-      "Varias dependen de la época del año. Si la que te apetece no toca, te propongo la mejor para esos días."
-    ],
-    "variedadTitle": "No hay dos cuevas iguales",
-    "variedadBody": "Las hay de 1845 y de 1950, y se nota. Unas son un pasillo estrecho donde caben doce personas y otras una sala en la que entran setenta. Algunas conservan las tinajas de barro donde se hacía el vino, otras el torno y las herramientas, y en todas se ve el pico en la pared, porque se excavaron a mano. Cuál se puede ver depende de la época del año y de cuántos seáis, así que no te digo cuál vais a visitar hasta que no tenga vuestras fechas: elijo con vosotros la que mejor esté esos días y me encargo de la reserva.",
-    "photosTitle": "Así son por dentro",
-    "photosCaption": "Fotos de una cueva-bodega de Tomelloso, cedidas por sus dueños. Doce metros bajo la calle, con las tinajas de barro todavía en su sitio.",
-    "ctaTitle": "¿Te apetece alguna?",
-    "ctaBody": "Dime qué fechas tienes en mente y cuál te llama, y te cuento qué podemos hacer esos días.",
     "cta": "Escríbeme por WhatsApp",
     "whatsappMessage": "¡Hola Silvia! Me interesan las experiencias de la casa. ¿Me cuentas?",
-    "faqs": [
-      {
-        "question": "¿De verdad no cuesta nada?",
-        "answer": "La experiencia de la casa que eliges no cuesta nada si reservas directamente conmigo y te quedas cinco noches o más. La visita a la cueva va aparte: suele costar poco y te digo el precio exacto cuando la reservo."
-      },
-      {
-        "question": "¿Y si somos ocho, vale para todos?",
-        "answer": "Sí, la experiencia es para el grupo que se aloja en la casa, no por persona."
-      },
-      {
-        "question": "¿Puedo elegir la experiencia al llegar?",
-        "answer": "Mejor al reservar. La vendimia o una visita guiada hay que cuadrarlas con otra gente y con el calendario, así que cuanto antes me lo digas, más fácil."
-      },
-      {
-        "question": "¿Sirven para niños?",
-        "answer": "Las cuatro. La del campo es la que más les gusta: coger uva o azafrán con las manos les parece lo más divertido del viaje."
-      }
+    "h1": "Experiencias en La Mancha",
+    "lead": "Una experiencia a partir de 5 noches, por reserva directa.",
+    "options": [
+      "Gastronómica",
+      "Agrícola",
+      "Cultural",
+      "Deportiva",
+      "Visita a cueva"
     ],
-    "caves": {
-      "title": "Las cuevas de Tomelloso, la experiencia que nadie se espera",
-      "intro": "Bajo las casas de Tomelloso hay más de dos mil cuevas excavadas a mano, a unos doce metros de profundidad, donde se hacía y se guardaba el vino. Se empezaron a cavar hace doscientos años, una debajo de cada casa, y casi nadie que pasa por encima sabe que están ahí. Bajar a una es de las cosas que mejor explican esta tierra.",
-      "freeNote": "De reservarla me encargo yo: me decís cuándo venís y cuántos sois, llamo y os la cuadro. Hay que hacerlo con días de antelación, porque algunas cuevas no admiten más de doce personas y cuáles se pueden ver depende de la época del año. La mayoría de las visitas cuestan poco y algunas no cobran nada; cuando me deis las fechas os confirmo qué cueva, qué día y qué precio exacto. Y si queréis, bajamos con vosotros.",
-      "listTitle": "Las dieciséis que se pueden visitar",
-      "caves": [
-        {
-          "name": "Galileo",
-          "year": "1845",
-          "capacity": "hasta 12 personas"
-        },
-        {
-          "name": "Casero",
-          "year": "1845",
-          "capacity": "hasta 12 personas"
-        },
-        {
-          "name": "El Morenete",
-          "year": "h. 1850",
-          "capacity": "hasta 15 personas"
-        },
-        {
-          "name": "Segundo Dios",
-          "year": "antes de 1860",
-          "capacity": "hasta 50 personas"
-        },
-        {
-          "name": "Orígenes",
-          "year": "antes de 1880",
-          "capacity": "hasta 70 personas"
-        },
-        {
-          "name": "Herradura",
-          "year": "1890",
-          "capacity": "hasta 12 personas"
-        },
-        {
-          "name": "Los Pinillas",
-          "year": "h. 1900",
-          "capacity": "hasta 55 personas"
-        },
-        {
-          "name": "Las Siete y Media",
-          "year": "h. 1900",
-          "capacity": "hasta 15 personas"
-        },
-        {
-          "name": "Abuelo Agustín",
-          "year": "1917",
-          "capacity": "hasta 12 personas"
-        },
-        {
-          "name": "Garcilaso",
-          "year": "1920",
-          "capacity": "hasta 30 personas"
-        },
-        {
-          "name": "Caridad Secreta",
-          "year": "1920",
-          "capacity": "hasta 12 personas"
-        },
-        {
-          "name": "Caritas",
-          "year": "1925",
-          "capacity": "hasta 50 personas"
-        },
-        {
-          "name": "Perales",
-          "year": "1929",
-          "capacity": "hasta 30 personas"
-        },
-        {
-          "name": "Grande Carretero",
-          "year": "h. 1940",
-          "capacity": "hasta 15 personas"
-        },
-        {
-          "name": "Abuelo Patricio",
-          "year": "h. 1940",
-          "capacity": "hasta 15 personas"
-        },
-        {
-          "name": "Abuelo Moreno",
-          "year": "1950",
-          "capacity": "hasta 15 personas"
-        }
-      ],
-      "sourceNote": "Las cuevas y sus aforos, según la Asociación Amigos de las Cuevas de Tomelloso.",
-      "sourceLink": "https://cuevasdetomelloso.com/cuevas-visitables",
-      "sourceLabel": "Cuevas visitables de Tomelloso",
-      "routeNote": "También hay una ruta que recorre varias cuevas, de 10 a 50 personas y unas dos horas y media.",
-      "sourceLabel2": "Página de cuevas del Ayuntamiento",
-      "sourceLink2": "https://virtual.tomelloso.es/cuevas/"
-    }
+    "seoDescription": "Una experiencia en La Mancha a partir de 5 noches por reserva directa: gastronómica, agrícola, cultural, deportiva o visita a cueva en Tomelloso.",
+    "seoKeywords": "cuevas de Tomelloso, visita a cueva en Tomelloso, experiencias en La Mancha, casa rural con experiencias"
   },
   "nearbySights": {
     "breadcrumb": "Qué ver cerca",

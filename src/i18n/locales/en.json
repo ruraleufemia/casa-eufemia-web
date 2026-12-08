@@ -658,165 +658,19 @@
   "experiences": {
     "breadcrumb": "Experiences",
     "seoTitle": "Tomelloso caves and experiences",
-    "seoDescription": "I book you a visit to a Tomelloso cave cellar and you choose an experience at the house: gachas, the harvest or a bike ride. From 5 nights.",
-    "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, where to stay near the Tomelloso caves, which caves can you visit in Tomelloso, La Mancha experiences, things to do in Tomelloso, wine tourism La Mancha, grape harvest Spain, saffron harvest, holiday home with experiences",
-    "h1": "Going down into a Tomelloso cave, and other things we have always done here",
-    "lead": "I book you a visit to one of the Tomelloso cave cellars, which almost nobody knows are there. Stay five nights and you also choose an experience at the house.",
-    "intro": "This is not a brochure activity. It is what we have always done here, done with you: a slow, old-fashioned meal, a morning out in the fields, a real cellar, or a walk where the coaches never stop. Tell me when you book and I will arrange it — I know everyone in the village, which helps.",
-    "chooseTitle": "Choose one of these four",
-    "categories": [
-      {
-        "name": "Food",
-        "tagline": "Eat what comes from here, cooked here",
-        "body": "I cook you gachas manchegas or a lamb caldereta, the kind that takes its time. You eat in the courtyard or by the fire depending on the weather, and nobody minds how long you stay at the table.",
-        "when": "All year"
-      },
-      {
-        "name": "Farming",
-        "tagline": "The countryside from inside, not from the car",
-        "body": "Picking grapes in September, or gathering saffron flowers when the time comes — work done on your knees at first light, and not something you forget. Children love it. This one depends on the season: you cannot harvest grapes in February.",
-        "when": "Grapes in September · saffron in autumn"
-      },
-      {
-        "name": "Culture",
-        "tagline": "La Mancha below ground",
-        "body": "Going down into a Tomelloso cave cellar, one of those dug by hand under the houses a hundred or a hundred and fifty years ago. I book it for you and, if you like, I come along. We can swap it for a visit to a local winery instead.",
-        "when": "All year, depending on which caves are open"
-      },
-      {
-        "name": "Walking and cycling",
-        "tagline": "Get out on foot or on two wheels",
-        "body": "A guided route on foot or by bike along the tracks around here: vines to the horizon, the village pine wood, the windmills in the distance. It is flat, so it suits almost everyone.",
-        "when": "Best in spring and autumn"
-      }
-    ],
-    "howTitle": "How it works",
-    "howBullets": [
-      "From 5 nights you choose one experience. From 10 nights, two.",
-      "Direct bookings only: by WhatsApp or through the form on this site. It does not apply through the booking portals.",
-      "Tell me when you book, not the day before: some of them take arranging.",
-      "Several depend on the time of year. If the one you fancy is out of season, I will suggest the best one for those days."
-    ],
-    "variedadTitle": "No two caves are alike",
-    "variedadBody": "Some date from 1845 and some from 1950, and it shows. One is a narrow passage that holds twelve people; another is a hall that takes seventy. Some still have the clay jars the wine was made in, others the winch and the tools, and in all of them you can see the pick marks on the walls, because they were dug by hand. Which one you can see depends on the time of year and how many of you there are, so I will not tell you which until I have your dates: we choose together whichever is best those days and I take care of the booking.",
-    "photosTitle": "What they look like inside",
-    "photosCaption": "These photographs were taken in a Tomelloso wine cave and shared by its owners. Twelve metres below the street, with the clay jars still in place.",
-    "ctaTitle": "Fancy one of them?",
-    "ctaBody": "Tell me the dates you have in mind and which one appeals, and I will tell you what we can do on those days.",
     "cta": "Message me on WhatsApp",
     "whatsappMessage": "Hi Silvia! I'm interested in the experiences at the house. Could you tell me more?",
-    "faqs": [
-      {
-        "question": "Is it really free?",
-        "answer": "The house experience you choose costs nothing if you book direct with me and stay five nights or more. The cave visit is separate: it usually costs very little and I tell you the exact price when I book it."
-      },
-      {
-        "question": "If there are eight of us, does it cover everyone?",
-        "answer": "Yes. The experience is for the group staying in the house, not per person."
-      },
-      {
-        "question": "Can I choose when I arrive?",
-        "answer": "Better when you book. The harvest or a guided visit has to be fitted around other people and the calendar, so the earlier you tell me the easier it is."
-      },
-      {
-        "question": "Are they suitable for children?",
-        "answer": "All four are. The farming one is the favourite: picking grapes or saffron with their own hands tends to be the best part of the trip for them."
-      }
+    "h1": "Experiences in La Mancha",
+    "lead": "One experience for stays of 5 nights or more, when you book direct.",
+    "options": [
+      "Food",
+      "Farming",
+      "Culture",
+      "Active",
+      "Cave visit"
     ],
-    "caves": {
-      "title": "The caves of Tomelloso, the thing nobody expects",
-      "intro": "Beneath the houses of Tomelloso there are more than two thousand caves dug by hand, some twelve metres down, where wine was made and kept. They started digging them two hundred years ago, one under each house, and almost nobody walking above has any idea they are there. Going down into one is the best explanation of this part of Spain you will get.",
-      "freeNote": "I handle the booking: tell me when you are coming and how many of you there are, and I will arrange it. It needs a few days' notice, because some caves hold no more than twelve people and which ones can be seen depends on the time of year. Most visits cost very little and some are free; once you give me the dates I will confirm which cave, which day and the exact price. And if you like, we come down with you.",
-      "listTitle": "The sixteen open to visitors",
-      "caves": [
-        {
-          "name": "Galileo",
-          "year": "1845",
-          "capacity": "up to 12 people"
-        },
-        {
-          "name": "Casero",
-          "year": "1845",
-          "capacity": "up to 12 people"
-        },
-        {
-          "name": "El Morenete",
-          "year": "h. 1850",
-          "capacity": "up to 15 people"
-        },
-        {
-          "name": "Segundo Dios",
-          "year": "antes de 1860",
-          "capacity": "up to 50 people"
-        },
-        {
-          "name": "Orígenes",
-          "year": "antes de 1880",
-          "capacity": "up to 70 people"
-        },
-        {
-          "name": "Herradura",
-          "year": "1890",
-          "capacity": "up to 12 people"
-        },
-        {
-          "name": "Los Pinillas",
-          "year": "h. 1900",
-          "capacity": "up to 55 people"
-        },
-        {
-          "name": "Las Siete y Media",
-          "year": "h. 1900",
-          "capacity": "up to 15 people"
-        },
-        {
-          "name": "Abuelo Agustín",
-          "year": "1917",
-          "capacity": "up to 12 people"
-        },
-        {
-          "name": "Garcilaso",
-          "year": "1920",
-          "capacity": "up to 30 people"
-        },
-        {
-          "name": "Caridad Secreta",
-          "year": "1920",
-          "capacity": "up to 12 people"
-        },
-        {
-          "name": "Caritas",
-          "year": "1925",
-          "capacity": "up to 50 people"
-        },
-        {
-          "name": "Perales",
-          "year": "1929",
-          "capacity": "up to 30 people"
-        },
-        {
-          "name": "Grande Carretero",
-          "year": "h. 1940",
-          "capacity": "up to 15 people"
-        },
-        {
-          "name": "Abuelo Patricio",
-          "year": "h. 1940",
-          "capacity": "up to 15 people"
-        },
-        {
-          "name": "Abuelo Moreno",
-          "year": "1950",
-          "capacity": "up to 15 people"
-        }
-      ],
-      "sourceNote": "Caves and capacities according to the Friends of the Caves of Tomelloso association.",
-      "sourceLink": "https://cuevasdetomelloso.com/cuevas-visitables",
-      "sourceLabel": "Visitable caves of Tomelloso",
-      "routeNote": "There is also a route taking in several caves, for 10 to 50 people and lasting about two and a half hours.",
-      "sourceLabel2": "The council's caves page",
-      "sourceLink2": "https://virtual.tomelloso.es/cuevas/"
-    }
+    "seoDescription": "One La Mancha experience for stays of 5 nights or more booked direct: food, farming, culture, active or a wine cave visit in Tomelloso.",
+    "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, La Mancha experiences, country house with experiences"
   },
   "nearbySights": {
     "breadcrumb": "What to see nearby",
