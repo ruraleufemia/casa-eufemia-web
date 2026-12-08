@@ -10,8 +10,8 @@ import enLocale from "@/i18n/locales/en.json";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
 const SITE_URL = "https://www.casaeufemia.com";
-const FOTO = "/fotos/molino-atardecer-campo-de-criptana.webp";
-const FOTO_800 = "/fotos/molino-atardecer-campo-de-criptana-800.webp";
+const FOTO = "/fotos/molino-iluminado-campo-de-criptana.webp";
+const FOTO_800 = "/fotos/molino-iluminado-campo-de-criptana-800.webp";
 
 interface Plan {
   name: string;
@@ -62,35 +62,34 @@ const Plans = () => {
       <div className="min-h-screen">
         <Navbar />
 
-        <header className="relative">
+        <header className="pt-20">
           <img
             src={FOTO}
             srcSet={`${FOTO_800} 800w, ${FOTO} 1200w`}
             sizes="100vw"
             alt={copy.imageAlt}
             width={1200}
-            height={800}
+            height={711}
             fetchpriority="high"
-            className="h-[52vh] max-h-[560px] w-full object-cover"
+            className="aspect-[16/10] max-h-[620px] w-full object-cover sm:aspect-[16/9]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/10" />
-          <div className="absolute inset-x-0 bottom-0">
-            <div className="mx-auto max-w-5xl px-4 pb-10 sm:px-6 sm:pb-14 lg:px-8">
-              <nav aria-label="breadcrumb" className="mb-3 text-sm text-white/80">
+          <div>
+            <div className="mx-auto max-w-5xl px-4 pt-8 sm:px-6 sm:pt-12 lg:px-8">
+              <nav aria-label="breadcrumb" className="mb-3 text-sm text-muted-foreground">
                 <Link to={ruta("/")} className="underline-offset-4 hover:underline">{t("nav.home")}</Link>
                 <span className="mx-2">›</span>
                 <span>{copy.breadcrumb}</span>
               </nav>
-              <h1 className="max-w-3xl font-display text-3xl font-light tracking-tight text-white sm:text-4xl lg:text-5xl">
+              <h1 className="max-w-3xl font-display text-3xl font-light tracking-tight text-foreground sm:text-4xl lg:text-5xl">
                 {copy.h1}
               </h1>
-              <p className="mt-4 max-w-2xl text-base font-light leading-relaxed text-white/90 sm:text-lg">{copy.lead}</p>
+              <p className="mt-4 max-w-2xl text-base font-light leading-relaxed text-muted-foreground sm:text-lg">{copy.lead}</p>
             </div>
           </div>
         </header>
 
         <main>
-          <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+          <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
             {[
               { title: copy.seeTitle, items: copy.see },
               { title: copy.eatTitle, items: copy.eat },
