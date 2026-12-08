@@ -143,6 +143,14 @@ const Navbar = () => {
           id="mobile-menu" 
           className="fixed inset-0 lg:hidden bg-card dark:bg-background z-[60] animate-fade-in"
         >
+          <button
+            type="button"
+            onClick={() => setIsMobileMenuOpen(false)}
+            className="absolute right-4 top-6 p-3 text-foreground"
+            aria-label={lang === "en" ? "Close menu" : "Cerrar menú"}
+          >
+            <X size={28} strokeWidth={1.5} />
+          </button>
           <div className="flex flex-col items-center justify-center h-full gap-7 px-6">
             {navLinks.map((link) => {
               const Icon = link.icon;
