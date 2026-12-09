@@ -52,8 +52,8 @@ const Navbar = () => {
   const navLinks = [
     { name: t('nav.home'), path: ruta("/"), icon: Home },
     { name: t('nav.house'), path: ruta("/gallery"), icon: ImageIcon },
-    { name: t('nav.eat'), path: `${ruta("/planes-a-medida")}#donde-comer`, icon: Utensils },
     { name: t('nav.todo'), path: `${ruta("/planes-a-medida")}#que-hacer`, icon: Compass },
+    { name: t('nav.eat'), path: `${ruta("/planes-a-medida")}#donde-comer`, icon: Utensils },
     { name: t('nav.pricing'), path: ruta("/pricing"), icon: Euro },
   ];
 

@@ -3,14 +3,14 @@ import { BedDouble, Utensils, Compass, MapPin } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
-/** Respuestas rápidas justo bajo la portada: la casa, comer, hacer y llegar. */
+/** Respuestas rápidas justo bajo la portada: la casa, hacer, comer y llegar. */
 const QuickGuide = () => {
   const { t } = useTranslation();
   const ruta = useLocalePath();
   const items = [
     { key: "house", to: ruta("/gallery"), icon: BedDouble },
-    { key: "eat", to: `${ruta("/planes-a-medida")}#donde-comer`, icon: Utensils },
     { key: "todo", to: `${ruta("/planes-a-medida")}#que-hacer`, icon: Compass },
+    { key: "eat", to: `${ruta("/planes-a-medida")}#donde-comer`, icon: Utensils },
     { key: "arrive", to: ruta("/casa-rural-centro-de-espana"), icon: MapPin },
   ];
 
