@@ -224,6 +224,9 @@ const Footer = () => {
           <p>
             {t("footer.registry")}: 13012120287
           </p>
+          <Link to={ruta("/aviso-legal")} className="underline-offset-4 transition-colors hover:text-background/90 hover:underline">
+            {lang === "en" ? "Legal notice and privacy" : "Aviso legal y privacidad"}
+          </Link>
           <p>{t("footer.tagline")}</p>
           {/* El otro idioma, también aquí abajo: mucha gente baja al pie a
               buscar precisamente esto, y a Google le da un enlace más por

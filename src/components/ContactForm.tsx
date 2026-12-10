@@ -24,6 +24,7 @@ import { CalendarIcon, Mail, Phone, User, Users } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 const ContactForm = () => {
   const { t, i18n } = useTranslation();
@@ -305,6 +306,14 @@ ${t('contact.messageLabel')} ${values.message}`;
                 {t('contact.submit')}
               </Button>
             </div>
+            <p className="text-center text-xs text-muted-foreground">
+              {i18n.language?.startsWith("en")
+                ? "Sending opens WhatsApp with your message; this website stores nothing. "
+                : "Al enviar se abre WhatsApp con tu mensaje; la web no guarda tus datos. "}
+              <Link to={i18n.language?.startsWith("en") ? "/en/legal-notice" : "/aviso-legal"} className="underline underline-offset-4">
+                {i18n.language?.startsWith("en") ? "Privacy" : "Privacidad"}
+              </Link>
+            </p>
           </form>
         </Form>
       </div>

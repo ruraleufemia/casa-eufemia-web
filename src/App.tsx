@@ -22,6 +22,7 @@ import MadridGetaway from "./pages/MadridGetaway";
 import CentroEspana from "./pages/CentroEspana";
 import Plans from "./pages/Plans";
 import EatTown from "./pages/EatTown";
+import Legal from "./pages/Legal";
 import { eatTowns } from "@/data/eatTowns";
 import Experiences from "./pages/Experiences";
 import NearbySights from "./pages/NearbySights";
@@ -82,6 +83,8 @@ export const AppRoutes = () => {
         <Route path={`/${MADRID_SLUG}`} element={<MadridGetaway />} />
         <Route path={`/${CENTRO_SLUG}`} element={<CentroEspana />} />
         <Route path={`/${PLANS_SLUG}`} element={<Plans />} />
+        <Route path="/aviso-legal" element={<Legal />} />
+        <Route path="/en/legal-notice" element={<Legal />} />
         {eatTowns.map((town) => (
           <Route key={town.slug} path={`/${town.slug}`} element={<EatTown town={town} />} />
         ))}

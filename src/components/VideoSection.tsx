@@ -27,7 +27,7 @@ const VideoSection = () => {
           <div className="relative aspect-video">
             {reproduciendo ? (
               <iframe
-                src={`https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
+                src={`https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
                 title={t("video.title")}
                 className="absolute inset-0 h-full w-full border-0"
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen"

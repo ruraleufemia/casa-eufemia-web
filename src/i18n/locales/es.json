@@ -38,6 +38,24 @@
     ],
     "otherTownsTitle": "Dónde comer en otros pueblos cerca de casa"
   },
+  "comerCriptana": {
+    "breadcrumb": "Dónde comer en Campo de Criptana",
+    "seoTitle": "Dónde comer en Campo de Criptana: mi recomendación",
+    "seoDescription": "Dónde comer en Campo de Criptana, junto a los molinos: el Restaurante Las Musas. Recomendación de Casa Rural Eufemia, a 13 km.",
+    "seoKeywords": "dónde comer en Campo de Criptana, restaurantes en Campo de Criptana, restaurante molinos Campo de Criptana, Las Musas Campo de Criptana",
+    "h1": "Dónde comer en Campo de Criptana: mi recomendación",
+    "lead": "Soy Silvia, de Casa Rural Eufemia. Campo de Criptana y sus molinos están a 13 km de mi casa, y este es el sitio que recomiendo a mis huéspedes para comer allí.",
+    "places": [
+      {
+        "name": "Restaurante Las Musas",
+        "text": "Está junto a los molinos, en lo alto de la sierra. Es el que recomiendo en Campo de Criptana: comer allí y quedarse a ver la puesta de sol entre los molinos."
+      }
+    ],
+    "note": "¿Preferís no salir? En casa tenéis barbacoa y horno de leña.",
+    "morePlans": "Ver también qué hacer por la zona",
+    "ctaTitle": "¿Dónde dormir cerca de los molinos?",
+    "ctaText": "Casa entera para 8 personas, con piscina privada, a 13 km de Campo de Criptana. Consulta las fechas libres y reserva directamente conmigo."
+  },
   "nav": {
     "home": "Inicio",
     "gallery": "Galería",
