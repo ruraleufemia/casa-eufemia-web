@@ -51,7 +51,7 @@ const Index = () => {
           <LocalSeoSection />
           <FaqSection />
           <ReviewsSection />
-          <OffersSignup />
+          {/* <OffersSignup /> se activa cuando la lista de Brevo esté conectada */}
           <ContactForm />
         </main>
         <Footer />

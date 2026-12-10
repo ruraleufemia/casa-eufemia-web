@@ -24,19 +24,19 @@ const WhatsAppButton = () => {
   const { t, i18n } = useTranslation();
   const en = i18n.language?.startsWith("en");
   const item =
-    "flex flex-1 items-center justify-center gap-2 py-4 text-sm font-medium uppercase tracking-[0.12em] text-primary-foreground transition-colors hover:bg-primary-foreground/10 sm:text-base";
+    "flex flex-1 items-center justify-center py-4 text-sm font-medium uppercase tracking-[0.12em] text-primary-foreground transition-colors hover:bg-primary-foreground/10 sm:text-base";
   return (
     <nav
       aria-label={en ? "Book or contact" : "Reservar o contactar"}
-      className="fixed inset-x-0 bottom-0 z-50 bg-primary shadow-[0_-2px_10px_rgba(0,0,0,0.15)]"
+      className="fixed inset-x-0 bottom-0 z-50 border-t-2 border-secondary bg-primary shadow-[0_-2px_10px_rgba(0,0,0,0.15)]"
     >
       <div className="mx-auto flex max-w-3xl">
         <a href={HOLIDU_URL} target="_blank" rel="noopener noreferrer" className={item}>
-          <CalendarCheck className="h-5 w-5 shrink-0" aria-hidden="true" />
+          <CalendarCheck className="mr-2 h-5 w-5 shrink-0" aria-hidden="true" />
           {en ? "Book" : "Reservar"}
         </a>
         <a href={`tel:${PHONE}`} className={item}>
-          <Phone className="h-5 w-5 shrink-0" aria-hidden="true" />
+          <Phone className="mr-2 h-5 w-5 shrink-0" aria-hidden="true" />
           {en ? "Call" : "Llamar"}
         </a>
         <a
@@ -46,7 +46,7 @@ const WhatsAppButton = () => {
           className={item}
           aria-label={t("whatsapp.long")}
         >
-          <WhatsAppIcon className="h-5 w-5 shrink-0 text-[#25D366]" />
+          <WhatsAppIcon className="mr-2 h-5 w-5 shrink-0 text-[#25D366]" />
           WhatsApp
         </a>
       </div>
