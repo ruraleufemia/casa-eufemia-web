@@ -43,7 +43,7 @@ const VideoSection = () => {
               >
                 <img
                   src={POSTER}
-                  alt=""
+                  alt="Fachada de Casa Rural Eufemia"
                   className="h-full w-full object-cover"
                   loading="lazy"
                   decoding="async"

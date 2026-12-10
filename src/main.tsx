@@ -2,6 +2,10 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
 import "./i18n/config";
+import { inject } from "@vercel/analytics";
+
+// Visitas de la web (Vercel Web Analytics, sin cookies).
+inject();
 
 const root = document.getElementById("root");
 

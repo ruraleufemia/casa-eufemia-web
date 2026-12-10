@@ -24,8 +24,8 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
       keywords: "turismo Ciudad Real, experiencias rurales, gastronomía La Mancha, que hacer en Ciudad Real, rutas turísticas, actividades rurales España",
     },
     pricing: {
-      title: "Precio casa rural para 8 con piscina: desde 25 € por persona y noche",
-      description: "Casa entera para 8 con piscina privada y barbacoa desde 25 € por persona y noche, según temporada. Reserva directa con Silvia, sin comisiones de portales.",
+      title: "Precio casa rural para 8 con piscina: fechas libres y reserva directa",
+      description: "Casa entera para 8 con piscina privada y barbacoa: elige fechas y mira el precio al momento. Reserva directa con Silvia, sin comisiones de portales.",
       keywords: "precios Casa Rural Eufemia, tarifas casa rural, alojamiento Ciudad Real, casa rural pet friendly, casa rural con dos baños, reservar casa rural",
     },
   },
@@ -46,8 +46,8 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
       keywords: "tourism Ciudad Real, rural experiences, La Mancha gastronomy, what to do in Ciudad Real, tourist routes, rural activities Spain",
     },
     pricing: {
-      title: "Price: whole house for 8 with pool, from €25 per person a night",
-      description: "Whole house for 8 with a private pool and barbecue from €25 per person a night, depending on the season. Book direct with Silvia, no portal commission.",
+      title: "Price: whole house for 8 with pool, free dates and direct booking",
+      description: "Whole house for 8 with a private pool and barbecue: pick your dates and see the price straight away. Book direct with Silvia, no portal commission.",
       keywords: "Casa Rural Eufemia rates, rural house prices, Ciudad Real accommodation, pet friendly rural house, rural house two bathrooms, book rural house",
     },
   },

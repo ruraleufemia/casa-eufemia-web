@@ -77,7 +77,7 @@
     "inTheHeart": "In the heart of La Mancha",
     "architectureTitle": "Architecture and Layout",
     "architectureP1": "Casa Eufemia combines traditional La Mancha architecture with modern amenities. Its adobe walls maintain a pleasant temperature throughout the year.",
-    "architectureP2": "The house is distributed on a single floor of 290m², with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom.",
+    "architectureP2": "The house is distributed on a single floor of 130 m², with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
     "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the Mediterranean climate.",
     "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I help you plan windmills, caves, wine and Don Quixote."
   },
@@ -101,7 +101,7 @@
     "outdoor": "Outdoor area",
     "outdoorDesc": "Courtyard with stone tables and garden furniture",
     "bathroomsTitle": "Two bathrooms",
-    "bathroomsDesc": "One full indoor bathroom and an additional outdoor bathroom in the patio.",
+    "bathroomsDesc": "A full bathroom inside the house and another in the courtyard, next to the pool, used for both the pool and the house.",
     "petsTitle": "Pet friendly",
     "petsDesc": "One pet free if you book directly, by prior arrangement.",
     "poolBbqLink": "See the pool, the barbecue and the wood oven",
@@ -180,7 +180,7 @@
   },
   "pricing": {
     "title": "Prices and free dates: whole country house for 8 with a pool",
-    "subtitle": "The whole house for 8 guests from €25 per person a night, depending on the season.",
+    "subtitle": "The whole house for 8 guests. The price depends on your dates and how many nights: pick your dates and you will see it straight away.",
     "directBookingNote": "We improve prices and conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
@@ -209,7 +209,7 @@
     "moreExperiences": "More Experiences",
     "imageAlt": "Image",
     "sleepTitle": "Where to stay to see all this?",
-    "sleepText": "Casa Rural Eufemia is a whole house for 8 guests, with a private pool, in Arenales de San Gregorio, in the heart of La Mancha. From €25 per person a night, depending on the season, when you book direct with me.",
+    "sleepText": "Casa Rural Eufemia is a whole house for 8 guests, with a private pool, in Arenales de San Gregorio, in the heart of La Mancha. Book direct with me, with no booking-site commission.",
     "seePricing": "See price and availability",
     "seeSights": "What to see near the house"
   },
@@ -331,7 +331,7 @@
     "campoDeCriptana": {
       "breadcrumb": "Country house near Campo de Criptana",
       "seoTitle": "Country house with pool 13 km from Campo de Criptana",
-      "seoDescription": "Whole house for 8 with a private pool 13 km from the Campo de Criptana windmills, under ten minutes. From €25 per person a night, book direct.",
+      "seoDescription": "Whole house for 8 with a private pool 13 km from the Campo de Criptana windmills, under ten minutes. Book direct, no commission.",
       "seoKeywords": "country house near Campo de Criptana, accommodation Campo de Criptana, windmills rural house, rural house private pool Ciudad Real, rural house for 8 people La Mancha",
       "h1": "Country house near Campo de Criptana, with pool and barbecue",
       "lead": "13 km from Don Quixote's windmills. Whole house for 8 guests with a private pool, in Arenales de San Gregorio.",
@@ -374,7 +374,7 @@
     "tomelloso": {
       "breadcrumb": "Country house near Tomelloso",
       "seoTitle": "Country house near Tomelloso with private pool",
-      "seoDescription": "Whole house for 8 with a private pool a quarter of an hour from Tomelloso: wineries, caves and La Mancha food. From €25 per person a night, book direct.",
+      "seoDescription": "Whole house for 8 with a private pool a quarter of an hour from Tomelloso: wineries, caves and La Mancha food. Book direct, no commission.",
       "seoKeywords": "country house near Tomelloso, accommodation Tomelloso, wine tourism Tomelloso, rural house wineries La Mancha, rural house private pool Ciudad Real, rural house for 8 people",
       "h1": "Country house near Tomelloso, for a wine and table escape",
       "lead": "15-20 minutes from Tomelloso. Whole house for 8 guests, with a private pool and barbecue, in Arenales de San Gregorio.",
@@ -461,7 +461,7 @@
   "poolBbq": {
     "breadcrumb": "Country house with pool and barbecue",
     "seoTitle": "Country house with pool, barbecue and wood oven, Ciudad Real",
-    "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven, from €25 per person a night. Book direct, no portal commission.",
+    "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven. Book direct with Silvia, no portal commission.",
     "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool",
     "h1": "Country house with a private pool, barbecue and wood oven in Ciudad Real",
     "lead": "The pool is for your group alone and the barbecue sits under a covered porch, so it works whether it rains or the sun beats down. In Arenales de San Gregorio, in the heart of La Mancha.",
@@ -596,8 +596,8 @@
   },
   "direct": {
     "eyebrow": "Book direct",
-    "priceFrom": "From €25 per person a night",
-    "priceUnit": "with 8 guests, depending on the season. The whole house, no booking-site commission.",
+    "priceFrom": "The best price is here",
+    "priceUnit": "The whole house, no booking-site commission. Pick your dates to see the price; for long stays, message me and I will make you an offer.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
       "pets": "Your pet, free if you book direct",
@@ -652,7 +652,7 @@
       "The Lagunas de Ruidera, for a full day by the water, are the classic day trip from the house."
     ],
     "familiesTitle": "Why it works with children",
-    "families": "The whole house is on one floor, with no stairs and no steps, so small children can move around on their own and you are not following them with your heart in your mouth. The pool is private and shared with nobody: no timetables, no other people's towels, no waiting your turn. There is a free cot on request, board games for the long siesta, and a playground a short walk away in the village. At night you hear the countryside, which when you come from Madrid is half the holiday already.",
+    "families": "The whole house is on one floor with no stairs (just one step at the front door, and the back door is level), so small children can move around on their own and you are not following them with your heart in your mouth. The pool is private and shared with nobody: no timetables, no other people's towels, no waiting your turn. There is a free cot on request, board games for the long siesta, and a playground a short walk away in the village. At night you hear the countryside, which when you come from Madrid is half the holiday already.",
     "tip": "My tip: come Thursday to Sunday rather than just for the weekend if you can. Thursday is an easier drive, the house works out better per night, and you get time for a day trip without the journey eating into it.",
     "faqs": [
       {
@@ -665,7 +665,7 @@
       },
       {
         "question": "Is the house good for young children?",
-        "answer": "Yes. Everything is on one floor with no steps, there is a free cot on request, and the pool is private, so you share it with nobody. The village is quiet and has a playground."
+        "answer": "Yes. Everything is on one floor with no stairs, there is a free cot on request, and the pool is private, so you share it with nobody. The village is quiet and has a playground."
       },
       {
         "question": "How many nights are worth it from Madrid?",
@@ -696,17 +696,32 @@
   },
   "experiences": {
     "breadcrumb": "Experiences",
-    "seoTitle": "Tomelloso caves and experiences",
+    "seoTitle": "La Mancha experiences for stays of 5 nights",
     "cta": "Message me on WhatsApp",
     "whatsappMessage": "Hi Silvia! I'm interested in the experiences at the house. Could you tell me more?",
     "h1": "Experiences in La Mancha",
     "lead": "One experience for stays of 5 nights or more, when you book direct.",
     "options": [
-      "Food",
-      "Farming",
-      "Culture",
-      "Active",
-      "Cave visit"
+      {
+        "name": "Food",
+        "text": "Manchego cheese, local cooking and wine tasting."
+      },
+      {
+        "name": "Farming",
+        "text": "The vineyards and the La Mancha countryside: the September grape harvest or saffron."
+      },
+      {
+        "name": "Culture",
+        "text": "The Campo de Criptana windmills, the Cave of Medrano or the Cart Museum."
+      },
+      {
+        "name": "Active",
+        "text": "Bike rides along the La Mancha country tracks."
+      },
+      {
+        "name": "Cave visit",
+        "text": "The Tomelloso wine caves, inside, with a guided visit."
+      }
     ],
     "seoDescription": "One La Mancha experience for stays of 5 nights or more booked direct: food, farming, culture, active or a wine cave visit in Tomelloso.",
     "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, La Mancha experiences, country house with experiences"
@@ -871,7 +886,7 @@
     "whyTitle": "Why it works for getting together",
     "why": [
       "A whole house for one group, up to 8 guests: nobody else in the house or the pool.",
-      "Everything on one floor and step-free, with parking always at the door.",
+      "Everything on one floor with no stairs, with parking always at the door.",
       "A courtyard with a barbecue and a wood-fired oven to eat all together.",
       "13 km from the Campo de Criptana windmills and a quarter of an hour from Tomelloso, so the weekend is not just the house."
     ],

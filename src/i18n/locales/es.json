@@ -77,7 +77,7 @@
     "inTheHeart": "En el corazón de La Mancha",
     "architectureTitle": "Arquitectura y Disposición",
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
-    "architectureP2": "La casa se distribuye en una sola planta de 290m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo.",
+    "architectureP2": "La casa se distribuye en una sola planta de 130 m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
     "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
     "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os ayudo a organizar molinos, cuevas, vino y Quijote."
   },
@@ -101,7 +101,7 @@
     "outdoor": "Zona exterior",
     "outdoorDesc": "Patio con mesas de piedra y mobiliario de jardín",
     "bathroomsTitle": "Dos baños",
-    "bathroomsDesc": "Un baño completo interior y un baño exterior adicional en el patio.",
+    "bathroomsDesc": "Uno completo dentro de la casa y otro en el patio, junto a la piscina, que se usa para la piscina y para la casa.",
     "petsTitle": "Pet friendly",
     "petsDesc": "Una mascota gratis si reservas directamente, bajo petición.",
     "poolBbqLink": "Ver la piscina, la barbacoa y el horno de leña",
@@ -180,7 +180,7 @@
   },
   "pricing": {
     "title": "Precios y fechas libres: casa rural entera para 8 con piscina",
-    "subtitle": "La casa entera para 8 personas desde 25 € por persona y noche, según temporada.",
+    "subtitle": "La casa entera para 8 personas. El precio depende de las fechas y de las noches: elige tus fechas y lo ves al momento.",
     "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
     "whatsappCta": "Consultar por WhatsApp",
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
@@ -209,7 +209,7 @@
     "moreExperiences": "Más Experiencias",
     "imageAlt": "Imagen",
     "sleepTitle": "¿Dónde dormir para ver todo esto?",
-    "sleepText": "Casa Rural Eufemia es una casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio, en el centro de La Mancha. Desde 25 € por persona y noche, según temporada, reservando directamente conmigo.",
+    "sleepText": "Casa Rural Eufemia es una casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio, en el centro de La Mancha. Reservando directamente conmigo, sin comisiones de portales.",
     "seePricing": "Ver precio y disponibilidad",
     "seeSights": "Qué ver cerca de la casa"
   },
@@ -331,7 +331,7 @@
     "campoDeCriptana": {
       "breadcrumb": "Casa rural cerca de Campo de Criptana",
       "seoTitle": "Casa rural a 13 km de Campo de Criptana con piscina privada",
-      "seoDescription": "Casa entera para 8 con piscina privada a 13 km de los molinos de Campo de Criptana, menos de diez minutos. Desde 25 € por persona y noche, reserva directa.",
+      "seoDescription": "Casa entera para 8 con piscina privada a 13 km de los molinos de Campo de Criptana, menos de diez minutos. Reserva directa, sin comisiones.",
       "seoKeywords": "casa rural cerca de Campo de Criptana, alojamiento Campo de Criptana, casa rural molinos de viento, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha",
       "h1": "Casa rural cerca de Campo de Criptana, con piscina y barbacoa",
       "lead": "A 13 km de los molinos, menos de diez minutos de Don Quijote. Casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio.",
@@ -374,7 +374,7 @@
     "tomelloso": {
       "breadcrumb": "Casa rural cerca de Tomelloso",
       "seoTitle": "Casa rural cerca de Tomelloso con piscina privada",
-      "seoDescription": "Casa entera para 8 con piscina privada a un cuarto de hora de Tomelloso: bodegas, cuevas y cocina manchega. Desde 25 € por persona y noche, reserva directa.",
+      "seoDescription": "Casa entera para 8 con piscina privada a un cuarto de hora de Tomelloso: bodegas, cuevas y cocina manchega. Reserva directa, sin comisiones.",
       "seoKeywords": "casa rural cerca de Tomelloso, alojamiento Tomelloso, enoturismo Tomelloso, casa rural bodegas La Mancha, casa rural con piscina Ciudad Real, casa rural para 8 personas",
       "h1": "Casa rural cerca de Tomelloso, para una escapada de vino y mesa",
       "lead": "A 15-20 minutos de Tomelloso. Casa entera para 8 personas, con piscina privada y barbacoa, en Arenales de San Gregorio.",
@@ -461,7 +461,7 @@
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
     "seoTitle": "Casa rural con piscina, barbacoa y horno de leña en Ciudad Real",
-    "seoDescription": "Casa entera para 8 con piscina privada de cloración salina, barbacoa y horno de leña, desde 25 € por persona y noche. Reserva directa, sin comisiones.",
+    "seoDescription": "Casa entera para 8 con piscina privada de cloración salina, barbacoa y horno de leña. Reserva directa con Silvia, sin comisiones de portales.",
     "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina",
     "h1": "Casa rural con piscina privada, barbacoa y horno de leña en Ciudad Real",
     "lead": "La piscina es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
@@ -596,8 +596,8 @@
   },
   "direct": {
     "eyebrow": "Reserva directa",
-    "priceFrom": "Desde 25 € por persona y noche",
-    "priceUnit": "con 8 personas, según temporada. La casa entera, sin comisión de portales.",
+    "priceFrom": "El mejor precio, aquí",
+    "priceUnit": "La casa entera, sin comisión de portales. Elige tus fechas y verás el precio; para estancias largas, escríbeme y te hago una oferta.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Tu mascota, gratis si reservas directo",
@@ -652,7 +652,7 @@
       "Las Lagunas de Ruidera, para pasar el día en el agua, son la excursión clásica desde la casa."
     ],
     "familiesTitle": "Por qué funciona bien con niños",
-    "families": "La casa está entera en una sola planta, sin escaleras ni escalones, así que los peques se mueven solos y tú no vas detrás con el alma en vilo. La piscina es privada y no la comparte nadie más: ni horarios, ni toallas de otros, ni esperar para bañarse. Hay cuna gratis si la pedís, juegos de mesa para la siesta larga y un parque en el pueblo a un paseo corto. Y por la noche se oye el campo, que para quien viene de Madrid es media escapada.",
+    "families": "La casa está entera en una sola planta, sin escaleras (solo hay un escalón en la puerta principal, y por la de atrás se entra a ras de suelo), así que los peques se mueven solos y tú no vas detrás con el alma en vilo. La piscina es privada y no la comparte nadie más: ni horarios, ni toallas de otros, ni esperar para bañarse. Hay cuna gratis si la pedís, juegos de mesa para la siesta larga y un parque en el pueblo a un paseo corto. Y por la noche se oye el campo, que para quien viene de Madrid es media escapada.",
     "tip": "Mi consejo: si podéis, veníos de jueves a domingo en vez de solo el fin de semana. El jueves se conduce mejor, la casa sale más a cuenta por noche y da tiempo a hacer una excursión sin que el viaje se coma el día.",
     "faqs": [
       {
@@ -665,7 +665,7 @@
       },
       {
         "question": "¿Es una casa buena para niños pequeños?",
-        "answer": "Sí. Está todo en una planta, sin escalones, hay cuna gratis bajo petición y la piscina es privada, así que no la compartís con nadie. El pueblo es tranquilo y tiene parque infantil."
+        "answer": "Sí. Está todo en una planta, sin escaleras, hay cuna gratis bajo petición y la piscina es privada, así que no la compartís con nadie. El pueblo es tranquilo y tiene parque infantil."
       },
       {
         "question": "¿Cuántas noches merece la pena desde Madrid?",
@@ -696,17 +696,32 @@
   },
   "experiences": {
     "breadcrumb": "Experiencias",
-    "seoTitle": "Cuevas de Tomelloso y experiencias",
+    "seoTitle": "Experiencias en La Mancha desde 5 noches",
     "cta": "Escríbeme por WhatsApp",
     "whatsappMessage": "¡Hola Silvia! Me interesan las experiencias de la casa. ¿Me cuentas?",
     "h1": "Experiencias en La Mancha",
     "lead": "Una experiencia a partir de 5 noches, por reserva directa.",
     "options": [
-      "Gastronómica",
-      "Agrícola",
-      "Cultural",
-      "Deportiva",
-      "Visita a cueva"
+      {
+        "name": "Gastronómica",
+        "text": "Queso manchego, cocina de la zona y cata de vinos."
+      },
+      {
+        "name": "Agrícola",
+        "text": "Las viñas y el campo manchego: la vendimia en septiembre o el azafrán."
+      },
+      {
+        "name": "Cultural",
+        "text": "Los molinos de Campo de Criptana, la Cueva de Medrano o el Museo del Carro."
+      },
+      {
+        "name": "Deportiva",
+        "text": "Rutas en bici por los caminos de La Mancha."
+      },
+      {
+        "name": "Visita a cueva",
+        "text": "Las cuevas de Tomelloso, por dentro y con visita guiada."
+      }
     ],
     "seoDescription": "Una experiencia en La Mancha a partir de 5 noches por reserva directa: gastronómica, agrícola, cultural, deportiva o visita a cueva en Tomelloso.",
     "seoKeywords": "cuevas de Tomelloso, visita a cueva en Tomelloso, experiencias en La Mancha, casa rural con experiencias"
@@ -871,7 +886,7 @@
     "whyTitle": "Por qué funciona para quedar",
     "why": [
       "Casa entera para un solo grupo, hasta 8 personas: nadie más en la casa ni en la piscina.",
-      "Todo en una planta y sin escalones, con aparcamiento siempre en la puerta.",
+      "Todo en una planta y sin escaleras, con aparcamiento siempre en la puerta.",
       "Patio con barbacoa y horno de leña para comer todos juntos.",
       "A 13 km de los molinos de Campo de Criptana y a un cuarto de hora de Tomelloso, para no pasar el fin de semana solo en la casa."
     ],

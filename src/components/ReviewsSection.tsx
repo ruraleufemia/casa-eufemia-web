@@ -50,7 +50,7 @@ type ReviewsResponse = {
 };
 
 const RatingStars = ({ rating, label }: { rating: number; label: string }) => (
-  <div className="flex items-center gap-1" aria-label={label}>
+  <div className="flex items-center gap-1" role="img" aria-label={label}>
     {Array.from({ length: 5 }, (_, index) => (
       <Star
         key={index}

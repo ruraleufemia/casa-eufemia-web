@@ -22,7 +22,7 @@ interface ExperiencesCopy {
   seoKeywords: string;
   h1: string;
   lead: string;
-  options: string[];
+  options: { name: string; text: string }[];
   cta: string;
   whatsappMessage: string;
 }
@@ -83,10 +83,11 @@ const Experiences = () => {
             <ul className="mt-6 space-y-2">
               {copy.options.map((option) => (
                 <li
-                  className="rounded-lg border-l-4 border-primary bg-card px-4 py-3 font-display text-lg text-primary"
-                  key={option}
+                  className="rounded-lg border-l-4 border-primary bg-card px-4 py-3"
+                  key={option.name}
                 >
-                  {option}
+                  <h2 className="font-display text-lg text-primary">{option.name}</h2>
+                  <p className="mt-0.5 text-sm font-light text-muted-foreground">{option.text}</p>
                 </li>
               ))}
             </ul>
