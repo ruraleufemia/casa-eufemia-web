@@ -13,6 +13,7 @@ import {
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { alternatePath, langOf, localizedPath } from "@/lib/locales";
+import { eatTowns } from "@/data/eatTowns";
 import { nearbyTowns } from "@/data/nearbyTowns";
 
 const GOOGLE_MAPS_URL =
@@ -59,7 +60,7 @@ const Footer = () => {
     { to: ruta("/escapada-rural-desde-madrid"), label: t("madrid.breadcrumb") },
     { to: ruta("/casa-rural-centro-de-espana"), label: t("centro.breadcrumb") },
     { to: ruta("/planes-a-medida"), label: t("planes.breadcrumb") },
-    { to: ruta("/donde-comer-en-tomelloso"), label: t("comer.breadcrumb") },
+    ...eatTowns.map((town) => ({ to: ruta(`/${town.slug}`), label: t(`${town.key}.breadcrumb`) })),
     { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
     { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
     { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },

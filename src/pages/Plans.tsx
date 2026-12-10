@@ -4,7 +4,8 @@ import { useTranslation } from "react-i18next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import { EAT_SLUG, PLANS_SLUG } from "@/lib/slugs";
+import { PLANS_SLUG } from "@/lib/slugs";
+import { eatTowns } from "@/data/eatTowns";
 import esLocale from "@/i18n/locales/es.json";
 import enLocale from "@/i18n/locales/en.json";
 import { localizedPath } from "@/lib/locales";
@@ -106,11 +107,15 @@ const Plans = () => {
                   ))}
                 </ul>
                 {block.id === "donde-comer" && (
-                  <p className="mt-4">
-                    <Link to={ruta(`/${EAT_SLUG}`)} className="text-primary underline underline-offset-4">
-                      {(isEnglish ? enLocale : esLocale).comer.h1}
-                    </Link>
-                  </p>
+                  <ul className="mt-4 space-y-2">
+                    {eatTowns.map((town) => (
+                      <li key={town.key}>
+                        <Link to={ruta(`/${town.slug}`)} className="text-primary underline underline-offset-4">
+                          {t(`${town.key}.breadcrumb`)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 )}
               </section>
             ))}

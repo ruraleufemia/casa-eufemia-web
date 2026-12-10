@@ -15,7 +15,10 @@
         "name": "La Antigua Restaurante & Bar",
         "text": "He estado y lo recomiendo mucho: una casa antigua convertida en bar-restaurante, que está muy bien."
       },
-      {"name": "Restaurante La Parrilla", "text": "Si lo que buscáis son unas gachas manchegas y un asado, también lo recomiendo."},
+      {
+        "name": "Restaurante La Parrilla",
+        "text": "Si lo que buscáis son unas gachas manchegas y un asado, también lo recomiendo."
+      },
       {
         "name": "Pizzería Marquinetti",
         "text": "Pizzería de alta cocina recomendada por la Guía Repsol."
@@ -32,7 +35,8 @@
         "name": "Tapería EGB",
         "text": "Tapas en un ambiente de los años 80, con terraza."
       }
-    ]
+    ],
+    "otherTownsTitle": "Dónde comer en otros pueblos cerca de casa"
   },
   "nav": {
     "home": "Inicio",
@@ -947,8 +951,14 @@
         "name": "Bar de la piscina El Lerele",
         "text": "Es el único bar del pueblo: reserva previa."
       },
-      {"name": "La Antigua Restaurante & Bar", "text": "He estado y lo recomiendo mucho: una casa antigua convertida en bar-restaurante, que está muy bien."},
-      {"name": "Restaurante La Parrilla", "text": "En Tomelloso. Si lo que buscáis son unas gachas manchegas y un asado, también lo recomiendo."},
+      {
+        "name": "La Antigua Restaurante & Bar",
+        "text": "He estado y lo recomiendo mucho: una casa antigua convertida en bar-restaurante, que está muy bien."
+      },
+      {
+        "name": "Restaurante La Parrilla",
+        "text": "En Tomelloso. Si lo que buscáis son unas gachas manchegas y un asado, también lo recomiendo."
+      },
       {
         "name": "Pizzería Marquinetti",
         "text": "En Tomelloso, pizzería de alta cocina recomendada por la Guía Repsol."

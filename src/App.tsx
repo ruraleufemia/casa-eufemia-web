@@ -21,7 +21,8 @@ import DogFriendly from "./pages/DogFriendly";
 import MadridGetaway from "./pages/MadridGetaway";
 import CentroEspana from "./pages/CentroEspana";
 import Plans from "./pages/Plans";
-import EatTomelloso from "./pages/EatTomelloso";
+import EatTown from "./pages/EatTown";
+import { eatTowns } from "@/data/eatTowns";
 import Experiences from "./pages/Experiences";
 import NearbySights from "./pages/NearbySights";
 import {
@@ -30,7 +31,6 @@ import {
   MADRID_SLUG,
   CENTRO_SLUG,
   PLANS_SLUG,
-  EAT_SLUG,
   NEARBY_SIGHTS_SLUG,
   POOL_BBQ_SLUG,
 } from "@/lib/slugs";
@@ -82,7 +82,9 @@ export const AppRoutes = () => {
         <Route path={`/${MADRID_SLUG}`} element={<MadridGetaway />} />
         <Route path={`/${CENTRO_SLUG}`} element={<CentroEspana />} />
         <Route path={`/${PLANS_SLUG}`} element={<Plans />} />
-        <Route path={`/${EAT_SLUG}`} element={<EatTomelloso />} />
+        {eatTowns.map((town) => (
+          <Route key={town.slug} path={`/${town.slug}`} element={<EatTown town={town} />} />
+        ))}
         <Route path={`/${EXPERIENCES_SLUG}`} element={<Experiences />} />
         <Route path={`/${NEARBY_SIGHTS_SLUG}`} element={<NearbySights />} />
         {nearbyTowns.map((town) => (
@@ -100,7 +102,9 @@ export const AppRoutes = () => {
         <Route path="/en/rural-getaway-from-madrid" element={<MadridGetaway />} />
         <Route path="/en/rural-house-centre-of-spain" element={<CentroEspana />} />
         <Route path="/en/la-mancha-plans" element={<Plans />} />
-        <Route path="/en/where-to-eat-in-tomelloso" element={<EatTomelloso />} />
+        {eatTowns.map((town) => (
+          <Route key={town.slugEn} path={`/en/${town.slugEn}`} element={<EatTown town={town} />} />
+        ))}
         <Route path="/en/la-mancha-experiences" element={<Experiences />} />
         <Route path="/en/what-to-see-nearby" element={<NearbySights />} />
         {nearbyTowns.map((town) => (

@@ -15,7 +15,10 @@
         "name": "La Antigua Restaurante & Bar",
         "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."
       },
-      {"name": "Restaurante La Parrilla", "text": "If what you are after is gachas manchegas, a traditional La Mancha dish, and a roast, I recommend this one too."},
+      {
+        "name": "Restaurante La Parrilla",
+        "text": "If what you are after is gachas manchegas, a traditional La Mancha dish, and a roast, I recommend this one too."
+      },
       {
         "name": "Pizzería Marquinetti",
         "text": "A haute cuisine pizzeria recommended by the Repsol Guide."
@@ -32,7 +35,8 @@
         "name": "Tapería EGB",
         "text": "Tapas in an 80s-themed setting, with a terrace."
       }
-    ]
+    ],
+    "otherTownsTitle": "Where to eat in other towns near the house"
   },
   "nav": {
     "home": "Home",
@@ -947,8 +951,14 @@
         "name": "El Lerele pool bar",
         "text": "It is the only bar in the village: advance booking required."
       },
-      {"name": "La Antigua Restaurante & Bar", "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."},
-      {"name": "Restaurante La Parrilla", "text": "In Tomelloso. If what you are after is gachas manchegas, a traditional La Mancha dish, and a roast, I recommend this one too."},
+      {
+        "name": "La Antigua Restaurante & Bar",
+        "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."
+      },
+      {
+        "name": "Restaurante La Parrilla",
+        "text": "In Tomelloso. If what you are after is gachas manchegas, a traditional La Mancha dish, and a roast, I recommend this one too."
+      },
       {
         "name": "Pizzería Marquinetti",
         "text": "In Tomelloso, a haute cuisine pizzeria recommended by the Repsol Guide."

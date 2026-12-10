@@ -4,7 +4,8 @@ import { useTranslation } from "react-i18next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import { EAT_SLUG, PLANS_SLUG } from "@/lib/slugs";
+import { PLANS_SLUG } from "@/lib/slugs";
+import { eatTowns, type EatTown as Town } from "@/data/eatTowns";
 import esLocale from "@/i18n/locales/es.json";
 import enLocale from "@/i18n/locales/en.json";
 import { useLocalePath } from "@/hooks/useLocalePath";
@@ -23,15 +24,18 @@ interface EatCopy {
   morePlans: string;
   ctaTitle: string;
   ctaText: string;
+  otherTownsTitle?: string;
 }
 
-/** Sitios de Tomelloso que recomienda Silvia. Sin horarios ni precios de terceros, y sin enlaces externos. */
-const EatTomelloso = () => {
+/** Sitios de un pueblo cercano que recomienda Silvia. Sin horarios ni precios de terceros, y sin enlaces externos. */
+const EatTown = ({ town }: { town: Town }) => {
   const { t, i18n } = useTranslation();
   const ruta = useLocalePath();
   const isEnglish = i18n.language?.startsWith("en");
-  const copy = ((isEnglish ? enLocale : esLocale) as unknown as { comer: EatCopy }).comer;
-  const url = `/${EAT_SLUG}`;
+  const locale = (isEnglish ? enLocale : esLocale) as unknown as Record<string, EatCopy>;
+  const copy = locale[town.key];
+  const url = `/${town.slug}`;
+  const otherTowns = eatTowns.filter((other) => other.key !== town.key && locale[other.key]);
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -76,6 +80,23 @@ const EatTomelloso = () => {
             <Link to={ruta(`/${PLANS_SLUG}`)} className="text-primary underline underline-offset-4">{copy.morePlans}</Link>
           </p>
 
+          {otherTowns.length > 0 && (
+            <>
+              <h2 className="mb-3 mt-10 font-display text-xl font-medium text-foreground">
+                {(locale.comer as EatCopy).otherTownsTitle}
+              </h2>
+              <ul className="space-y-2">
+                {otherTowns.map((other) => (
+                  <li key={other.key}>
+                    <Link to={ruta(`/${other.slug}`)} className="text-primary underline underline-offset-4">
+                      {locale[other.key].breadcrumb}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+
           <h2 className="mb-3 mt-12 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.ctaTitle}</h2>
           <p className="mb-6 font-light text-muted-foreground">{copy.ctaText}</p>
           <Link
@@ -91,4 +112,4 @@ const EatTomelloso = () => {
   );
 };
 
-export default EatTomelloso;
+export default EatTown;
