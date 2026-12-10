@@ -12,6 +12,7 @@ import VideoSection from "@/components/VideoSection";
 import AmenitiesSection from "@/components/AmenitiesSection";
 import FaqSection from "@/components/FaqSection";
 import ReviewsSection from "@/components/ReviewsSection";
+import OffersSignup from "@/components/OffersSignup";
 import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
@@ -50,6 +51,7 @@ const Index = () => {
           <LocalSeoSection />
           <FaqSection />
           <ReviewsSection />
+          <OffersSignup />
           <ContactForm />
         </main>
         <Footer />

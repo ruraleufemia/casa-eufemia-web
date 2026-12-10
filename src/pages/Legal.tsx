@@ -42,7 +42,8 @@ const ES = {
       title: "3. Tus datos",
       body: [
         `Responsable: ${TITULAR.nombre}, con los datos de contacto de arriba.`,
-        "Qué datos: los que tú nos mandas al escribirnos por WhatsApp, por correo, por teléfono o con el formulario (nombre, teléfono, correo, fechas y lo que nos cuentes). El formulario no guarda nada en la web: abre WhatsApp con tu mensaje, y eres tú quien lo envía.",
+        "Qué datos: los que tú nos mandas al escribirnos por WhatsApp, por correo, por teléfono o con el formulario (nombre, teléfono, correo, fechas y lo que nos cuentes). El formulario de contacto no guarda nada en la web: abre WhatsApp con tu mensaje, y eres tú quien lo envía.",
+        "Lista de ofertas: si te apuntas con tu email, lo guardamos para mandarte ofertas y fechas libres de Casa Rural Eufemia, unas pocas veces al año. La base legal es tu consentimiento, que das al marcar la casilla. Los emails se guardan en Brevo (Sendinblue SAS, Francia), que los trata por nuestra cuenta dentro de la Unión Europea. Puedes darte de baja cuando quieras con el enlace que va en cada correo o escribiéndonos, y entonces dejamos de usarlo.",
         "Para qué: para contestarte, gestionar tu reserva y cumplir lo que obliga la ley a los alojamientos turísticos, como el registro de viajeros.",
         "Base legal: tu petición de información o de reserva, y las obligaciones legales del alojamiento.",
         "Cuánto tiempo: lo necesario para atenderte y el plazo que marque la ley.",
@@ -85,7 +86,8 @@ const EN = {
       title: "3. Your data",
       body: [
         `Data controller: ${TITULAR.nombre}, with the contact details above.`,
-        "What data: whatever you send us by WhatsApp, email, phone or the form (name, phone, email, dates and anything you tell us). The form stores nothing on the website: it opens WhatsApp with your message, and you are the one who sends it.",
+        "What data: whatever you send us by WhatsApp, email, phone or the form (name, phone, email, dates and anything you tell us). The contact form stores nothing on the website: it opens WhatsApp with your message, and you are the one who sends it.",
+        "Offers list: if you sign up with your email, we keep it to send you offers and free dates from Casa Rural Eufemia a few times a year. The legal basis is your consent, given by ticking the box. Emails are stored with Brevo (Sendinblue SAS, France), which processes them on our behalf within the European Union. You can unsubscribe at any time with the link in every email or by writing to us, and we will stop using it.",
         "Why: to answer you, manage your booking and meet the legal duties of tourist accommodation, such as guest registration.",
         "Legal basis: your request for information or a booking, and the accommodation's legal obligations.",
         "How long: as long as needed to help you and for the period required by law.",
