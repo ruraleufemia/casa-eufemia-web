@@ -2,7 +2,7 @@
   "comer": {
     "breadcrumb": "Dónde comer en Tomelloso",
     "seoTitle": "Dónde comer en Tomelloso: mis recomendaciones",
-    "seoDescription": "Dónde comer en Tomelloso: La Antigua, Marquinetti, Epílogo, el Mercado de Abastos y Tapería EGB. Las recomendaciones de Casa Rural Eufemia.",
+    "seoDescription": "Dónde comer en Tomelloso: La Antigua, La Parrilla, Marquinetti, Epílogo, el Mercado de Abastos y Tapería EGB. Recomendaciones de Casa Rural Eufemia.",
     "seoKeywords": "dónde comer en Tomelloso, restaurantes en Tomelloso, comer en Tomelloso, tapas en Tomelloso",
     "h1": "Dónde comer en Tomelloso: mis recomendaciones",
     "lead": "Soy Silvia, de Casa Rural Eufemia. Estos son los sitios de Tomelloso, a un cuarto de hora de mi casa, que recomiendo a mis huéspedes.",
@@ -15,6 +15,7 @@
         "name": "La Antigua Restaurante & Bar",
         "text": "He estado y lo recomiendo mucho: una casa antigua convertida en bar-restaurante, que está muy bien."
       },
+      {"name": "Restaurante La Parrilla", "text": "Si lo que buscáis son unas gachas manchegas y un asado, también lo recomiendo."},
       {
         "name": "Pizzería Marquinetti",
         "text": "Pizzería de alta cocina recomendada por la Guía Repsol."
@@ -947,6 +948,7 @@
         "text": "Es el único bar del pueblo: reserva previa."
       },
       {"name": "La Antigua Restaurante & Bar", "text": "He estado y lo recomiendo mucho: una casa antigua convertida en bar-restaurante, que está muy bien."},
+      {"name": "Restaurante La Parrilla", "text": "En Tomelloso. Si lo que buscáis son unas gachas manchegas y un asado, también lo recomiendo."},
       {
         "name": "Pizzería Marquinetti",
         "text": "En Tomelloso, pizzería de alta cocina recomendada por la Guía Repsol."

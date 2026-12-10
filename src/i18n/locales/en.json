@@ -2,7 +2,7 @@
   "comer": {
     "breadcrumb": "Where to eat in Tomelloso",
     "seoTitle": "Where to eat in Tomelloso: my recommendations",
-    "seoDescription": "Where to eat in Tomelloso: La Antigua, Marquinetti, Epílogo, the Food Market and Tapería EGB. Recommendations from Casa Rural Eufemia.",
+    "seoDescription": "Where to eat in Tomelloso: La Antigua, La Parrilla, Marquinetti, Epílogo, Food Market and Tapería EGB. Tips from Casa Rural Eufemia.",
     "seoKeywords": "where to eat in Tomelloso, restaurants in Tomelloso, tapas in Tomelloso",
     "h1": "Where to eat in Tomelloso: my recommendations",
     "lead": "I am Silvia, from Casa Rural Eufemia. These are the places in Tomelloso, a quarter of an hour from my house, that I recommend to my guests.",
@@ -15,6 +15,7 @@
         "name": "La Antigua Restaurante & Bar",
         "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."
       },
+      {"name": "Restaurante La Parrilla", "text": "If what you are after is gachas manchegas, a traditional La Mancha dish, and a roast, I recommend this one too."},
       {
         "name": "Pizzería Marquinetti",
         "text": "A haute cuisine pizzeria recommended by the Repsol Guide."
@@ -947,6 +948,7 @@
         "text": "It is the only bar in the village: advance booking required."
       },
       {"name": "La Antigua Restaurante & Bar", "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."},
+      {"name": "Restaurante La Parrilla", "text": "In Tomelloso. If what you are after is gachas manchegas, a traditional La Mancha dish, and a roast, I recommend this one too."},
       {
         "name": "Pizzería Marquinetti",
         "text": "In Tomelloso, a haute cuisine pizzeria recommended by the Repsol Guide."
