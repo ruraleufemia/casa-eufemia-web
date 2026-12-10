@@ -11,6 +11,7 @@ export const POOL_BBQ_SLUG = "casa-rural-con-piscina-y-barbacoa";
 export const DOGS_SLUG = "casa-rural-que-admite-perros";
 export const MADRID_SLUG = "escapada-rural-desde-madrid";
 export const PLANS_SLUG = "planes-a-medida";
+export const EAT_SLUG = "donde-comer-en-tomelloso";
 export const CENTRO_SLUG = "casa-rural-centro-de-espana";
 export const EXPERIENCES_SLUG = "experiencias-manchegas";
 export const NEARBY_SIGHTS_SLUG = "que-ver-cerca";

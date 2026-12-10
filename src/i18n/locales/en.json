@@ -1,4 +1,38 @@
 {
+  "comer": {
+    "breadcrumb": "Where to eat in Tomelloso",
+    "seoTitle": "Where to eat in Tomelloso: my recommendations",
+    "seoDescription": "Where to eat in Tomelloso: La Antigua, Marquinetti, Epílogo, the Food Market and Tapería EGB. Recommendations from Casa Rural Eufemia.",
+    "seoKeywords": "where to eat in Tomelloso, restaurants in Tomelloso, tapas in Tomelloso",
+    "h1": "Where to eat in Tomelloso: my recommendations",
+    "lead": "I am Silvia, from Casa Rural Eufemia. These are the places in Tomelloso, a quarter of an hour from my house, that I recommend to my guests.",
+    "note": "Going to see the windmills? In Campo de Criptana, Restaurante Las Musas is right next to them. Rather stay in? The house has a barbecue and a wood-fired oven.",
+    "morePlans": "See also what to do in the area",
+    "ctaTitle": "Where to stay afterwards?",
+    "ctaText": "A whole house for 8 with a private pool. Check the free dates and book directly with me.",
+    "places": [
+      {
+        "name": "La Antigua Restaurante & Bar",
+        "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."
+      },
+      {
+        "name": "Pizzería Marquinetti",
+        "text": "A haute cuisine pizzeria recommended by the Repsol Guide."
+      },
+      {
+        "name": "Restaurante Epílogo",
+        "text": "With one Michelin star."
+      },
+      {
+        "name": "Tomelloso Food Market",
+        "text": "A restored retail, food and cultural space in the city centre, combining traditional fresh-produce shopping with dining, a wine bar and events."
+      },
+      {
+        "name": "Tapería EGB",
+        "text": "Tapas in an 80s-themed setting, with a terrace."
+      }
+    ]
+  },
   "nav": {
     "home": "Home",
     "gallery": "Gallery",
@@ -863,7 +897,7 @@
   },
   "planes": {
     "breadcrumb": "Where to eat and what to do",
-    "seoTitle": "Where to eat in Tomelloso and Campo de Criptana",
+    "seoTitle": "What to do in Tomelloso and Campo de Criptana",
     "seoDescription": "Where to eat and what to do near Tomelloso and Campo de Criptana. Tips from Casa Rural Eufemia, a house for 8 with private pool.",
     "seoKeywords": "things to do in La Mancha with kids, La Mancha with friends, things to do in Tomelloso, Don Quixote Route with children",
     "imageAlt": "Windmill in Campo de Criptana at sunset",
@@ -912,6 +946,7 @@
         "name": "El Lerele pool bar",
         "text": "It is the only bar in the village: advance booking required."
       },
+      {"name": "La Antigua Restaurante & Bar", "text": "I have been and I really recommend it: an old house turned into a bar and restaurant, and a very good one."},
       {
         "name": "Pizzería Marquinetti",
         "text": "In Tomelloso, a haute cuisine pizzeria recommended by the Repsol Guide."
