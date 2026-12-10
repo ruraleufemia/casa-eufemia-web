@@ -292,6 +292,11 @@ const NearbySights = () => {
                     </div>
                   ))}
                 </dl>
+                <p className="mt-6">
+                  <Link to={ruta("/ruta-del-quijote-en-3-dias")} className="text-primary underline underline-offset-4">
+                    {isEnglish ? "Got three days? The Don Quixote Route, day by day" : "¿Tenéis tres días? La Ruta del Quijote, día a día"}
+                  </Link>
+                </p>
               </section>
 
               <div className="mt-12 rounded-2xl border border-border bg-secondary/25 p-7 sm:p-9">
