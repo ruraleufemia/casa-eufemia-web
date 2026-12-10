@@ -9,6 +9,10 @@ export default defineConfig(() => ({
     port: 8080,
   },
   plugins: [react()],
+  build: {
+    // Colores y CSS que entiendan también tablets y móviles con navegador antiguo.
+    cssTarget: ["chrome58", "safari11", "firefox57", "edge79"],
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
