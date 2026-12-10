@@ -56,6 +56,28 @@
     "ctaTitle": "¿Dónde dormir cerca de los molinos?",
     "ctaText": "Casa entera para 8 personas, con piscina privada, a 13 km de Campo de Criptana. Consulta las fechas libres y reserva directamente conmigo."
   },
+  "comerSocuellamos": {
+    "breadcrumb": "Dónde comer en Socuéllamos",
+    "seoTitle": "Dónde comer en Socuéllamos: mis recomendaciones",
+    "seoDescription": "Dónde comer en Socuéllamos: Bar Restaurante Casa Francisco y El Cocedero de Kiele. Recomendaciones de Casa Rural Eufemia, a 25 km.",
+    "seoKeywords": "dónde comer en Socuéllamos, restaurantes en Socuéllamos, comer en Socuéllamos, Cocedero de Kiele, Casa Francisco Socuéllamos",
+    "h1": "Dónde comer en Socuéllamos: mis recomendaciones",
+    "lead": "Soy Silvia, de Casa Rural Eufemia. Socuéllamos, la patria del vino, está a 25 km de mi casa. Estos son los sitios que recomiendo a mis huéspedes para comer allí.",
+    "places": [
+      {
+        "name": "Bar Restaurante Casa Francisco",
+        "text": "Bar-restaurante de Socuéllamos que recomiendo."
+      },
+      {
+        "name": "El Cocedero de Kiele",
+        "text": "Un cocedero, para quien venga con ganas de marisco."
+      }
+    ],
+    "note": "¿Vais a ver bodegas? Combinadlo con el Museo Torre del Vino. ¿Preferís no salir? En casa tenéis barbacoa y horno de leña.",
+    "morePlans": "Ver también qué hacer por la zona",
+    "ctaTitle": "¿Dónde dormir cerca de Socuéllamos?",
+    "ctaText": "Casa entera para 8 personas, con piscina privada, a 25 km de Socuéllamos. Consulta las fechas libres y reserva directamente conmigo."
+  },
   "nav": {
     "home": "Inicio",
     "gallery": "Galería",

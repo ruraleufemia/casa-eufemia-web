@@ -56,6 +56,28 @@
     "ctaTitle": "Where to stay near the windmills?",
     "ctaText": "A whole house for 8 with a private pool, 13 km from Campo de Criptana. Check the free dates and book direct with me."
   },
+  "comerSocuellamos": {
+    "breadcrumb": "Where to eat in Socuéllamos",
+    "seoTitle": "Where to eat in Socuéllamos: my tips",
+    "seoDescription": "Where to eat in Socuéllamos: Bar Restaurante Casa Francisco and El Cocedero de Kiele. Tips from Casa Rural Eufemia, 25 km away.",
+    "seoKeywords": "where to eat in Socuéllamos, restaurants Socuéllamos, Cocedero de Kiele, Casa Francisco Socuéllamos",
+    "h1": "Where to eat in Socuéllamos: my tips",
+    "lead": "I'm Silvia, from Casa Rural Eufemia. Socuéllamos, the wine town, is 25 km from my house. These are the places I send my guests to eat.",
+    "places": [
+      {
+        "name": "Bar Restaurante Casa Francisco",
+        "text": "A bar-restaurant in Socuéllamos that I recommend."
+      },
+      {
+        "name": "El Cocedero de Kiele",
+        "text": "A seafood place, for anyone in the mood for shellfish."
+      }
+    ],
+    "note": "Visiting wineries? Pair it with the Torre del Vino museum. Rather stay in? The house has a barbecue and a wood-fired oven.",
+    "morePlans": "See what else to do in the area",
+    "ctaTitle": "Where to stay near Socuéllamos?",
+    "ctaText": "A whole house for 8 with a private pool, 25 km from Socuéllamos. Check the free dates and book direct with me."
+  },
   "nav": {
     "home": "Home",
     "gallery": "Gallery",

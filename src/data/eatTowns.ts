@@ -18,7 +18,6 @@ const allEatTowns: EatTown[] = [
   { key: "comer", slug: "donde-comer-en-tomelloso", slugEn: "where-to-eat-in-tomelloso", nearbySlug: "casa-rural-cerca-de-tomelloso" },
   { key: "comerCriptana", slug: "donde-comer-en-campo-de-criptana", slugEn: "where-to-eat-in-campo-de-criptana", nearbySlug: "casa-rural-cerca-de-campo-de-criptana" },
   { key: "comerSocuellamos", slug: "donde-comer-en-socuellamos", slugEn: "where-to-eat-in-socuellamos", nearbySlug: "casa-rural-cerca-de-socuellamos" },
-  { key: "comerPedroMunoz", slug: "donde-comer-en-pedro-munoz", slugEn: "where-to-eat-in-pedro-munoz" },
 ];
 
 export const eatTowns: EatTown[] = allEatTowns.filter(
