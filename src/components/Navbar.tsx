@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Home, ImageIcon, Compass, Euro, Utensils } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { HOLIDU_URL } from "@/components/WhatsAppButton";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { langOf, localizedPath } from "@/lib/locales";
 
@@ -114,6 +115,14 @@ const Navbar = () => {
                   </Link>
                 );
               })}
+              <a
+                href={HOLIDU_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-md bg-primary px-5 py-2.5 text-sm font-medium uppercase tracking-widest text-primary-foreground transition-colors hover:bg-primary/90"
+              >
+                {lang === "en" ? "Book" : "Reservar"}
+              </a>
               <LanguageSwitcher />
             </div>
 
