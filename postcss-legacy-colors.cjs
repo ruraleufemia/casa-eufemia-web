@@ -28,6 +28,14 @@ module.exports = () => ({
         if (d.prop.startsWith("--")) vars[d.prop.slice(2)] = d.value.trim();
       });
     });
+    // «inset» tampoco lo entienden: se añade top/right/bottom/left delante.
+    root.walkDecls("inset", (d) => {
+      const p = d.value.trim().split(/\s+/);
+      const [t, r = t, b = t, l = r] = p;
+      for (const [prop, val] of [["top", t], ["right", r], ["bottom", b], ["left", l]]) {
+        d.cloneBefore({ prop, value: val });
+      }
+    });
     root.walkDecls((d) => {
       if (!/(hsl|rgb)\(/.test(d.value)) return;
       let v = d.value.replace(HSL_VAR, (all, name, a) => {

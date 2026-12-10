@@ -24,7 +24,7 @@ const VideoSection = () => {
         </p>
 
         <div className="mt-10 overflow-hidden rounded-xl border border-border bg-muted">
-          <div className="relative aspect-video">
+          <div className="relative h-0 pb-[56.25%]">
             {reproduciendo ? (
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
