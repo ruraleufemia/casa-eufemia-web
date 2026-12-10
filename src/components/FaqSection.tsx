@@ -38,7 +38,7 @@ const FaqSection = () => {
           },
           {
             question: "Is there a garden, barbecue and wood oven?",
-            answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch.",
+            answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch. The oven is on request: bring your own firewood or I can have it ready for an extra charge.",
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
@@ -85,7 +85,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Hay jardín, barbacoa y horno de leña?",
-            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre, barbacoa y horno de leña bajo porche.",
+            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre, barbacoa y horno de leña bajo porche. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",

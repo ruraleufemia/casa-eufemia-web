@@ -465,7 +465,7 @@
     "poolTitle": "La piscina",
     "pool": "Es privada y de uso exclusivo de quien tiene la casa. Está en el jardín, a la vista desde el porche, así que puedes estar con los niños en el agua sin levantarte de la mesa. La temporada de baño va del 1 de mayo al 15 de octubre.",
     "bbqTitle": "La barbacoa y el horno de leña",
-    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. Hay leña, utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
+    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña es bajo petición: la leña podéis traerla vosotros o, si queréis que os la deje preparada, lleva suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
     "bullets": [
       "Piscina privada, sin compartir con otros huéspedes.",
       "Barbacoa y horno de leña bajo porche cubierto.",
@@ -474,7 +474,7 @@
       "Casa entera para un solo grupo, hasta 8 personas, todo en una planta.",
       "Aparcamiento gratis en la puerta y pueblo tranquilo."
     ],
-    "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Yo dejo la leña preparada; avisadme al reservar.",
+    "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Si vais a usar el horno, avisadme al reservar: puedo dejaros la leña preparada, con suplemento, o la traéis vosotros.",
     "faqs": [
       {
         "question": "¿La piscina es privada o se comparte?",
@@ -486,7 +486,7 @@
       },
       {
         "question": "¿Hay horno de leña además de la barbacoa?",
-        "answer": "Sí, los dos están en el porche. Si no lo has usado nunca, te explico cómo va al llegar."
+        "answer": "Sí, los dos están en el porche. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento. Si no lo has usado nunca, te explico cómo va al llegar."
       },
       {
         "question": "¿Hasta cuántas personas caben?",

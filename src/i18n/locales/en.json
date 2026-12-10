@@ -465,7 +465,7 @@
     "poolTitle": "The pool",
     "pool": "It is private and used only by whoever has the house. It sits in the garden, in view from the porch, so you can have the children in the water without leaving the table. The swimming season runs from 1 May to 15 October.",
     "bbqTitle": "The barbecue and the wood oven",
-    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. There is firewood, tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
+    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood oven is available on request: bring your own firewood or, if you would like me to have it ready, there is an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
     "bullets": [
       "Private pool, not shared with other guests.",
       "Barbecue and wood oven under a covered porch.",
@@ -474,7 +474,7 @@
       "The whole house for one group, up to 8 guests, all on one floor.",
       "Free parking at the door and a quiet village."
     ],
-    "tip": "If you are coming for a barbecue, buy the meat in Tomelloso or Campo de Criptana, 13 km away, and keep the afternoon for the pool. I leave the firewood ready; just tell me when you book.",
+    "tip": "If you are coming for a barbecue, buy the meat in Tomelloso or Campo de Criptana, 13 km away, and keep the afternoon for the pool. If you want to use the oven, tell me when you book: I can have the firewood ready for an extra charge, or you can bring your own.",
     "faqs": [
       {
         "question": "Is the pool private or shared?",
@@ -486,7 +486,7 @@
       },
       {
         "question": "Is there a wood oven as well as the barbecue?",
-        "answer": "Yes, both are on the porch. If you have never used one, I will show you how when you arrive."
+        "answer": "Yes, both are on the porch. The oven is on request: bring your own firewood or I can have it ready for an extra charge. If you have never used one, I will show you how when you arrive."
       },
       {
         "question": "How many people does it sleep?",
