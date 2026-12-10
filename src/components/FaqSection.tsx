@@ -37,8 +37,8 @@ const FaqSection = () => {
             answer: "Yes. Its capacity for up to 8 people, three bedrooms and shared spaces make it a comfortable choice for families and groups wanting to enjoy La Mancha together.",
           },
           {
-            question: "Is there a garden and barbecue?",
-            answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture and a barbecue area.",
+            question: "Is there a garden, barbecue and wood oven?",
+            answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch.",
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
@@ -84,8 +84,8 @@ const FaqSection = () => {
             answer: "Sí. La capacidad de hasta 8 personas, los tres dormitorios y las zonas para reunirse hacen que sea una opción cómoda para familias y grupos que quieren disfrutar de La Mancha juntos.",
           },
           {
-            question: "¿Hay jardín y barbacoa?",
-            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre y zona de barbacoa.",
+            question: "¿Hay jardín, barbacoa y horno de leña?",
+            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre, barbacoa y horno de leña bajo porche.",
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",

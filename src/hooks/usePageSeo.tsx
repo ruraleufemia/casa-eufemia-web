@@ -14,7 +14,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
       keywords: "casa rural eufemia, casa rural cerca de Madrid con piscina, escapada rural desde Madrid, casa rural a dos horas de Madrid, casa rural cerca de Campo de Criptana, casa rural cerca de Tomelloso, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural pet friendly, casa rural con dos baños, casa rural con baño exterior, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa",
     },
     gallery: {
-      title: "Galería Casa Rural Eufemia | Arenales de San Gregorio",
+      title: "Fotos de casa rural con piscina privada en Ciudad Real",
       description: "Fotos de Casa Rural Eufemia: piscina privada, patio con barbacoa, jardín, salón y dormitorios para 8 personas. Mira la casa antes de reservar.",
       keywords: "galería casa rural eufemia, fotos casa rural Ciudad Real, piscina privada casa rural, jardín y barbacoa, casa rural con dos baños, casa rural pet friendly",
     },
@@ -36,7 +36,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
       keywords: "Casa Rural Eufemia, holiday home near Madrid with pool, country house two hours from Madrid, country house near Campo de Criptana, country house near Tomelloso, rural house Ciudad Real, rural house Arenales de San Gregorio, rural house for 8 people, private pool rural house Ciudad Real, pet friendly rural house, rural house two bathrooms",
     },
     gallery: {
-      title: "Casa Rural Eufemia gallery | Arenales de San Gregorio",
+      title: "Photos of a rural house with private pool in Ciudad Real",
       description: "Photos of Casa Rural Eufemia: private pool, patio with barbecue, garden, living room and bedrooms for 8 guests. See the house before you book.",
       keywords: "Casa Rural Eufemia gallery, rural house photos Ciudad Real, private pool rural house, garden and barbecue, pet friendly rural house, rural house two bathrooms",
     },
