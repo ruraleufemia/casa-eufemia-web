@@ -26,7 +26,11 @@ const FaqSection = () => {
           },
           {
             question: "Does the rural house have a private pool?",
-            answer: "Yes. Casa Rural Eufemia has a private outdoor pool for the exclusive use of guests staying at the property.",
+            answer: "Yes. Casa Rural Eufemia has a private outdoor pool for the exclusive use of guests staying at the property. The swimming season runs from 1 May to 15 October.",
+          },
+          {
+            question: "Are there any steps?",
+            answer: "The house is all on one floor. The front door has one step, but the back door is level with the ground and the indoor shower has no kerb. It works well with a walking frame; it is not suitable for wheelchairs because the doorways are narrow.",
           },
           {
             question: "Is it suitable for families and groups?",
@@ -69,7 +73,11 @@ const FaqSection = () => {
           },
           {
             question: "¿La casa rural tiene piscina privada?",
-            answer: "Sí. Casa Rural Eufemia cuenta con una piscina exterior privada de uso exclusivo para quienes se alojan en la vivienda.",
+            answer: "Sí. Casa Rural Eufemia cuenta con una piscina exterior privada de uso exclusivo para quienes se alojan en la vivienda. La temporada de baño va del 1 de mayo al 15 de octubre.",
+          },
+          {
+            question: "¿La casa tiene escalones?",
+            answer: "Está todo en una planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo, y la ducha de dentro no tiene bordillo. Va bien con andador; no es apta para silla de ruedas porque las puertas son estrechas.",
           },
           {
             question: "¿Es una casa rural adecuada para familias y grupos?",

@@ -140,7 +140,7 @@
     "theHouse": "The house"
   },
   "pricing": {
-    "title": "Rates and Pricing",
+    "title": "Prices and free dates: whole country house for 8 with a pool",
     "subtitle": "The whole house for 8 guests from €25 per person a night, depending on the season.",
     "directBookingNote": "We improve prices and conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
@@ -424,11 +424,11 @@
     "seoTitle": "Country house with pool and barbecue in Ciudad Real",
     "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven, from €25 per person a night. Book direct, no portal commission.",
     "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool",
-    "h1": "Country house with a private pool and barbecue, for eating outdoors all day",
+    "h1": "Country house with a private pool, barbecue and wood oven in Ciudad Real",
     "lead": "The pool is for your group alone and the barbecue sits under a covered porch, so it works whether it rains or the sun beats down. In Arenales de San Gregorio, in the heart of La Mancha.",
     "intro": "Let me tell you about the outside, which is where the day actually happens. The house has a La Mancha courtyard with stone tables, a garden, a covered porch with a barbecue and a wood oven, and the pool, shared with nobody but your group. Plenty of people book us for exactly this: being able to eat outside without clearing up at midday.",
     "poolTitle": "The pool",
-    "pool": "It is private and used only by whoever has the house. It sits in the garden, in view from the porch, so you can have the children in the water without leaving the table. It is open during swimming season; if you are coming in winter, ask me and I will tell you how we keep it.",
+    "pool": "It is private and used only by whoever has the house. It sits in the garden, in view from the porch, so you can have the children in the water without leaving the table. The swimming season runs from 1 May to 15 October.",
     "bbqTitle": "The barbecue and the wood oven",
     "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. There is firewood, tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
     "bullets": [
@@ -458,8 +458,8 @@
         "answer": "Up to 8, in three bedrooms and with two bathrooms. The house is all on one floor."
       },
       {
-        "question": "Is the pool open all year?",
-        "answer": "It is open during swimming season. Outside that, message me on WhatsApp and I will tell you how it stands for your dates."
+        "question": "When is the pool open?",
+        "answer": "The swimming season runs from 1 May to 15 October."
       }
     ]
   },
