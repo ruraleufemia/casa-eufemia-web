@@ -566,8 +566,8 @@
       "label": "bathrooms"
     },
     "surface": {
-      "value": "290 m²",
-      "label": "in total, with pool and garden"
+      "value": "130 m²",
+      "label": "of house, plus courtyard, garden and pool"
     },
     "pool": {
       "value": "Pool",
@@ -578,7 +578,7 @@
       "label": "and a wood-fired oven"
     },
     "stepFree": {
-      "value": "Step-free",
+      "value": "One floor",
       "label": "walker accessible"
     },
     "pets": {

@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { POOL_BBQ_SLUG } from "@/lib/slugs";
 import esLocale from "@/i18n/locales/es.json";
 import enLocale from "@/i18n/locales/en.json";
+import { localizedPath } from "@/lib/locales";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
 const SITE_URL = "https://www.casaeufemia.com";
@@ -52,8 +53,8 @@ const PoolAndBarbecue = () => {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: t("nav.home"), item: `${SITE_URL}/` },
-      { "@type": "ListItem", position: 2, name: copy.breadcrumb, item: `${SITE_URL}${url}` },
+      { "@type": "ListItem", position: 1, name: t("nav.home"), item: `${SITE_URL}${isEnglish ? "/en" : "/"}` },
+      { "@type": "ListItem", position: 2, name: copy.breadcrumb, item: `${SITE_URL}${localizedPath(url, isEnglish ? "en" : "es")}` },
     ],
   };
 

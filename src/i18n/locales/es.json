@@ -566,8 +566,8 @@
       "label": "baños"
     },
     "surface": {
-      "value": "290 m²",
-      "label": "en total, con piscina y jardín"
+      "value": "130 m²",
+      "label": "de casa, más patio, jardín y piscina"
     },
     "pool": {
       "value": "Piscina",
@@ -578,7 +578,7 @@
       "label": "y horno de leña"
     },
     "stepFree": {
-      "value": "Sin escalones",
+      "value": "Una planta",
       "label": "apta para andador"
     },
     "pets": {
