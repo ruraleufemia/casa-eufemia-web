@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Home, ImageIcon, Compass, Euro, Utensils } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { HOLIDU_URL } from "@/components/WhatsAppButton";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { langOf, localizedPath } from "@/lib/locales";
 
@@ -69,38 +68,45 @@ const Navbar = () => {
     <>
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          // Azul de la casa, igual que la barra de abajo (lo pidió Silvia).
-          "bg-primary shadow-md"
+          shouldShowSolidBackground
+            ? "bg-card backdrop-blur-lg shadow-sm border-b border-border/50"
+            : "bg-transparent"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
           <div className="flex items-center justify-between h-20 md:h-24">
             <Link
               to={ruta("/")}
-              className={`whitespace-nowrap text-xl sm:text-2xl md:text-3xl font-display font-light tracking-wide transition-all duration-300 ${
-                "text-primary-foreground"
-              } hover:opacity-80`}
+              className={`text-xl sm:text-2xl md:text-3xl font-display font-light tracking-wide transition-all duration-300 ${
+                shouldShowSolidBackground ? "text-foreground" : "text-white drop-shadow-lg"
+              } hover:opacity-70`}
             >
               Casa Rural Eufemia
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden xl:flex items-center gap-7">
+            <div className="hidden lg:flex items-center gap-7">
               {navLinks.map((link) => {
                 const Icon = link.icon;
                 return (
                   <Link
                     key={link.path}
                     to={link.path}
-                    className={`flex whitespace-nowrap items-center gap-2 text-sm font-light tracking-widest uppercase transition-all duration-300 relative group ${
-                      isActive(link.path) ? "text-white" : "text-white/80 hover:text-white"
+                    className={`flex items-center gap-2 text-sm font-light tracking-widest uppercase transition-all duration-300 relative group ${
+                      shouldShowSolidBackground
+                        ? isActive(link.path)
+                          ? "text-primary"
+                          : "text-foreground hover:text-primary"
+                        : isActive(link.path)
+                        ? "text-white"
+                        : "text-white/90 hover:text-white"
                     }`}
                   >
                     <Icon size={18} strokeWidth={1.5} />
                     <span>{link.name}</span>
                     <span
                       className={`absolute -bottom-1 left-0 h-[1px] transition-all duration-300 ${
-                        "bg-secondary"
+                        shouldShowSolidBackground ? "bg-primary" : "bg-white"
                       } ${
                         isActive(link.path) ? "w-full" : "w-0 group-hover:w-full"
                       }`}
@@ -108,25 +114,17 @@ const Navbar = () => {
                   </Link>
                 );
               })}
-              <a
-                href={HOLIDU_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-md bg-secondary px-5 py-2.5 text-sm font-medium uppercase tracking-widest text-secondary-foreground transition-colors hover:bg-secondary/90"
-              >
-                {lang === "en" ? "Book" : "Reservar"}
-              </a>
-              <LanguageSwitcher isTransparent />
+              <LanguageSwitcher />
             </div>
 
             {/* Mobile: Language Switcher + Menu Button */}
-            <div className="flex xl:hidden items-center gap-2">
-              <LanguageSwitcher isTransparent />
+            <div className="flex lg:hidden items-center gap-2">
+              <LanguageSwitcher isTransparent={!shouldShowSolidBackground} />
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className={`transition-all duration-300 p-2 ${
-                  "text-white"
-                } hover:opacity-80`}
+                  shouldShowSolidBackground ? "text-foreground" : "text-white drop-shadow-lg"
+                } hover:opacity-70`}
                 aria-label="Toggle menu"
                 aria-expanded={isMobileMenuOpen}
                 aria-controls="mobile-menu"
@@ -143,7 +141,7 @@ const Navbar = () => {
       {isMobileMenuOpen && (
         <div 
           id="mobile-menu" 
-          className="fixed inset-0 xl:hidden bg-card dark:bg-background z-[60] animate-fade-in"
+          className="fixed inset-0 lg:hidden bg-card dark:bg-background z-[60] animate-fade-in"
         >
           <button
             type="button"

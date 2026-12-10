@@ -7,7 +7,6 @@ import {
   EXPERIENCES_SLUG,
   MADRID_SLUG,
   NEARBY_SIGHTS_SLUG,
-  RUTA_QUIJOTE_SLUG,
   POOL_BBQ_SLUG,
 } from "@/lib/slugs";
 
@@ -44,7 +43,6 @@ export const ROUTE_PAIRS: RoutePair[] = [
   { es: `/${NEARBY_SIGHTS_SLUG}`, en: "/en/what-to-see-nearby" },
   { es: `/${PLANS_SLUG}`, en: "/en/la-mancha-plans" },
   { es: "/aviso-legal", en: "/en/legal-notice" },
-  { es: `/${RUTA_QUIJOTE_SLUG}`, en: "/en/don-quixote-route-3-days" },
   ...eatTowns.map((town) => ({ es: `/${town.slug}`, en: `/en/${town.slugEn}` })),
   ...nearbyTowns.map((town) => ({ es: `/${town.slug}`, en: `/en/${town.slugEn}` })),
 ];
