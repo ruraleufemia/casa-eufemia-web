@@ -780,16 +780,17 @@
     "seoTitle": "Qué ver cerca: molinos, cuevas y las Lagunas de Ruidera",
     "seoDescription": "Campo de Criptana a 13 km, las cuevas de Tomelloso a un cuarto de hora, El Toboso a 30 y las Lagunas de Ruidera a 70. Dormid en el centro de todo.",
     "seoKeywords": "qué ver cerca de las Lagunas de Ruidera, dónde dormir cerca de Ruidera, casa rural cerca de El Toboso, qué ver en La Mancha, casa rural cerca de Campo de Criptana",
-    "h1": "Qué ver cerca: molinos, cuevas, lagunas y el Quijote",
+    "h1": "Planes cerca de Arenales de San Gregorio para familias y grupos",
     "lead": "La casa está en Arenales de San Gregorio, en mitad de todo. Estas son cuatro salidas que hacen nuestros huéspedes, con los kilómetros de verdad.",
-    "intro": "Casi todo lo que se viene a ver de La Mancha cabe en un círculo de setenta kilómetros, y esta casa está en el centro. Por eso funciona tan bien como campamento base: se sale por la mañana, se vuelve a comer o a bañarse en la piscina, y se sale otra vez por la tarde. No hay que hacer y deshacer maletas.",
-    "placesTitle": "Los cuatro sitios",
+    "intro": "Nuestra ubicación en el centro de La Mancha permite organizar escapadas a medida. A menos de veinte minutos tenéis paisajes de cuento para los niños y rutas de bodegas para los adultos, y algo más lejos, parajes naturales para pasar el día entero.",
+    "placesTitle": "Excursiones recomendadas a un paso",
     "places": [
       {
         "id": "criptana",
         "name": "Campo de Criptana",
         "distance": "13 km · menos de diez minutos",
         "body": [
+          "Una visita imprescindible para ver los gigantes del Quijote al atardecer, pasear por sus calles blancas y disfrutar de las vistas en grupo.",
           "Diez molinos en lo alto del cerro: tres son los viejos de verdad y siete se levantaron después, cuando el pueblo decidió que no podía quedarse sin ellos. Se ven desde la carretera mucho antes de llegar, y de cerca sorprende el tamaño.",
           "Debajo de los molinos empieza el Albaicín, que es lo que casi nadie se espera: calles en cuesta, casas encaladas y zócalos de azul añil, el mismo azul de esta casa. La palabra viene del árabe y significa barrio en cuesta. Se sube despacio y se baja con cien fotos."
         ]
@@ -799,6 +800,7 @@
         "name": "Tomelloso",
         "distance": "un cuarto de hora",
         "body": [
+          "Descubre la cultura del vino manchego bajando a las antiguas cuevas excavadas bajo tierra, una experiencia que fascina tanto a adultos como a niños.",
           "Debajo de las casas hay más de dos mil cuevas excavadas a mano, a unos doce metros, donde se hacía y se guardaba el vino. Dieciséis se pueden visitar y de reservarlas me encargo yo.",
           "Arriba, en la calle, quedan las tinajas pintadas y las chimeneas de las antiguas destilerías. Y están las bodegas, algunas con galerías de barricas bajo tierra, y la cooperativa Virgen de las Viñas, que es una de las más grandes de España."
         ]
@@ -808,6 +810,7 @@
         "name": "Argamasilla de Alba",
         "distance": "35 km",
         "body": [
+          "Escapada literaria y gastronómica: recorre Argamasilla de Alba o disfruta de los quesos y vinos de la tierra antes de regresar a la calma del pueblo.",
           "Aquí está la Cueva de Medrano, el sótano de un caserón del que hay papeles desde principios del siglo XVII. La tradición del pueblo dice que ahí estuvo preso Cervantes y que ahí empezó a escribirse el Quijote. Hoy la casa es la oficina de turismo, así que se entra sin complicaciones.",
           "A las afueras, encima del embalse, está el castillo de Peñarroya, del siglo XII y declarado Bien de Interés Cultural. Desde allí se ve media comarca y ya se está en el borde norte del parque de Ruidera, así que se puede juntar con las lagunas en el mismo día."
         ]
@@ -817,6 +820,7 @@
         "name": "Lagunas de Ruidera",
         "distance": "70 km",
         "body": [
+          "Ideal para pasar el día entre cascadas, rutas llanas de senderismo, alquiler de piraguas y zonas de baño en plena naturaleza.",
           "Quince lagunas escalonadas que se vacían unas en otras por cascadas de toba, en mitad de la llanura y donde menos se espera encontrar agua. Es Parque Natural desde 1979, tiene 3.772 hectáreas entre Ciudad Real y Albacete y forma parte de la Reserva de la Biosfera de La Mancha Húmeda de la UNESCO.",
           "Es el único de los cuatro que pide un día entero. Se puede ir a pasar la jornada junto al agua sin más, o hacer alguna de las rutas y los miradores. En verano hay que madrugar para aparcar."
         ]

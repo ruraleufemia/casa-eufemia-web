@@ -780,16 +780,17 @@
     "seoTitle": "What to see nearby: windmills, wine caves and Ruidera",
     "seoDescription": "Campo de Criptana 13 km away, the Tomelloso caves a quarter of an hour, El Toboso 30 and the Ruidera lakes 70. Sleep in the middle of it all.",
     "seoKeywords": "where to stay near Lagunas de Ruidera, what to see in La Mancha, rural house near El Toboso, Campo de Criptana windmills, Don Quixote route",
-    "h1": "What to see nearby: windmills, caves, lakes and Don Quixote",
+    "h1": "Things to do near Arenales de San Gregorio for families and groups",
     "lead": "The house is in Arenales de San Gregorio, in the middle of everything. These are four trips our guests make, with the real distances.",
-    "intro": "Almost everything people come to La Mancha for fits inside a seventy-kilometre circle, and this house sits at the centre of it. That is what makes it work as a base: out in the morning, back for lunch or a swim, out again in the afternoon. No packing and unpacking.",
-    "placesTitle": "The four places",
+    "intro": "Our location in the centre of La Mancha makes it easy to plan trips to suit you. Within twenty minutes you have fairy-tale landscapes for the children and wine routes for the adults, and a little further away, natural spots for a whole day out.",
+    "placesTitle": "Recommended trips close by",
     "places": [
       {
         "id": "criptana",
         "name": "Campo de Criptana",
         "distance": "13 km · under ten minutes",
         "body": [
+          "A must: see Don Quixote's giants at sunset, stroll through the white streets and enjoy the views together.",
           "Ten windmills along the ridge: three are the genuinely old ones and seven were rebuilt later, when the town decided it could not be without them. You see them from the road long before you arrive, and up close the scale is a surprise.",
           "Below the windmills begins the Albaicín, which is the part nobody expects: steep lanes, whitewashed houses and skirting boards painted indigo blue, the same blue as this house. The word is Arabic and means neighbourhood on a slope. You walk up slowly and come down with a hundred photographs."
         ]
@@ -799,6 +800,7 @@
         "name": "Tomelloso",
         "distance": "a quarter of an hour",
         "body": [
+          "Discover La Mancha's wine culture by going down into the old caves dug underground, an experience that fascinates adults and children alike.",
           "Beneath the houses there are more than two thousand caves cut by hand, some twelve metres down, where the wine was made and kept. Sixteen of them can be visited and I handle the booking.",
           "Up at street level the painted wine jars and the chimneys of the old distilleries are still there. And there are the wineries, some with galleries of barrels underground, and the Virgen de las Viñas cooperative, one of the largest in Spain."
         ]
@@ -808,6 +810,7 @@
         "name": "Argamasilla de Alba",
         "distance": "35 km",
         "body": [
+          "A literary and food trip: explore Argamasilla de Alba or enjoy the local cheeses and wines before heading back to the calm of the village.",
           "This is where the Cueva de Medrano is, the cellar of a large house documented since the early seventeenth century. Local tradition says Cervantes was imprisoned there and began writing Don Quixote in it. The house is now the tourist office, so getting in is straightforward.",
           "Outside the town, above the reservoir, stands the twelfth-century castle of Peñarroya, listed as a cultural monument. From up there you see half the district, and you are already at the northern edge of the Ruidera park, so the two can be done in one day."
         ]
@@ -817,6 +820,7 @@
         "name": "Lagunas de Ruidera",
         "distance": "70 km",
         "body": [
+          "Ideal for a whole day among waterfalls, flat walking trails, canoe hire and swimming spots in the middle of nature.",
           "Fifteen stepped lakes that spill into one another over tufa waterfalls, out in the middle of the plain where you least expect to find water. It has been a Natural Park since 1979, covers 3,772 hectares across Ciudad Real and Albacete, and forms part of the UNESCO Mancha Húmeda biosphere reserve.",
           "It is the only one of the four that asks for a whole day. You can simply spend it by the water, or take one of the trails and viewpoints. In summer you need an early start to park."
         ]
