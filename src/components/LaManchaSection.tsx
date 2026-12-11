@@ -23,19 +23,12 @@ const LaManchaSection = () => {
         <p className="mx-auto mt-5 max-w-2xl text-base font-light leading-relaxed text-muted-foreground sm:text-lg">
           {t("lamancha.lead")}
         </p>
-        <p className="mt-6 font-medium text-primary">{t("lamancha.stay")}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link
             className="inline-flex items-center rounded-md bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
             to={ruta("/experiencias-manchegas")}
           >
             {t("lamancha.ctaExperiences")}
-          </Link>
-          <Link
-            className="inline-flex items-center rounded-md border border-primary px-7 py-3.5 text-sm font-medium text-primary transition-colors hover:bg-primary/10"
-            to={ruta("/que-ver-cerca")}
-          >
-            {t("lamancha.ctaNearby")}
           </Link>
         </div>
       </div>

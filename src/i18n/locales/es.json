@@ -90,7 +90,7 @@
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
     "title": "Casa rural familiar para 8 personas con piscina, barbacoa y horno de leña, cerca de Tomelloso y Campo de Criptana",
-    "lead": "Casa entera en plena Ruta del Quijote: piscina privada, barbacoa y horno de leña, a poco más de dos horas de Madrid.",
+    "lead": "La casa entera para vosotros, en plena Ruta del Quijote y a poco más de dos horas de Madrid. Reservas directamente conmigo.",
     "ctaAvailability": "Ver fechas libres",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
@@ -256,7 +256,7 @@
   "localSeo": {
     "eyebrow": "Escapadas en La Mancha",
     "title": "Casa rural en Arenales de San Gregorio, en el corazón de La Mancha",
-    "intro": "Casa Rural Eufemia es una casa rural entera en Arenales de San Gregorio, Ciudad Real. Combina piscina privada, jardín, barbacoa, dos baños y una estancia pet friendly con una ubicación cómoda para crear una escapada de descanso, naturaleza y cultura manchega.",
+    "intro": "Arenales de San Gregorio es un pueblo pequeño y tranquilo de Ciudad Real, en el centro de La Mancha. Desde la casa tenéis cerca Tomelloso, Campo de Criptana y las Lagunas de Ruidera.",
     "readGuide": "Ver guía local",
     "tomelloso": {
       "title": "Qué ver en Tomelloso",
@@ -274,8 +274,8 @@
       "imageAlt": "Paisaje de las Lagunas de Ruidera"
     },
     "groups": {
-      "title": "Una casa rural para familias y grupos",
-      "description": "Si buscas una casa rural con jardín y barbacoa para compartir tiempo juntos, Casa Rural Eufemia ofrece espacio para reunirse, descansar y disfrutar de La Mancha en grupo.",
+      "title": "Punto de encuentro para familias y grupos",
+      "description": "Si venís de sitios distintos, la casa queda a mitad de camino entre Madrid, Andalucía y la Comunidad Valenciana, junto a la autovía de los Viñedos.",
       "cta": "Consultar disponibilidad"
     },
     "stayNearby": "Dormir cerca",

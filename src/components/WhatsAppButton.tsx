@@ -1,5 +1,4 @@
 import { useTranslation } from "react-i18next";
-import { CalendarCheck, Phone } from "lucide-react";
 
 export const WHATSAPP_NUMBER = "34638014458";
 
@@ -16,41 +15,24 @@ export const HOLIDU_URL = "https://silvia-linares-suarez.holiduhost.com/";
 export const PHONE = "+34638014458";
 
 /**
- * Barra fija abajo, en todas las páginas: Reservar (motor de Holidu),
- * Llamar y WhatsApp, como la que pidió Silvia: una franja de color de la
- * casa con tres textos en mayúsculas. WhatsApp conserva su verde en el icono.
+ * Botón flotante de WhatsApp. Se pinta una sola vez en App, así que sale en
+ * todas las páginas. En móvil es una pastilla corta; en pantallas mayores
+ * lleva la frase completa.
  */
 const WhatsAppButton = () => {
-  const { t, i18n } = useTranslation();
-  const en = i18n.language?.startsWith("en");
-  const item =
-    "flex flex-1 items-center justify-center py-4 text-sm font-medium uppercase tracking-[0.12em] text-primary-foreground transition-colors hover:bg-primary-foreground/10 sm:text-base";
+  const { t } = useTranslation();
   return (
-    <nav
-      aria-label={en ? "Book or contact" : "Reservar o contactar"}
-      className="fixed inset-x-0 bottom-0 z-50 border-t-2 border-secondary bg-primary shadow-[0_-2px_10px_rgba(0,0,0,0.15)]"
+    <a
+      href={whatsappLink(t("whatsapp.message"))}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="fixed bottom-4 right-4 z-50 flex items-center rounded-full bg-[#25D366] px-4 py-3 text-sm font-medium text-white shadow-lg transition-colors hover:bg-[#20BA5A] sm:bottom-6 sm:right-6 sm:px-5"
+      aria-label={t("whatsapp.long")}
     >
-      <div className="mx-auto flex max-w-3xl">
-        <a href={HOLIDU_URL} target="_blank" rel="noopener noreferrer" className={item}>
-          <CalendarCheck className="mr-2 h-5 w-5 shrink-0" aria-hidden="true" />
-          {en ? "Book" : "Reservar"}
-        </a>
-        <a href={`tel:${PHONE}`} className={item}>
-          <Phone className="mr-2 h-5 w-5 shrink-0" aria-hidden="true" />
-          {en ? "Call" : "Llamar"}
-        </a>
-        <a
-          href={whatsappLink(t("whatsapp.message"))}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={item}
-          aria-label={t("whatsapp.long")}
-        >
-          <WhatsAppIcon className="mr-2 h-5 w-5 shrink-0 text-[#25D366]" />
-          WhatsApp
-        </a>
-      </div>
-    </nav>
+      <WhatsAppIcon className="mr-2.5 h-6 w-6 shrink-0" />
+      <span className="sm:hidden">{t("whatsapp.short")}</span>
+      <span className="hidden sm:inline">{t("whatsapp.long")}</span>
+    </a>
   );
 };
 

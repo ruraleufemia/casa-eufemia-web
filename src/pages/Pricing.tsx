@@ -41,9 +41,9 @@ const Pricing = () => {
           </div>
         </section>
 
+        <AvailabilityCalendar />
         <DirectBooking showCta={false} />
         <RatesSection />
-        <AvailabilityCalendar />
         <section className="pb-14 px-4">
           <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-8 text-center shadow-sm md:p-10">
             <h2 className="font-display text-2xl font-light text-foreground sm:text-3xl">

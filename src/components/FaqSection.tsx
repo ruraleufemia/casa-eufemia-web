@@ -33,10 +33,6 @@ const FaqSection = () => {
             answer: "The house is all on one floor. The front door has one step, but the back door is level with the ground and the indoor shower has no kerb. It works well with a walking frame; it is not suitable for wheelchairs because the doorways are narrow.",
           },
           {
-            question: "Is it suitable for families and groups?",
-            answer: "Yes. Its capacity for up to 8 people, three bedrooms and shared spaces make it a comfortable choice for families and groups wanting to enjoy La Mancha together.",
-          },
-          {
             question: "Is there a garden, barbecue and wood oven?",
             answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch. The oven is on request: bring your own firewood or I can have it ready for an extra charge.",
           },
@@ -78,10 +74,6 @@ const FaqSection = () => {
           {
             question: "¿La casa tiene escalones?",
             answer: "Está todo en una planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo, y la ducha de dentro no tiene bordillo. Va bien con andador; no es apta para silla de ruedas porque las puertas son estrechas.",
-          },
-          {
-            question: "¿Es una casa rural adecuada para familias y grupos?",
-            answer: "Sí. La capacidad de hasta 8 personas, los tres dormitorios y las zonas para reunirse hacen que sea una opción cómoda para familias y grupos que quieren disfrutar de La Mancha juntos.",
           },
           {
             question: "¿Hay jardín, barbacoa y horno de leña?",
