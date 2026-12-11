@@ -936,73 +936,17 @@
   "centro": {
     "breadcrumb": "Punto de encuentro para reuniones",
     "seoTitle": "Casa rural punto de encuentro entre Madrid, Valencia y Andalucía",
-    "seoDescription": "Reúne a tu grupo o familia a mitad de camino en Arenales de San Gregorio (Ciudad Real). A 2h de Madrid y 2h30 de Levante. Aparcamiento en la puerta.",
+    "seoDescription": "Reúne a tu grupo o familia a mitad de camino en Arenales de San Gregorio (Ciudad Real). A 2h de Madrid y 2h30 de Valencia. Piscina privada y horno de leña.",
     "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía, parada entre Galicia y Andalucía",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, en el centro de La Mancha",
-    "h1": "Reuniones de amigos y familia: punto de encuentro en el centro de España",
-    "lead": "Si vuestra familia o vuestros amigos viven en ciudades distintas, aquí quedáis a medio camino, en el centro de España, en una casa entera con piscina privada y sin que nadie haga un viaje interminable.",
-    "intro": "Mi casa suele ser un punto de encuentro para gente que sale de Madrid, de Andalucía o de la Comunidad Valenciana. Está en Arenales de San Gregorio, en pleno centro de La Mancha, a 13 km de los molinos de Campo de Criptana, de cuyo municipio formó parte hasta 1999. La autovía más cercana es la de los Viñedos. También para gente de Galicia que viaja al sur de Andalucía y quiere hacer una parada a mitad de camino.",
-    "tableTitle": "Cuánto se tarda desde cada ciudad",
-    "tableNote": "Tiempos aproximados en coche hasta la casa. Pueden variar según el tráfico y la ruta.",
-    "rows": [
-      {
-        "id": "madrid",
-        "from": "Desde Madrid",
-        "city": "Madrid",
-        "time": "Poco más de 2 horas",
-        "short": "2 h"
-      },
-      {
-        "id": "valencia",
-        "from": "Desde Valencia",
-        "city": "Valencia",
-        "time": "Unas 3 horas",
-        "short": "3 h"
-      },
-      {
-        "id": "alicante",
-        "from": "Desde Alicante",
-        "city": "Alicante",
-        "time": "Unas 3 horas",
-        "short": "3 h"
-      },
-      {
-        "id": "murcia",
-        "from": "Desde Murcia",
-        "city": "Murcia",
-        "time": "Unas 3 horas",
-        "short": "3 h"
-      },
-      {
-        "id": "jaen",
-        "from": "Desde Jaén",
-        "city": "Jaén",
-        "time": "Unas 2 horas y media",
-        "short": "2 h 30"
-      },
-      {
-        "id": "cordoba",
-        "from": "Desde Córdoba",
-        "city": "Córdoba",
-        "time": "Unas 3 horas",
-        "short": "3 h"
-      }
-    ],
-    "whyTitle": "Por qué funciona para quedar",
-    "why": [
-      "Casa entera para un solo grupo, hasta 8 personas: nadie más en la casa ni en la piscina.",
-      "Todo en una planta y sin escaleras, con aparcamiento siempre en la puerta.",
-      "Patio para asar a la leña y comer todos juntos.",
-      "A 13 km de los molinos de Campo de Criptana y a un cuarto de hora de Tomelloso, para no pasar el fin de semana solo en la casa."
-    ],
-    "organizerTitle": "Si eres quien organiza",
-    "organizer": "Si eres quien organiza el reencuentro, yo te lo pongo fácil: me dices desde dónde venís cada uno y te ayudo a cuadrar horarios de llegada y compras.",
+    "h1": "Casa rural punto de encuentro en el centro de España: a mitad de camino entre Madrid, Valencia y Andalucía",
+    "lead": "Cuando cada amigo o familiar vive en una punta de España, ponerse de acuerdo para verse parece misión imposible. En Casa Rural Eufemia (Arenales de San Gregorio, Ciudad Real) repartís los kilómetros de forma justa: estamos junto a la Autovía de los Viñedos (CM-42) para que nadie tenga que hacer el viaje largo solo.",
     "calmTitle": "Para estar juntos y tranquilos",
     "calm": "La casa es para familias y grupos tranquilos, no para fiestas. Se viene a comer, charlar y estar juntos sin molestar a nadie. La entrada es desde las 16:00 y la salida antes de las 11:00, y reservando directamente conmigo hay más flexibilidad si hay disponibilidad.",
     "faqs": [
       {
         "question": "¿Cuánto se tarda desde Valencia o desde Córdoba?",
-        "answer": "Desde Valencia, unas 3 horas; desde Córdoba, también unas 3; desde Madrid, poco más de 2."
+        "answer": "Desde Valencia, unas 2 h 35 min; desde Córdoba, unas 2 h 50 min; desde Madrid, poco más de 2 horas."
       },
       {
         "question": "¿Sirve como parada en un viaje de Galicia a Andalucía?",
@@ -1020,7 +964,122 @@
         "question": "¿Cuántas personas caben y cuánto cuesta si somos 6?",
         "answer": "Hasta 8, en 3 dormitorios y con 2 baños. El precio es el mismo para 6 que para 8: se alquila la casa entera. Con 6 estáis más cómodos, y está preparada para 8."
       }
-    ]
+    ],
+    "tableTitle": "Distancias y tiempos reales hasta la puerta de casa",
+    "tableIntro": "Olvidaos de carreteras de montaña interminables. Llegáis por autovía prácticamente hasta el pueblo y aparcáis gratis en la misma puerta.",
+    "tableHeaders": [
+      "Ciudad de origen",
+      "Distancia aproximada",
+      "Tiempo en coche",
+      "Ruta principal"
+    ],
+    "tableNote": "Tiempos aproximados en coche; pueden variar según el tráfico.",
+    "rows": [
+      {
+        "id": "madrid",
+        "city": "Madrid",
+        "km": "185 km",
+        "time": "2 h 05 min",
+        "route": "A-4 / CM-42 (Autovía de los Viñedos)",
+        "short": "2 h"
+      },
+      {
+        "id": "valencia",
+        "city": "Valencia",
+        "km": "255 km",
+        "time": "2 h 35 min",
+        "route": "A-3 / A-43",
+        "short": "2 h 35"
+      },
+      {
+        "id": "alicante",
+        "city": "Alicante",
+        "km": "275 km",
+        "time": "2 h 45 min",
+        "route": "A-31 / A-43",
+        "short": "2 h 45"
+      },
+      {
+        "id": "murcia",
+        "city": "Murcia",
+        "km": "245 km",
+        "time": "2 h 30 min",
+        "route": "A-30 / A-43",
+        "short": "2 h 30"
+      },
+      {
+        "id": "jaen",
+        "city": "Jaén",
+        "km": "215 km",
+        "time": "2 h 20 min",
+        "route": "A-4 / CM-42",
+        "short": "2 h 20"
+      },
+      {
+        "id": "cordoba",
+        "city": "Córdoba",
+        "km": "280 km",
+        "time": "2 h 50 min",
+        "route": "A-4 / CM-42",
+        "short": "2 h 50"
+      },
+      {
+        "id": "albacete",
+        "city": "Albacete",
+        "km": "125 km",
+        "time": "1 h 20 min",
+        "route": "A-43",
+        "short": "1 h 20"
+      },
+      {
+        "id": "toledo",
+        "city": "Toledo",
+        "km": "135 km",
+        "time": "1 h 30 min",
+        "route": "CM-42",
+        "short": "1 h 30"
+      }
+    ],
+    "block2Title": "Pensada para que el organizador no se estrese",
+    "block2Intro": "Sabemos que organizar una escapada de 8 personas requiere coordinar horarios, compras y coches. Por eso te lo ponemos muy fácil desde el primer mensaje:",
+    "block2": [
+      {
+        "title": "Horarios flexibles de entrada y salida.",
+        "text": "Si reserváis directamente conmigo, adaptamos la hora de llegada y salida (según disponibilidad) para que quienes vienen de más lejos o salen más tarde de trabajar aprovechen el fin de semana al máximo."
+      },
+      {
+        "title": "Aparcamiento en la puerta para varios coches.",
+        "text": "Venid en 2 o 3 vehículos sin preocuparos por dónde dejarlos ni pagar zonas azules; la calle es tranquila y se aparca frente a la fachada."
+      },
+      {
+        "title": "Una sola casa íntegra para todos.",
+        "text": "Tenéis 3 dormitorios amplios, 2 baños y una parcela privada de 290 m² con patio solo para vuestro grupo, sin compartir zonas comunes con nadie."
+      },
+      {
+        "title": "Todo en una planta para todas las edades.",
+        "text": "Si en el reencuentro vienen niños pequeños, carritos de bebé o abuelos, toda la vivienda está en una sola planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo."
+      }
+    ],
+    "block3Title": "El plan perfecto una vez que llegáis",
+    "block3Intro": "Una vez que dejáis las maletas, no hace falta volver a tocar el coche en todo el fin de semana si no queréis:",
+    "block3": [
+      {
+        "title": "Comidas largas junto al fuego.",
+        "text": "Encended la barbacoa o el horno tradicional de leña bajo el porche cubierto mientras ponéis al día todas las historias pendientes."
+      },
+      {
+        "title": "Piscina privada y sobremesas al aire libre.",
+        "text": "En verano tenéis piscina exclusiva en el patio cerrado; en invierno, chimenea de leña y juegos de mesa en el salón."
+      },
+      {
+        "title": "Excursiones cerca.",
+        "text": "Si os apetece salir a dar un paseo en grupo, tenéis los molinos de Campo de Criptana a 13 km y las cuevas y bodegas de Tomelloso a un cuarto de hora. Y para un día entero, las Lagunas de Ruidera."
+      }
+    ],
+    "ctaTitle": "¿Eres quien organiza el próximo reencuentro?",
+    "ctaText": "Escríbeme por WhatsApp o rellena el formulario de contacto, dime desde qué ciudades venís y qué fechas tenéis en mente. Te confirmo disponibilidad al momento, te doy el precio cerrado sin comisiones de portales y te ayudo a organizar los detalles para que solo tengáis que disfrutar.",
+    "ctaButton": "Consultar fechas para nuestro grupo con Silvia",
+    "ctaMessage": "Hola Silvia, organizo un reencuentro de ___ personas. Venimos desde ___ y nos gustaría consultar disponibilidad para las fechas..."
   },
   "planes": {
     "breadcrumb": "Dónde comer y qué hacer",

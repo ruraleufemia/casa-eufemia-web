@@ -13,11 +13,13 @@ import esLocale from "@/i18n/locales/es.json";
 import enLocale from "@/i18n/locales/en.json";
 import { localizedPath } from "@/lib/locales";
 import { useLocalePath } from "@/hooks/useLocalePath";
+import { whatsappLink, WhatsAppIcon } from "@/components/WhatsAppButton";
 
 const SITE_URL = "https://www.casaeufemia.com";
 const FOTO = "/fotos/piscina-privada-casa-rural-eufemia.webp";
 const FOTO_800 = "/fotos/piscina-privada-casa-rural-eufemia-800.webp";
 
+type Punto = { title: string; text: string };
 interface CentroCopy {
   breadcrumb: string;
   seoTitle: string;
@@ -26,14 +28,21 @@ interface CentroCopy {
   imageAlt: string;
   h1: string;
   lead: string;
-  intro: string;
   tableTitle: string;
+  tableIntro: string;
+  tableHeaders: string[];
   tableNote: string;
-  rows: { id: string; from: string; city: string; time: string; short: string }[];
-  organizerTitle: string;
-  organizer: string;
-  whyTitle: string;
-  why: string[];
+  rows: { id: string; city: string; km: string; time: string; route: string; short: string }[];
+  block2Title: string;
+  block2Intro: string;
+  block2: Punto[];
+  block3Title: string;
+  block3Intro: string;
+  block3: Punto[];
+  ctaTitle: string;
+  ctaText: string;
+  ctaButton: string;
+  ctaMessage: string;
   calmTitle: string;
   calm: string;
   faqs: { question: string; answer: string }[];
@@ -41,8 +50,8 @@ interface CentroCopy {
 
 /**
  * Para quien busca un sitio donde quedar: gente de Madrid, Andalucía,
- * Valencia o Extremadura que se junta a medio camino. Sin kilómetros exactos
- * (Silvia: quien viaja ya sabe cuántos son); solo tiempos aproximados.
+ * Valencia o Extremadura que se junta a medio camino. Textos, distancias y
+ * tiempos de Silvia (11/12/2026).
  * No se vende como sitio de fiestas: la casa es para grupos tranquilos.
  */
 /**
@@ -57,6 +66,8 @@ const POSICIONES: Record<string, { x: number; y: number; anchor: "start" | "midd
   murcia: { x: 285, y: 268, anchor: "middle" },
   jaen: { x: 110, y: 262, anchor: "middle" },
   cordoba: { x: 30, y: 210, anchor: "start" },
+  albacete: { x: 318, y: 160, anchor: "middle" },
+  toledo: { x: 70, y: 70, anchor: "middle" },
 };
 const CASA = { x: 200, y: 145 };
 
@@ -83,7 +94,8 @@ const MapaEncuentro = ({ rows, casa }: { rows: CentroCopy["rows"]; casa: string 
       );
     })}
     <circle cx={CASA.x} cy={CASA.y} r="11" fill="#e0b23a" stroke="#ffffff" strokeWidth="3" />
-    <text x={CASA.x + 16} y={CASA.y + 5} fontSize="13" fontWeight="700" fill="#1f2a44">
+    <circle cx="282" cy="22" r="7" fill="#e0b23a" stroke="#ffffff" strokeWidth="2" />
+    <text x="294" y="27" fontSize="13" fontWeight="700" fill="#1f2a44">
       {casa}
     </text>
   </svg>
@@ -155,35 +167,66 @@ const CentroEspana = () => {
         <main>
           <section className="py-14 sm:py-20">
             <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-              <p className="text-base font-light leading-relaxed text-muted-foreground sm:text-lg">{copy.intro}</p>
-
-              <h2 className="mt-12 mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.tableTitle}</h2>
+              <h2 className="mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.tableTitle}</h2>
+              <p className="mb-6 font-light leading-relaxed text-muted-foreground">{copy.tableIntro}</p>
               <div className="mb-6 overflow-hidden rounded-2xl border border-border">
                 <MapaEncuentro rows={copy.rows} casa="Casa Eufemia" />
               </div>
-              <div className="overflow-hidden rounded-lg border border-border">
-                {copy.rows.map((row) => (
-                  <div className="flex items-center justify-between gap-4 border-t border-border px-4 py-3.5 first:border-t-0" key={row.from}>
-                    <p className="font-medium text-foreground">{row.from}</p>
-                    <p className="font-light text-primary">{row.time}</p>
-                  </div>
-                ))}
+              <div className="overflow-x-auto rounded-lg border border-border">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-primary text-primary-foreground">
+                    <tr>
+                      {copy.tableHeaders.map((h) => (
+                        <th key={h} scope="col" className="px-3 py-3 font-medium">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {copy.rows.map((row) => (
+                      <tr key={row.id} className="border-t border-border">
+                        <th scope="row" className="px-3 py-3 font-medium text-foreground">{row.city}</th>
+                        <td className="whitespace-nowrap px-3 py-3 font-light text-muted-foreground">{row.km}</td>
+                        <td className="whitespace-nowrap px-3 py-3 font-medium text-primary">{row.time}</td>
+                        <td className="px-3 py-3 font-light text-muted-foreground">{row.route}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               </div>
               <p className="mt-2 text-sm font-light text-muted-foreground">{copy.tableNote}</p>
 
-              <h2 className="mt-12 mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.whyTitle}</h2>
-              <ul className="space-y-3">
-                {copy.why.map((item) => (
-                  <li className="flex gap-3 font-light leading-relaxed text-muted-foreground" key={item}>
-                    <Check className="mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+              {[
+                { title: copy.block2Title, intro: copy.block2Intro, items: copy.block2 },
+                { title: copy.block3Title, intro: copy.block3Intro, items: copy.block3 },
+              ].map((bloque) => (
+                <div key={bloque.title}>
+                  <h2 className="mt-12 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{bloque.title}</h2>
+                  <p className="mb-5 font-light leading-relaxed text-muted-foreground">{bloque.intro}</p>
+                  <ul className="space-y-4">
+                    {bloque.items.map((item) => (
+                      <li className="flex font-light leading-relaxed text-muted-foreground" key={item.title}>
+                        <Check className="mr-3 mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} />
+                        <span>
+                          <strong className="font-medium text-foreground">{item.title}</strong> {item.text}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
 
               <div className="mt-12 rounded-2xl border border-secondary/60 bg-secondary/10 p-6 sm:p-8">
-                <h2 className="mb-3 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.organizerTitle}</h2>
-                <p className="font-light leading-relaxed text-foreground">{copy.organizer}</p>
+                <h2 className="mb-3 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.ctaTitle}</h2>
+                <p className="font-light leading-relaxed text-foreground">{copy.ctaText}</p>
+                <a
+                  href={whatsappLink(copy.ctaMessage)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center justify-center rounded-md bg-[#25D366] px-6 py-3.5 text-sm font-medium text-white transition-colors hover:bg-[#20BA5A]"
+                >
+                  <WhatsAppIcon className="mr-2.5 h-5 w-5 shrink-0" />
+                  {copy.ctaButton}
+                </a>
               </div>
 
               <h2 className="mt-12 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.calmTitle}</h2>

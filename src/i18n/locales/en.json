@@ -935,74 +935,18 @@
   },
   "centro": {
     "breadcrumb": "Meeting point for get-togethers",
-    "seoTitle": "Rural house in the heart of La Mancha, a meeting point",
-    "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha, halfway between Madrid, Valencia and Córdoba. A meeting point in the centre of Spain.",
+    "seoTitle": "Rural house meeting point between Madrid, Valencia and Andalusia",
+    "seoDescription": "Bring your group or family together halfway, in Arenales de San Gregorio (Ciudad Real). 2h from Madrid, 2h30 from Valencia. Private pool and wood-fired oven.",
     "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house, stopover between Galicia and Andalusia",
     "imageAlt": "Private pool at Casa Rural Eufemia, in the heart of La Mancha",
-    "h1": "Friends and family get-togethers: a meeting point in the centre of Spain",
-    "lead": "If your family or friends live in different cities, this is where you meet halfway, in the centre of Spain, in a whole house with a private pool and nobody making an endless drive.",
-    "intro": "My house is often a meeting point for people coming from Madrid, Andalusia or the Valencian Community. It is in Arenales de San Gregorio, in the heart of La Mancha, 13 km from the Campo de Criptana windmills, whose municipality it was part of until 1999. The nearest motorway is the Autovía de los Viñedos. It also suits people travelling from Galicia to southern Andalusia who want to break the journey halfway.",
-    "tableTitle": "How long it takes from each city",
-    "tableNote": "Approximate driving times to the house. They may vary with traffic and route.",
-    "rows": [
-      {
-        "id": "madrid",
-        "from": "From Madrid",
-        "city": "Madrid",
-        "time": "Just over 2 hours",
-        "short": "2 h"
-      },
-      {
-        "id": "valencia",
-        "from": "From Valencia",
-        "city": "Valencia",
-        "time": "About 3 hours",
-        "short": "3 h"
-      },
-      {
-        "id": "alicante",
-        "from": "From Alicante",
-        "city": "Alicante",
-        "time": "About 3 hours",
-        "short": "3 h"
-      },
-      {
-        "id": "murcia",
-        "from": "From Murcia",
-        "city": "Murcia",
-        "time": "About 3 hours",
-        "short": "3 h"
-      },
-      {
-        "id": "jaen",
-        "from": "From Jaén",
-        "city": "Jaén",
-        "time": "About 2 and a half hours",
-        "short": "2 h 30"
-      },
-      {
-        "id": "cordoba",
-        "from": "From Córdoba",
-        "city": "Córdoba",
-        "time": "About 3 hours",
-        "short": "3 h"
-      }
-    ],
-    "whyTitle": "Why it works for getting together",
-    "why": [
-      "A whole house for one group, up to 8 guests: nobody else in the house or the pool.",
-      "Everything on one floor with no stairs, with parking always at the door.",
-      "A courtyard with a barbecue and a wood-fired oven to eat all together.",
-      "13 km from the Campo de Criptana windmills and a quarter of an hour from Tomelloso, so the weekend is not just the house."
-    ],
-    "organizerTitle": "If you are the organiser",
-    "organizer": "If you are the one organising the reunion, I'll make it easy: tell me where each of you is coming from and I'll help you sort out arrival times and shopping.",
+    "h1": "A rural house meeting point in the centre of Spain: halfway between Madrid, Valencia and Andalusia",
+    "lead": "When every friend or relative lives at a different end of Spain, agreeing where to meet seems impossible. At Casa Rural Eufemia (Arenales de San Gregorio, Ciudad Real) you share the miles fairly: we are right by the Autovía de los Viñedos (CM-42), so nobody has to make the long trip alone.",
     "calmTitle": "To be together and keep it calm",
     "calm": "The house is for families and quiet groups, not for parties. You come to eat, talk and be together without disturbing anyone. Check-in is from 16:00 and check-out before 11:00, and booking directly with me gives more flexibility when available.",
     "faqs": [
       {
         "question": "How long does it take from Valencia or Córdoba?",
-        "answer": "From Valencia, about 3 hours; from Córdoba, also about 3; from Madrid, a little over 2."
+        "answer": "Desde Valencia, unas 2 h 35 min; desde Córdoba, unas 2 h 50 min; desde Madrid, poco más de 2 horas."
       },
       {
         "question": "Is it a good stop on a trip from Galicia to Andalusia?",
@@ -1020,7 +964,122 @@
         "question": "How many people does it sleep, and what if we are 6?",
         "answer": "Up to 8, in 3 bedrooms with 2 bathrooms. The price is the same for 6 as for 8: the whole house is rented. With 6 you have more room, and it is set up for 8."
       }
-    ]
+    ],
+    "tableTitle": "Real distances and times to the front door",
+    "tableIntro": "Forget endless mountain roads. You arrive by motorway almost to the village and park for free right at the door.",
+    "tableHeaders": [
+      "From",
+      "Approx. distance",
+      "Driving time",
+      "Main route"
+    ],
+    "tableNote": "Approximate driving times; they may vary with traffic.",
+    "rows": [
+      {
+        "id": "madrid",
+        "city": "Madrid",
+        "km": "185 km",
+        "time": "2 h 05 min",
+        "route": "A-4 / CM-42 (Autovía de los Viñedos)",
+        "short": "2 h"
+      },
+      {
+        "id": "valencia",
+        "city": "Valencia",
+        "km": "255 km",
+        "time": "2 h 35 min",
+        "route": "A-3 / A-43",
+        "short": "2 h 35"
+      },
+      {
+        "id": "alicante",
+        "city": "Alicante",
+        "km": "275 km",
+        "time": "2 h 45 min",
+        "route": "A-31 / A-43",
+        "short": "2 h 45"
+      },
+      {
+        "id": "murcia",
+        "city": "Murcia",
+        "km": "245 km",
+        "time": "2 h 30 min",
+        "route": "A-30 / A-43",
+        "short": "2 h 30"
+      },
+      {
+        "id": "jaen",
+        "city": "Jaén",
+        "km": "215 km",
+        "time": "2 h 20 min",
+        "route": "A-4 / CM-42",
+        "short": "2 h 20"
+      },
+      {
+        "id": "cordoba",
+        "city": "Córdoba",
+        "km": "280 km",
+        "time": "2 h 50 min",
+        "route": "A-4 / CM-42",
+        "short": "2 h 50"
+      },
+      {
+        "id": "albacete",
+        "city": "Albacete",
+        "km": "125 km",
+        "time": "1 h 20 min",
+        "route": "A-43",
+        "short": "1 h 20"
+      },
+      {
+        "id": "toledo",
+        "city": "Toledo",
+        "km": "135 km",
+        "time": "1 h 30 min",
+        "route": "CM-42",
+        "short": "1 h 30"
+      }
+    ],
+    "block2Title": "Designed so the organiser doesn't get stressed",
+    "block2Intro": "We know that organising a trip for 8 means coordinating times, shopping and cars. So we make it easy from the very first message:",
+    "block2": [
+      {
+        "title": "Flexible check-in and check-out.",
+        "text": "If you book directly with me, we adapt arrival and departure times (subject to availability) so those coming from further away or finishing work later can make the most of the weekend."
+      },
+      {
+        "title": "Parking at the door for several cars.",
+        "text": "Come in 2 or 3 cars without worrying where to leave them or paying for parking; the street is quiet and you park right in front of the house."
+      },
+      {
+        "title": "One whole house for everyone.",
+        "text": "3 roomy bedrooms, 2 bathrooms and a private 290 m² plot with a courtyard just for your group, with no shared areas."
+      },
+      {
+        "title": "All on one floor, for all ages.",
+        "text": "If small children, pushchairs or grandparents are coming, the whole house is on one floor. The front door has one step, but the back door is level with the ground."
+      }
+    ],
+    "block3Title": "The perfect plan once you arrive",
+    "block3Intro": "Once you've dropped your bags, you don't need to touch the car all weekend if you don't want to:",
+    "block3": [
+      {
+        "title": "Long meals by the fire.",
+        "text": "Light the barbecue or the traditional wood-fired oven under the covered porch while you catch up on everything."
+      },
+      {
+        "title": "Private pool and long meals outdoors.",
+        "text": "In summer you have a private pool in the enclosed courtyard; in winter, a wood fireplace and board games in the living room."
+      },
+      {
+        "title": "Trips close by.",
+        "text": "If you fancy a group outing, Campo de Criptana's windmills are 13 km away and Tomelloso's caves and wineries about a quarter of an hour. And for a full day out, the Lagunas de Ruidera."
+      }
+    ],
+    "ctaTitle": "Are you organising the next reunion?",
+    "ctaText": "Write to me on WhatsApp or fill in the contact form: tell me which cities you're coming from and which dates you have in mind. I'll confirm availability straight away, give you a fixed price with no booking-site commission and help you with the details so all you have to do is enjoy it.",
+    "ctaButton": "Check dates for our group with Silvia",
+    "ctaMessage": "Hi Silvia, I'm organising a reunion for ___ people. We're coming from ___ and would like to check availability for these dates..."
   },
   "planes": {
     "breadcrumb": "Where to eat and what to do",
