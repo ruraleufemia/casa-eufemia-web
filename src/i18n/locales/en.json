@@ -219,8 +219,15 @@
     "theHouse": "The house"
   },
   "pricing": {
-    "title": "Prices and free dates: whole country house for 8 with a pool",
-    "subtitle": "The whole house for 8 guests. The price depends on your dates and how many nights: pick your dates and you will see it straight away.",
+    "title": "Whole-house rates and the benefits of booking direct",
+    "subtitle": "You rent the whole property exclusively for your family or group of up to 8. Booking directly on our website or by WhatsApp keeps the cost per person very low, with no middleman commission, and adds exclusive benefits:",
+    "perks": [
+      "Final price with no commission or booking-site surcharges.",
+      "A strategic location halfway between Madrid, Andalusia and the Valencia region, so groups coming from different cities can meet easily.",
+      "Flexible check-in and check-out times, subject to availability, to make the most of your weekend.",
+      "Free cot and 1 pet included at no extra cost, with prior notice.",
+      "A La Mancha food gift for stays of 5 nights or more."
+    ],
     "directBookingNote": "We improve prices and conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
@@ -977,7 +984,8 @@
     "h1": "Where to eat and what to do in Tomelloso and Campo de Criptana",
     "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
     "seeTitle": "What to see and do",
-    "eatTitle": "Where to eat",
+    "eatTitle": "Restaurants and local food in Arenales, Tomelloso and Campo de Criptana",
+    "eatIntro": "When you do not feel like lighting the grill, the area offers wonderful La Mancha cooking to share as a group or with children. As your host, I share my personal recommendations: inns with large dining rooms, pleasant terraces and home-style set menus, plus places where you can order takeaway to enjoy in the courtyard.",
     "ctaTitle": "Shall we plan your getaway?",
     "ctaText": "Check the free dates and book directly with me.",
     "see": [

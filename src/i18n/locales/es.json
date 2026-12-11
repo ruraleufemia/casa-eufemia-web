@@ -219,8 +219,15 @@
     "theHouse": "La casa"
   },
   "pricing": {
-    "title": "Precios y fechas libres: casa rural entera para 8 con piscina",
-    "subtitle": "La casa entera para 8 personas. El precio depende de las fechas y de las noches: elige tus fechas y lo ves al momento.",
+    "title": "Tarifas de alquiler íntegro y ventajas por reservar directo",
+    "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico al evitar comisiones de intermediarios y sumas beneficios exclusivos:",
+    "perks": [
+      "Precio final sin comisiones ni recargos de plataformas externas.",
+      "Ubicación estratégica a mitad de camino entre Madrid, Andalucía y Levante para facilitar el encuentro de grupos que vienen de distintas ciudades.",
+      "Flexibilidad horaria de entrada y salida según disponibilidad para aprovechar el fin de semana al máximo.",
+      "Cuna gratuita y 1 mascota incluida sin coste extra avisando previamente.",
+      "Detalle gastronómico manchego de regalo en estancias de 5 noches o más."
+    ],
     "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
     "whatsappCta": "Consultar por WhatsApp",
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
@@ -977,7 +984,8 @@
     "h1": "Dónde comer y qué hacer en Tomelloso y Campo de Criptana",
     "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
     "seeTitle": "Qué ver y hacer",
-    "eatTitle": "Dónde comer",
+    "eatTitle": "Restaurantes y gastronomía local en Arenales, Tomelloso y Campo de Criptana",
+    "eatIntro": "Cuando no apetezca encender las brasas, la comarca ofrece una cocina manchega espectacular para compartir en grupo o ir con niños. Como anfitriona, os facilito mis recomendaciones personales de mesones con salones amplios, terrazas agradables y menús caseros, así como locales donde encargar comida para llevar y disfrutarla en el patio de la casa.",
     "ctaTitle": "¿Preparamos vuestra escapada?",
     "ctaText": "Consulta las fechas libres y reserva directamente conmigo.",
     "see": [

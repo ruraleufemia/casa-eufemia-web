@@ -31,6 +31,7 @@ interface PlansCopy {
   seeTitle: string;
   eatTitle: string;
   eatNote: string;
+  eatIntro?: string;
   ctaTitle: string;
   ctaText: string;
   see: Plan[];
@@ -98,6 +99,9 @@ const Plans = () => {
             ].map((block) => (
               <section id={block.id} className="mb-12 scroll-mt-28" key={block.id}>
                 <h2 className="mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">{block.title}</h2>
+                {block.id === "donde-comer" && copy.eatIntro && (
+                  <p className="-mt-2 mb-6 font-light leading-relaxed text-muted-foreground">{copy.eatIntro}</p>
+                )}
                 <ul className="space-y-4">
                   {block.items.map((plan) => (
                     <li className="rounded-lg border border-border bg-card p-5" key={plan.name}>

@@ -1,3 +1,4 @@
+import { Check } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
@@ -31,6 +32,14 @@ const Pricing = () => {
             <p className="text-lg md:text-xl text-muted-foreground font-light max-w-2xl mx-auto mb-8">
               {t('pricing.subtitle')}
             </p>
+            <ul className="mx-auto mb-8 max-w-2xl space-y-3 text-left">
+              {(t('pricing.perks', { returnObjects: true }) as string[]).map((perk) => (
+                <li key={perk} className="flex font-light leading-relaxed text-foreground">
+                  <Check className="mr-3 mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} aria-hidden="true" />
+                  <span>{perk}</span>
+                </li>
+              ))}
+            </ul>
 
             <a
               href="#disponibilidad"
