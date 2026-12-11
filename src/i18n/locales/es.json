@@ -222,6 +222,20 @@
   "pricing": {
     "title": "Tarifas de alquiler íntegro y ventajas por reservar directo",
     "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico al evitar comisiones de intermediarios y sumas beneficios exclusivos:",
+    "included": {
+      "title": "Qué está incluido",
+      "items": [
+        "La casa entera para vuestro grupo, hasta 8 personas",
+        "Piscina privada (del 1 de mayo al 15 de octubre)",
+        "Barbacoa bajo porche cubierto",
+        "WiFi rápido",
+        "Cuna gratis, avisando antes",
+        "1 mascota gratis reservando directo, bajo petición",
+        "Aparcamiento gratis en la puerta"
+      ],
+      "extraTitle": "Aparte",
+      "extra": "La leña del horno no va incluida: la traéis vosotros o os la dejo preparada con suplemento."
+    },
     "perks": [
       "Precio final sin comisiones ni recargos de plataformas externas.",
       "Ubicación estratégica a mitad de camino entre Madrid, Andalucía y Levante para facilitar el encuentro de grupos que vienen de distintas ciudades.",
@@ -890,7 +904,7 @@
   "whatsapp": {
     "long": "Consulta y reserva con Silvia",
     "short": "Consulta y reserva con Silvia",
-    "message": "Hola Silvia, quería consultar disponibilidad en Casa Rural Eufemia.",
+    "message": "Hola Silvia, somos un grupo/familia de ___ personas y nos gustaría consultar disponibilidad para las fechas...",
     "messageMadrid": "Hola Silvia, somos una familia de Madrid y queríamos consultar disponibilidad en Casa Rural Eufemia."
   },
   "story": {

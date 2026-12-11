@@ -222,6 +222,20 @@
   "pricing": {
     "title": "Whole-house rates and the benefits of booking direct",
     "subtitle": "You rent the whole property exclusively for your family or group of up to 8. Booking directly on our website or by WhatsApp keeps the cost per person very low, with no middleman commission, and adds exclusive benefits:",
+    "included": {
+      "title": "What's included",
+      "items": [
+        "The whole house for your group, up to 8 guests",
+        "Private pool (1 May to 15 October)",
+        "Barbecue under a covered porch",
+        "Fast WiFi",
+        "Free cot, on request",
+        "1 free pet when booking direct, on request",
+        "Free parking at the door"
+      ],
+      "extraTitle": "Extra",
+      "extra": "Firewood for the oven is not included: bring your own or I can leave it ready for an extra charge."
+    },
     "perks": [
       "Final price with no commission or booking-site surcharges.",
       "A strategic location halfway between Madrid, Andalusia and the Valencia region, so groups coming from different cities can meet easily.",
@@ -890,7 +904,7 @@
   "whatsapp": {
     "long": "Ask and book with Silvia",
     "short": "Ask and book with Silvia",
-    "message": "Hi Silvia, I'd like to check availability at Casa Rural Eufemia.",
+    "message": "Hi Silvia, we are a group/family of ___ people and we would like to check availability for these dates...",
     "messageMadrid": "Hi Silvia, we're a family coming from Madrid and would like to check availability at Casa Rural Eufemia."
   },
   "story": {

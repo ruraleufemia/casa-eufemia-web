@@ -51,6 +51,22 @@ const Pricing = () => {
         </section>
 
         <AvailabilityCalendar />
+        <section className="px-4 pb-14">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-primary/25 bg-card p-6 shadow-sm sm:p-8">
+            <h2 className="mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{t('pricing.included.title')}</h2>
+            <ul className="space-y-2">
+              {(t('pricing.included.items', { returnObjects: true }) as string[]).map((item) => (
+                <li key={item} className="flex font-light leading-relaxed text-foreground">
+                  <Check className="mr-3 mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-sm font-light leading-relaxed text-muted-foreground">
+              <strong className="font-medium text-foreground">{t('pricing.included.extraTitle')}:</strong> {t('pricing.included.extra')}
+            </p>
+          </div>
+        </section>
         <DirectBooking showCta={false} />
         <RatesSection />
         <section className="pb-14 px-4">
