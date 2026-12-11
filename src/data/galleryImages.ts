@@ -63,7 +63,7 @@ export const galleryImages: GalleryImage[] = [
     srcSmall: "/fotos/salon-chimenea-casa-rural-800.webp",
     width: 1200,
     height: 800,
-    alt: "Salón con chimenea encendida y vigas de madera",
+    alt: "Salón de la casa con vigas de madera",
     altEn: "Living room with the fire lit and wooden beams",
     category: "casa",
   },

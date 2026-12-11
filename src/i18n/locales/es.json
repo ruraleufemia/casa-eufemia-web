@@ -118,7 +118,7 @@
     "inTheHeart": "En el corazón de La Mancha",
     "architectureTitle": "Arquitectura y Disposición",
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
-    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
+    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
     "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
     "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os ayudo a organizar molinos, cuevas, vino y Quijote."
   },
@@ -229,19 +229,22 @@
         "Piscina privada (del 1 de mayo al 15 de octubre)",
         "Barbacoa bajo porche cubierto",
         "WiFi rápido",
+        "Sábanas y toallas",
+        "Pellets para la estufa",
         "Cuna gratis, avisando antes",
+        "Detalle de bienvenida",
         "1 mascota gratis reservando directo, bajo petición",
         "Aparcamiento gratis en la puerta"
       ],
       "extraTitle": "Aparte",
-      "extra": "La leña del horno no va incluida: la traéis vosotros o os la dejo preparada con suplemento."
+      "extra": "La leña del horno y el carbón de la barbacoa llevan suplemento si os los dejo preparados; también podéis traerlos vosotros."
     },
     "perks": [
       "Precio final sin comisiones ni recargos de plataformas externas.",
       "Ubicación estratégica a mitad de camino entre Madrid, Andalucía y Levante para facilitar el encuentro de grupos que vienen de distintas ciudades.",
       "Flexibilidad horaria de entrada y salida según disponibilidad para aprovechar el fin de semana al máximo.",
       "Cuna gratuita y 1 mascota incluida sin coste extra avisando previamente.",
-      "Detalle gastronómico manchego de regalo en estancias de 5 noches o más."
+      "Experiencia manchega de regalo, a elegir, en estancias de 5 noches o más."
     ],
     "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
     "whatsappCta": "Consultar por WhatsApp",
@@ -252,7 +255,7 @@
     "exactTitle": "El precio exacto de tus fechas",
     "exactText": "Elige las fechas y el número de personas y verás cuánto cuesta y si está libre. Desde ahí también puedes reservar.",
     "exactCta": "Ver precio y reservar",
-    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad, una mascota gratis bajo petición, cancelación gratuita hasta 14 días antes y, desde 5 noches, una experiencia manchega de regalo."
+    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad, una mascota gratis bajo petición y, desde 5 noches, una experiencia manchega de regalo."
   },
   "notFound": {
     "title": "404",
@@ -531,12 +534,12 @@
     "poolTitle": "La piscina",
     "pool": "Es privada y de uso exclusivo de quien tiene la casa. Está en el jardín, a la vista desde el porche, así que puedes estar con los niños en el agua sin levantarte de la mesa. La temporada de baño va del 1 de mayo al 15 de octubre.",
     "bbqTitle": "La barbacoa y el horno de leña",
-    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña es bajo petición: la leña podéis traerla vosotros o, si queréis que os la deje preparada, lleva suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
+    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña es bajo petición. La leña y el carbón podéis traerlos vosotros o, si queréis que os los deje preparados, llevan suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
     "bullets": [
       "Parcela cerrada de 290 m²: espacio exterior privado con mesas de piedra donde los niños corren sin peligro y los grupos disfrutan de sobremesas al aire libre.",
       "Piscina de uso exclusivo: perfecta para refrescarse en verano en total intimidad, cuidada para evitar irritaciones en la piel.",
       "Porche con barbacoa y horno de leña: zona techada junto al fuego para cocinar en grupo protegido del sol o del relente.",
-      "Confort todo el año: salón con chimenea y juegos de mesa para noches de invierno, además de climatización y estufa de pellets.",
+      "Confort todo el año: climatización y estufa de pellets para el invierno, y juegos de mesa en el salón para las noches largas.",
       "Equipamiento práctico para 8 huéspedes: cocina completa para cocinar para muchos, conexión WiFi rápida y cuna lista sin coste adicional."
     ],
     "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Si vais a usar el horno, avisadme al reservar: puedo dejaros la leña preparada, con suplemento, o la traéis vosotros.",
@@ -1069,7 +1072,7 @@
       },
       {
         "title": "Piscina privada y sobremesas al aire libre.",
-        "text": "En verano tenéis piscina exclusiva en el patio cerrado; en invierno, chimenea de leña y juegos de mesa en el salón."
+        "text": "En verano tenéis piscina exclusiva en el patio cerrado; en invierno, calefacción, estufa de pellets y juegos de mesa en el salón."
       },
       {
         "title": "Excursiones cerca.",

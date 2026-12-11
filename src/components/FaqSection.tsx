@@ -37,8 +37,8 @@ const FaqSection = () => {
             answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch. The oven is on request: bring your own firewood or I can have it ready for an extra charge.",
           },
           {
-            question: "Is firewood for the oven included?",
-            answer: "It is not included. The wood-fired oven is available on request: you can bring your own firewood or, if you prefer, I can leave it ready for an extra charge. Just let me know when you book. The barbecue uses charcoal.",
+            question: "Are firewood and charcoal included?",
+            answer: "No. Firewood for the oven and charcoal for the barbecue cost extra if I leave them ready; you can also bring your own. Just let me know when you book. Bed linen, towels and pellets for the stove are included.",
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
@@ -51,10 +51,6 @@ const FaqSection = () => {
           {
             question: "How can I check availability and prices?",
             answer: "You can check availability and prices on the pricing page, via WhatsApp or by sending a booking request through the website contact form.",
-          },
-          {
-            question: "Can I cancel my booking?",
-            answer: "Yes. If you book directly with me, cancellation is free up to 14 days before your arrival.",
           },
         ],
       }
@@ -84,8 +80,8 @@ const FaqSection = () => {
             answer: "Sí, en nuestra parcela de 290 m² tenéis un patio manchego con zonas ajardinadas, mesas de piedra a la sombra y un porche cubierto equipado con barbacoa y horno tradicional de leña. Es el espacio favorito de nuestros huéspedes para preparar asados, paellas o comidas en grupo protegidos del sol o del relente.",
           },
           {
-            question: "¿Está incluida la leña para el horno?",
-            answer: "No va incluida. El horno de leña es bajo petición: podéis traer vuestra propia leña o, si lo preferís, os la dejo preparada con un suplemento. Avisadme al reservar. La barbacoa es de carbón.",
+            question: "¿Están incluidas la leña y el carbón?",
+            answer: "No. La leña del horno y el carbón de la barbacoa llevan suplemento si os los dejo preparados; también podéis traerlos vosotros. Avisadme al reservar. Lo que sí está incluido: sábanas, toallas y los pellets de la estufa.",
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
@@ -97,11 +93,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
-            answer: "Puedes ver las fechas libres y el precio final directamente en el calendario de esta web o escribirme por WhatsApp desde el formulario de contacto. Al reservar directo con Silvia, te ahorras las comisiones de los portales, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y recibes un detalle manchego gratis en estancias de 5 noches o más.",
-          },
-          {
-            question: "¿Puedo cancelar la reserva?",
-            answer: "Sí, entiendo perfectamente que al organizar un viaje en grupo o con niños pueden surgir imprevistos. Escríbeme directamente al hacer tu consulta y te detallo nuestras condiciones flexibles de cancelación o cambio de fechas según la temporada.",
+            answer: "Puedes ver las fechas libres y el precio final directamente en el calendario de esta web o escribirme por WhatsApp desde el formulario de contacto. Al reservar directo con Silvia, te ahorras las comisiones de los portales, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y, desde 5 noches, tienes una experiencia manchega de regalo a elegir.",
           },
         ],
       };

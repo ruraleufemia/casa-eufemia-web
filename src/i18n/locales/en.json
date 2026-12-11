@@ -118,7 +118,7 @@
     "inTheHeart": "In the heart of La Mancha",
     "architectureTitle": "Architecture and Layout",
     "architectureP1": "Casa Eufemia combines traditional La Mancha architecture with modern amenities. Its adobe walls maintain a pleasant temperature throughout the year.",
-    "architectureP2": "The house is distributed on a single floor, on a 290 m² plot, with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
+    "architectureP2": "The house is distributed on a single floor, on a 290 m² plot, with large bright spaces including a living-dining room, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
     "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the Mediterranean climate.",
     "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I help you plan windmills, caves, wine and Don Quixote."
   },
@@ -229,19 +229,22 @@
         "Private pool (1 May to 15 October)",
         "Barbecue under a covered porch",
         "Fast WiFi",
+        "Bed linen and towels",
+        "Pellets for the stove",
         "Free cot, on request",
+        "Welcome gift",
         "1 free pet when booking direct, on request",
         "Free parking at the door"
       ],
       "extraTitle": "Extra",
-      "extra": "Firewood for the oven is not included: bring your own or I can leave it ready for an extra charge."
+      "extra": "Firewood for the oven and charcoal for the barbecue cost extra if I leave them ready; you can also bring your own."
     },
     "perks": [
       "Final price with no commission or booking-site surcharges.",
       "A strategic location halfway between Madrid, Andalusia and the Valencia region, so groups coming from different cities can meet easily.",
       "Flexible check-in and check-out times, subject to availability, to make the most of your weekend.",
       "Free cot and 1 pet included at no extra cost, with prior notice.",
-      "A La Mancha food gift for stays of 5 nights or more."
+      "A La Mancha experience of your choice, on me, for stays of 5 nights or more."
     ],
     "directBookingNote": "We improve prices and conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
@@ -252,7 +255,7 @@
     "exactTitle": "The exact price for your dates",
     "exactText": "Choose your dates and the number of guests to see the price and whether the house is free. You can book from there too.",
     "exactCta": "See price and book",
-    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability, one pet free on request, free cancellation up to 14 days before arrival and, from 5 nights, a free La Mancha experience."
+    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability, one pet free on request and, from 5 nights, a free La Mancha experience."
   },
   "notFound": {
     "title": "404",
@@ -531,12 +534,12 @@
     "poolTitle": "The pool",
     "pool": "It is private and used only by whoever has the house. It sits in the garden, in view from the porch, so you can have the children in the water without leaving the table. The swimming season runs from 1 May to 15 October.",
     "bbqTitle": "The barbecue and the wood oven",
-    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood oven is available on request: bring your own firewood or, if you would like me to have it ready, there is an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
+    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood oven is available on request. You can bring your own firewood and charcoal or, if you would like me to have them ready, there is an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
     "bullets": [
       "Enclosed 290 m² plot: private outdoor space with stone tables where children can run about safely and groups enjoy long meals outdoors.",
       "Private pool: perfect for cooling off in summer in total privacy, looked after to avoid skin irritation.",
       "Porch with barbecue and wood-fired oven: a covered area by the fire for cooking together, sheltered from the sun or the evening damp.",
-      "Comfort all year round: living room with fireplace and board games for winter evenings, plus heating and cooling and a pellet stove.",
+      "Comfort all year round: heating and cooling and a pellet stove for winter, plus board games in the living room for long evenings.",
       "Practical equipment for 8 guests: full kitchen for cooking for a crowd, fast WiFi and a cot ready at no extra cost."
     ],
     "tip": "If you are coming for a barbecue, buy the meat in Tomelloso or Campo de Criptana, 13 km away, and keep the afternoon for the pool. If you want to use the oven, tell me when you book: I can have the firewood ready for an extra charge, or you can bring your own.",
@@ -1069,7 +1072,7 @@
       },
       {
         "title": "Private pool and long meals outdoors.",
-        "text": "In summer you have a private pool in the enclosed courtyard; in winter, a wood fireplace and board games in the living room."
+        "text": "In summer you have a private pool in the enclosed courtyard; in winter, heating, a pellet stove and board games in the living room."
       },
       {
         "title": "Trips close by.",
