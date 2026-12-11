@@ -29,7 +29,9 @@ interface CentroCopy {
   intro: string;
   tableTitle: string;
   tableNote: string;
-  rows: { from: string; time: string }[];
+  rows: { id: string; from: string; city: string; time: string; short: string }[];
+  organizerTitle: string;
+  organizer: string;
   whyTitle: string;
   why: string[];
   calmTitle: string;
@@ -43,6 +45,50 @@ interface CentroCopy {
  * (Silvia: quien viaja ya sabe cuántos son); solo tiempos aproximados.
  * No se vende como sitio de fiestas: la casa es para grupos tranquilos.
  */
+/**
+ * Mapa sencillo, sin servicios externos: la casa en el centro y una línea a
+ * cada ciudad con su tiempo en coche. Las posiciones imitan la geografía de
+ * forma aproximada (Madrid arriba, Levante a la derecha, Andalucía abajo).
+ */
+const POSICIONES: Record<string, { x: number; y: number; anchor: "start" | "middle" | "end" }> = {
+  madrid: { x: 175, y: 38, anchor: "middle" },
+  valencia: { x: 372, y: 112, anchor: "end" },
+  alicante: { x: 362, y: 218, anchor: "end" },
+  murcia: { x: 285, y: 268, anchor: "middle" },
+  jaen: { x: 110, y: 262, anchor: "middle" },
+  cordoba: { x: 30, y: 210, anchor: "start" },
+};
+const CASA = { x: 200, y: 145 };
+
+const MapaEncuentro = ({ rows, casa }: { rows: CentroCopy["rows"]; casa: string }) => (
+  <svg viewBox="0 0 400 300" role="img" aria-label={rows.map((r) => `${r.city}: ${r.time}`).join(". ")} className="h-auto w-full">
+    <rect x="0" y="0" width="400" height="300" rx="16" fill="#f4efe3" />
+    {rows.map((r) => {
+      const p = POSICIONES[r.id];
+      if (!p) return null;
+      const mx = (p.x + CASA.x) / 2;
+      const my = (p.y + CASA.y) / 2;
+      return (
+        <g key={r.id}>
+          <line x1={CASA.x} y1={CASA.y} x2={p.x} y2={p.y} stroke="#2b4a8b" strokeWidth="2" strokeDasharray="5 5" />
+          <circle cx={p.x} cy={p.y} r="5" fill="#2b4a8b" />
+          <text x={p.x} y={p.y + (p.y < CASA.y ? -12 : 20)} textAnchor={p.anchor} fontSize="15" fontWeight="600" fill="#1f2a44">
+            {r.city}
+          </text>
+          <rect x={mx - 24} y={my - 11} width="48" height="22" rx="11" fill="#ffffff" stroke="#e0b23a" />
+          <text x={mx} y={my + 5} textAnchor="middle" fontSize="12" fontWeight="600" fill="#2b4a8b">
+            {r.short}
+          </text>
+        </g>
+      );
+    })}
+    <circle cx={CASA.x} cy={CASA.y} r="11" fill="#e0b23a" stroke="#ffffff" strokeWidth="3" />
+    <text x={CASA.x + 16} y={CASA.y + 5} fontSize="13" fontWeight="700" fill="#1f2a44">
+      {casa}
+    </text>
+  </svg>
+);
+
 const CentroEspana = () => {
   const { t, i18n } = useTranslation();
   const ruta = useLocalePath();
@@ -112,6 +158,9 @@ const CentroEspana = () => {
               <p className="text-base font-light leading-relaxed text-muted-foreground sm:text-lg">{copy.intro}</p>
 
               <h2 className="mt-12 mb-6 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.tableTitle}</h2>
+              <div className="mb-6 overflow-hidden rounded-2xl border border-border">
+                <MapaEncuentro rows={copy.rows} casa="Casa Eufemia" />
+              </div>
               <div className="overflow-hidden rounded-lg border border-border">
                 {copy.rows.map((row) => (
                   <div className="flex items-center justify-between gap-4 border-t border-border px-4 py-3.5 first:border-t-0" key={row.from}>
@@ -131,6 +180,11 @@ const CentroEspana = () => {
                   </li>
                 ))}
               </ul>
+
+              <div className="mt-12 rounded-2xl border border-secondary/60 bg-secondary/10 p-6 sm:p-8">
+                <h2 className="mb-3 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.organizerTitle}</h2>
+                <p className="font-light leading-relaxed text-foreground">{copy.organizer}</p>
+              </div>
 
               <h2 className="mt-12 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.calmTitle}</h2>
               <p className="font-light leading-relaxed text-muted-foreground">{copy.calm}</p>

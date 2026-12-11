@@ -83,6 +83,7 @@
     "gallery": "Gallery",
     "experiences": "Guides",
     "pricing": "Pricing",
+    "meet": "Meeting point",
     "house": "The house",
     "eat": "Where to eat",
     "todo": "Things to do"
@@ -919,28 +920,58 @@
     "ctaNearby": "What to see nearby"
   },
   "centro": {
-    "breadcrumb": "Meeting point in the centre of Spain",
+    "breadcrumb": "Meeting point for get-togethers",
     "seoTitle": "Rural house in the heart of La Mancha, a meeting point",
     "seoDescription": "Whole house for 8 with a private pool in the heart of La Mancha, halfway between Madrid, Valencia and Córdoba. A meeting point in the centre of Spain.",
     "seoKeywords": "rural house meeting point Spain, rural house in the centre of Spain, rural house between Madrid and Valencia, rural house between Madrid and Andalusia, rural house for friends, rural house for family reunions, La Mancha rural house, stopover between Galicia and Andalusia",
     "imageAlt": "Private pool at Casa Rural Eufemia, in the heart of La Mancha",
-    "h1": "Rural house in the heart of La Mancha, within easy reach of Madrid, Valencia and Córdoba",
+    "h1": "Friends and family get-togethers: a meeting point in the centre of Spain",
     "lead": "If your family or friends live in different cities, this is where you meet halfway, in the centre of Spain, in a whole house with a private pool and nobody making an endless drive.",
     "intro": "My house is often a meeting point for people coming from Madrid, Andalusia or the Valencian Community. It is in Arenales de San Gregorio, in the heart of La Mancha, 13 km from the Campo de Criptana windmills, whose municipality it was part of until 1999. The nearest motorway is the Autovía de los Viñedos. It also suits people travelling from Galicia to southern Andalusia who want to break the journey halfway.",
-    "tableTitle": "How long it takes",
-    "tableNote": "Approximate driving times from the house.",
+    "tableTitle": "How long it takes from each city",
+    "tableNote": "Approximate driving times to the house. They may vary with traffic and route.",
     "rows": [
       {
+        "id": "madrid",
         "from": "From Madrid",
-        "time": "A little over 2 hours"
+        "city": "Madrid",
+        "time": "Just over 2 hours",
+        "short": "2 h"
       },
       {
+        "id": "valencia",
         "from": "From Valencia",
-        "time": "About 3 hours"
+        "city": "Valencia",
+        "time": "About 3 hours",
+        "short": "3 h"
       },
       {
+        "id": "alicante",
+        "from": "From Alicante",
+        "city": "Alicante",
+        "time": "About 3 hours",
+        "short": "3 h"
+      },
+      {
+        "id": "murcia",
+        "from": "From Murcia",
+        "city": "Murcia",
+        "time": "About 3 hours",
+        "short": "3 h"
+      },
+      {
+        "id": "jaen",
+        "from": "From Jaén",
+        "city": "Jaén",
+        "time": "About 2 and a half hours",
+        "short": "2 h 30"
+      },
+      {
+        "id": "cordoba",
         "from": "From Córdoba",
-        "time": "About 3 hours"
+        "city": "Córdoba",
+        "time": "About 3 hours",
+        "short": "3 h"
       }
     ],
     "whyTitle": "Why it works for getting together",
@@ -950,6 +981,8 @@
       "A courtyard with a barbecue and a wood-fired oven to eat all together.",
       "13 km from the Campo de Criptana windmills and a quarter of an hour from Tomelloso, so the weekend is not just the house."
     ],
+    "organizerTitle": "If you are the organiser",
+    "organizer": "If you are the one organising the reunion, I'll make it easy: tell me where each of you is coming from and I'll help you sort out arrival times and shopping.",
     "calmTitle": "To be together and keep it calm",
     "calm": "The house is for families and quiet groups, not for parties. You come to eat, talk and be together without disturbing anyone. Check-in is from 16:00 and check-out before 11:00, and booking directly with me gives more flexibility when available.",
     "faqs": [
@@ -1073,8 +1106,8 @@
       "text": "Windmills, wine caves, wineries and Ruidera"
     },
     "arrive": {
-      "title": "Where we are",
-      "text": "A halfway point to meet up"
+      "title": "Meeting point",
+      "text": "Friends and family get-togethers, halfway for everyone"
     }
   }
 }

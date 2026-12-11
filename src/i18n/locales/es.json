@@ -83,6 +83,7 @@
     "gallery": "Galería",
     "experiences": "Guías",
     "pricing": "Precios",
+    "meet": "Punto de encuentro",
     "house": "La casa",
     "eat": "Dónde comer",
     "todo": "Qué hacer"
@@ -919,28 +920,58 @@
     "ctaNearby": "Qué ver cerca"
   },
   "centro": {
-    "breadcrumb": "Punto de encuentro en el centro de España",
+    "breadcrumb": "Punto de encuentro para reuniones",
     "seoTitle": "Casa rural punto de encuentro entre Madrid, Valencia y Andalucía",
     "seoDescription": "Reúne a tu grupo o familia a mitad de camino en Arenales de San Gregorio (Ciudad Real). A 2h de Madrid y 2h30 de Levante. Aparcamiento en la puerta.",
     "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía, parada entre Galicia y Andalucía",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, en el centro de La Mancha",
-    "h1": "Casa rural en el centro de La Mancha, a media distancia de Madrid, Valencia y Córdoba",
+    "h1": "Reuniones de amigos y familia: punto de encuentro en el centro de España",
     "lead": "Si vuestra familia o vuestros amigos viven en ciudades distintas, aquí quedáis a medio camino, en el centro de España, en una casa entera con piscina privada y sin que nadie haga un viaje interminable.",
     "intro": "Mi casa suele ser un punto de encuentro para gente que sale de Madrid, de Andalucía o de la Comunidad Valenciana. Está en Arenales de San Gregorio, en pleno centro de La Mancha, a 13 km de los molinos de Campo de Criptana, de cuyo municipio formó parte hasta 1999. La autovía más cercana es la de los Viñedos. También para gente de Galicia que viaja al sur de Andalucía y quiere hacer una parada a mitad de camino.",
-    "tableTitle": "Cuánto se tarda",
-    "tableNote": "Tiempos aproximados en coche desde la casa.",
+    "tableTitle": "Cuánto se tarda desde cada ciudad",
+    "tableNote": "Tiempos aproximados en coche hasta la casa. Pueden variar según el tráfico y la ruta.",
     "rows": [
       {
+        "id": "madrid",
         "from": "Desde Madrid",
-        "time": "Poco más de 2 horas"
+        "city": "Madrid",
+        "time": "Poco más de 2 horas",
+        "short": "2 h"
       },
       {
+        "id": "valencia",
         "from": "Desde Valencia",
-        "time": "Unas 3 horas"
+        "city": "Valencia",
+        "time": "Unas 3 horas",
+        "short": "3 h"
       },
       {
+        "id": "alicante",
+        "from": "Desde Alicante",
+        "city": "Alicante",
+        "time": "Unas 3 horas",
+        "short": "3 h"
+      },
+      {
+        "id": "murcia",
+        "from": "Desde Murcia",
+        "city": "Murcia",
+        "time": "Unas 3 horas",
+        "short": "3 h"
+      },
+      {
+        "id": "jaen",
+        "from": "Desde Jaén",
+        "city": "Jaén",
+        "time": "Unas 2 horas y media",
+        "short": "2 h 30"
+      },
+      {
+        "id": "cordoba",
         "from": "Desde Córdoba",
-        "time": "Unas 3 horas"
+        "city": "Córdoba",
+        "time": "Unas 3 horas",
+        "short": "3 h"
       }
     ],
     "whyTitle": "Por qué funciona para quedar",
@@ -950,6 +981,8 @@
       "Patio para asar a la leña y comer todos juntos.",
       "A 13 km de los molinos de Campo de Criptana y a un cuarto de hora de Tomelloso, para no pasar el fin de semana solo en la casa."
     ],
+    "organizerTitle": "Si eres quien organiza",
+    "organizer": "Si eres quien organiza el reencuentro, yo te lo pongo fácil: me dices desde dónde venís cada uno y te ayudo a cuadrar horarios de llegada y compras.",
     "calmTitle": "Para estar juntos y tranquilos",
     "calm": "La casa es para familias y grupos tranquilos, no para fiestas. Se viene a comer, charlar y estar juntos sin molestar a nadie. La entrada es desde las 16:00 y la salida antes de las 11:00, y reservando directamente conmigo hay más flexibilidad si hay disponibilidad.",
     "faqs": [
@@ -1073,8 +1106,8 @@
       "text": "Molinos, cuevas, bodegas y Ruidera"
     },
     "arrive": {
-      "title": "Dónde estamos",
-      "text": "A mitad de camino para reuniros"
+      "title": "Punto de encuentro",
+      "text": "Reuniones de amigos y familia, a mitad de camino"
     }
   }
 }

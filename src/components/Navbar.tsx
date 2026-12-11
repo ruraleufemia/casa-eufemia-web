@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Home, ImageIcon, Compass, Euro, Utensils } from "lucide-react";
+import { Menu, X, Home, ImageIcon, Compass, Euro, Utensils, MapPin } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { HOLIDU_URL } from "@/components/WhatsAppButton";
 import LanguageSwitcher from "./LanguageSwitcher";
@@ -55,6 +55,7 @@ const Navbar = () => {
     { name: t('nav.house'), path: ruta("/gallery"), icon: ImageIcon },
     { name: t('nav.todo'), path: `${ruta("/planes-a-medida")}#que-hacer`, icon: Compass },
     { name: t('nav.eat'), path: `${ruta("/planes-a-medida")}#donde-comer`, icon: Utensils },
+    { name: t('nav.meet'), path: ruta("/casa-rural-centro-de-espana"), icon: MapPin },
     { name: t('nav.pricing'), path: ruta("/pricing"), icon: Euro },
   ];
 
@@ -85,18 +86,18 @@ const Navbar = () => {
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden xl:flex items-center gap-7">
+            <div className="hidden xl:flex items-center gap-5 2xl:gap-7">
               {navLinks.map((link) => {
                 const Icon = link.icon;
                 return (
                   <Link
                     key={link.path}
                     to={link.path}
-                    className={`flex whitespace-nowrap items-center gap-2 text-sm font-light tracking-widest uppercase transition-all duration-300 relative group ${
+                    className={`flex whitespace-nowrap items-center gap-2 text-sm font-light tracking-wider 2xl:tracking-widest uppercase transition-all duration-300 relative group ${
                       isActive(link.path) ? "text-white" : "text-white/80 hover:text-white"
                     }`}
                   >
-                    <Icon size={18} strokeWidth={1.5} />
+                    <Icon size={18} strokeWidth={1.5} className="hidden 2xl:block" />
                     <span>{link.name}</span>
                     <span
                       className={`absolute -bottom-1 left-0 h-[1px] transition-all duration-300 ${
