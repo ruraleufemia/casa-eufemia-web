@@ -24,7 +24,6 @@ const ENLACE_POR_DEFECTO =
  * reseñas a mano, porque crece.
  */
 const NOTA_POR_DEFECTO = 5;
-const RESENAS_POR_DEFECTO = 78;
 
 /** Primera franja de la portada: la valoración de Google, bien visible. */
 const GoogleRatingBar = () => {
@@ -47,10 +46,9 @@ const GoogleRatingBar = () => {
   }, []);
 
   const nota = typeof datos?.rating === "number" ? datos.rating : NOTA_POR_DEFECTO;
-  const total =
-    typeof datos?.userRatingCount === "number"
-      ? datos.userRatingCount
-      : RESENAS_POR_DEFECTO;
+  // Silvia prefiere no enseñar un número que no se actualiza solo: si Google
+  // no lo da, se pone «Reseñas en Google» sin cifra.
+  const total = typeof datos?.userRatingCount === "number" ? datos.userRatingCount : null;
   const enlace = datos?.googleMapsUri || ENLACE_POR_DEFECTO;
 
   const notaTexto = i18n.language?.startsWith("en")
@@ -64,7 +62,7 @@ const GoogleRatingBar = () => {
           href={enlace}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={t("ratingBar.aria", { nota: notaTexto, total })}
+          aria-label={total ? t("ratingBar.aria", { nota: notaTexto, total }) : t("ratingBar.ariaGeneric", { nota: notaTexto })}
           className="flex items-center justify-center gap-3 py-4 text-accent-foreground transition-opacity hover:opacity-80 sm:gap-4"
         >
           <span className="font-display text-4xl font-light leading-none sm:text-5xl">
@@ -81,7 +79,7 @@ const GoogleRatingBar = () => {
               ))}
             </span>
             <span className="text-sm font-light sm:text-base">
-              {t("ratingBar.count", { total })}
+              {total ? t("ratingBar.count", { total }) : t("ratingBar.generic")}
             </span>
           </span>
         </a>

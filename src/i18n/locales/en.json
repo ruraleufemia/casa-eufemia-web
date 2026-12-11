@@ -502,7 +502,7 @@
     "breadcrumb": "Country house with pool and barbecue",
     "seoTitle": "Country house with pool, barbecue and wood oven, Ciudad Real",
     "seoDescription": "Whole house for 8 with a private salt-water pool, barbecue and wood oven. Book direct with Silvia, no portal commission.",
-    "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool",
+    "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool, country house with wood oven near Madrid",
     "h1": "Country house with a private pool, barbecue and wood oven in Ciudad Real",
     "lead": "The pool is for your group alone and the barbecue sits under a covered porch, so it works whether it rains or the sun beats down. In Arenales de San Gregorio, in the heart of La Mancha.",
     "intro": "Let me tell you about the outside, which is where the day actually happens. The house has a La Mancha courtyard with stone tables, a garden, a covered porch with a barbecue and a wood oven, and the pool, shared with nobody but your group. Plenty of people book us for exactly this: being able to eat outside without clearing up at midday.",
@@ -550,7 +550,8 @@
   "ratingBar": {
     "generic": "Google reviews",
     "count": "{{total}} Google reviews",
-    "aria": "{{nota}} out of 5 on Google, from {{total}} reviews. Open the Google Maps listing."
+    "aria": "{{nota}} out of 5 on Google, from {{total}} reviews. Open the Google Maps listing.",
+    "ariaGeneric": "{{nota}} out of 5 on Google. Open the Google Maps listing."
   },
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
@@ -679,13 +680,14 @@
     "breadcrumb": "Getaway from Madrid",
     "seoTitle": "Rural getaway from Madrid with a pool",
     "seoDescription": "Whole holiday home with a private pool 176 km from Madrid, just over two hours by car. Sleeps 8, all on one floor and shared with nobody.",
-    "seoKeywords": "rural getaway from Madrid, holiday home two hours from Madrid, country house near Madrid with pool, family getaway from Madrid, whole house with private pool Spain, weekend break from Madrid, La Mancha house from Madrid",
+    "seoKeywords": "country house with wood-fired oven near Madrid, rural getaway from Madrid, holiday home two hours from Madrid, country house near Madrid with pool, family getaway from Madrid, whole house with private pool Spain, weekend break from Madrid, La Mancha house from Madrid",
     "h1": "A rural getaway from Madrid: the whole house, with a pool, just over two hours away",
     "lead": "If you live in Madrid and want somewhere the children can run around without bothering anyone, this house is 176 kilometres away. Leave after lunch and arrive in daylight.",
     "intro": "Most of the families who come here are from Madrid, and nearly all of them say the same thing when they arrive: they expected a longer drive. Arenales de San Gregorio sits right in the middle of La Mancha, on the natural route south, so the trip is short and boring in the best sense: no mountain passes, no hairpins, no Sunday-evening jams.",
     "tripTitle": "How long it really takes",
     "bullets": [
       "176 kilometres from Madrid and just over two hours by car, with no mountain driving.",
+      "A barbecue and a wood-fired oven under a covered porch, for the roast you can't do in a Madrid flat. The oven is on request: bring your own firewood or I can have it ready for an extra charge.",
       "You can also come by train: there are direct services between Madrid-Atocha and Alcázar de San Juan in about an hour and a half, around ten times a day. Message me and we'll sort out the last stretch.",
       "The Campo de Criptana windmills are 13 kilometres away, under ten minutes.",
       "Tomelloso, with its wine caves and bodegas, is a quarter of an hour away.",
@@ -702,6 +704,10 @@
       {
         "question": "Can I get there by train from Madrid?",
         "answer": "Yes. There are direct trains from Madrid-Atocha to Alcázar de San Juan in about an hour and a half, with around ten services a day. There is a short final stretch from the station to the house: message me on WhatsApp and we'll arrange it."
+      },
+      {
+        "question": "Is there a country house with a wood-fired oven near Madrid?",
+        "answer": "This one. It is just over two hours from Madrid and has a wood-fired oven and a barbecue under a covered porch, next to the table. The oven is on request: bring your own firewood or I can have it ready for an extra charge."
       },
       {
         "question": "Is the house good for young children?",
