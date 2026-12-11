@@ -8,21 +8,46 @@ const toIsoDate = (value) => {
   return `${match[1]}-${match[2]}-${match[3]}`;
 };
 
-export const parseBookingRanges = (calendar) => {
+const addDays = (iso, days) => {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+};
+
+/** Días de una DURATION de iCal (P18D, P2W, P1DT12H…); null si no se entiende. */
+const durationDays = (value) => {
+  const m = /^P(?:(\d+)W)?(?:(\d+)D)?(?:T(?:(\d+)H)?)?/.exec(value.trim());
+  if (!m) return null;
+  const days = Number(m[1] || 0) * 7 + Number(m[2] || 0) + (Number(m[3] || 0) > 0 ? 1 : 0);
+  return days > 0 ? days : null;
+};
+
+/**
+ * Lee los periodos ocupados de un iCal. Cuenta todo lo que bloquea fechas:
+ * reservas y también bloqueos manuales (uso personal, «Not available»…),
+ * tengan o no DTEND (algunos usan DURATION o solo DTSTART).
+ */
+export const parseBookingRanges = (calendar, stats) => {
   const lines = calendar.replace(/\r?\n[ \t]/g, "").split(/\r?\n/);
   const ranges = [];
   let event = null;
 
   const saveEvent = () => {
-    if (
-      event &&
-      event.status !== "CANCELLED" &&
-      event.start &&
-      event.end &&
-      event.end > event.start
-    ) {
-      ranges.push({ start: event.start, end: event.end });
+    if (!event) return;
+    if (stats) stats.events += 1;
+    if (event.status === "CANCELLED") {
+      if (stats) stats.cancelled += 1;
+      return;
     }
+    if (event.transp === "TRANSPARENT" && stats) stats.transparent += 1;
+    if (!event.start) {
+      if (stats) stats.noStart += 1;
+      return;
+    }
+    let end = event.end;
+    if (!end && event.duration) end = addDays(event.start, event.duration);
+    if (!end || end <= event.start) end = addDays(event.start, 1);
+    ranges.push({ start: event.start, end });
   };
 
   for (const line of lines) {
@@ -42,12 +67,14 @@ export const parseBookingRanges = (calendar) => {
     const separator = line.indexOf(":");
     if (separator === -1) continue;
 
-    const property = line.slice(0, separator).split(";", 1)[0];
+    const property = line.slice(0, separator).split(";", 1)[0].toUpperCase();
     const value = line.slice(separator + 1);
 
     if (property === "DTSTART") event.start = toIsoDate(value);
     if (property === "DTEND") event.end = toIsoDate(value);
+    if (property === "DURATION") event.duration = durationDays(value);
     if (property === "STATUS") event.status = value.trim().toUpperCase();
+    if (property === "TRANSP") event.transp = value.trim().toUpperCase();
   }
 
   return mergeRanges(ranges);
@@ -85,14 +112,14 @@ const calendarUrls = () =>
     .map((url) => url.trim())
     .filter(Boolean);
 
-const fetchCalendar = async (url) => {
-  const calendarResponse = await fetch(url, { headers: { Accept: "text/calendar" } });
+const fetchCalendar = async (url, stats) => {
+  const calendarResponse = await fetch(url, { headers: { Accept: "text/calendar" }, cache: "no-store" });
 
   if (!calendarResponse.ok) {
     throw new Error(`iCal request failed: ${calendarResponse.status}`);
   }
 
-  return parseBookingRanges(await calendarResponse.text());
+  return parseBookingRanges(await calendarResponse.text(), stats);
 };
 
 /**
@@ -129,17 +156,29 @@ export default async function handler(request, response) {
   }
 
   try {
-    const resultados = await Promise.all(urls.map(fetchCalendar));
+    // Diagnóstico sin datos privados: solo el dominio de cada calendario y
+    // cuántos eventos trae (para saber, por ejemplo, si es el de Holidu).
+    const sources = urls.map((url) => {
+      let host = "desconocido";
+      try {
+        host = new URL(url).hostname;
+      } catch {
+        // dirección mal escrita
+      }
+      return { host, events: 0, cancelled: 0, transparent: 0, noStart: 0 };
+    });
+    const resultados = await Promise.all(urls.map((url, i) => fetchCalendar(url, sources[i])));
     const ranges = mergeRanges(resultados.flat());
 
     response.setHeader(
       "Cache-Control",
-      `public, s-maxage=${MAX_CACHE_AGE_SECONDS}, stale-while-revalidate=3600`,
+      `public, s-maxage=${MAX_CACHE_AGE_SECONDS}, stale-while-revalidate=600`,
     );
 
     return response.status(200).json({
       configured: true,
       calendars: urls.length,
+      sources,
       ranges,
       updatedAt: new Date().toISOString(),
     });
