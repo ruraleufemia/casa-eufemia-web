@@ -18,7 +18,7 @@ const EufemiaStory = () => {
             height={1548}
             loading="lazy"
             decoding="async"
-            className="h-[380px] w-full object-cover object-center sm:h-[480px] lg:h-[560px]"
+            className="h-[380px] w-full object-cover object-[50%_45%] sm:h-[480px] lg:h-[560px]"
           />
           <figcaption className="px-5 py-3 text-sm text-muted-foreground">{t("story.imageCaption")}</figcaption>
         </figure>
