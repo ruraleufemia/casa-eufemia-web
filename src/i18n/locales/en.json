@@ -117,7 +117,7 @@
     "inTheHeart": "In the heart of La Mancha",
     "architectureTitle": "Architecture and Layout",
     "architectureP1": "Casa Eufemia combines traditional La Mancha architecture with modern amenities. Its adobe walls maintain a pleasant temperature throughout the year.",
-    "architectureP2": "The house is distributed on a single floor of 130 m², on a 290 m² plot, with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
+    "architectureP2": "The house is distributed on a single floor, on a 290 m² plot, with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
     "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the Mediterranean climate.",
     "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I help you plan windmills, caves, wine and Don Quixote."
   },
@@ -378,7 +378,7 @@
       "intro": "We are in Arenales de San Gregorio, about a 10-minute drive from Campo de Criptana. It is a good base if you want to see the windmills and come back to a whole house, with a private pool, a barbecue and parking at the door. No shared walls, no hotel corridors: the house is yours alone.",
       "whyTitle": "Why stay here instead of in town",
       "bullets": [
-        "The whole house for your group: 130 m² of house on one floor, 3 bedrooms, 2 bathrooms and up to 8 guests.",
+        "The whole house for your group, on one floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 guests.",
         "Private pool for your group only, garden and courtyard with stone tables.",
         "Barbecue and wood oven under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
@@ -395,7 +395,7 @@
         },
         {
           "question": "Do you rent the whole house or single rooms?",
-          "answer": "Always the whole house. It is 130 m² of house on one floor, with 3 bedrooms and 2 bathrooms, for one group of up to 8 guests."
+          "answer": "Always the whole house. It is a one-floor house on a 290 m² plot, with 3 bedrooms and 2 bathrooms, for one group of up to 8 guests."
         },
         {
           "question": "Can I bring my dog?",
@@ -421,7 +421,7 @@
       "intro": "Arenales de San Gregorio is a 15-20 minute drive from Tomelloso, so you can spend the day among wineries and caves and come back to a whole house: quiet, with a private pool and parking at the door. If you come as a group, all eight of you fit comfortably, with two bathrooms.",
       "whyTitle": "Why it will suit you",
       "bullets": [
-        "The whole house for one group: 130 m² of house on one floor, 3 bedrooms, 2 bathrooms and up to 8 guests.",
+        "The whole house for one group, on one floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 guests.",
         "Private pool, garden and a La Mancha courtyard with stone tables.",
         "Barbecue and wood oven under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
@@ -464,7 +464,7 @@
       "intro": "Socuéllamos is 25 km from the house, a quarter of an hour or so across flat country. It makes a good half-day: the wine museum in the morning, a winery after lunch, and back here for the pool.",
       "whyTitle": "Why it will suit you",
       "bullets": [
-        "The whole house for one group: 130 m² of house on a single floor, 3 bedrooms, 2 bathrooms and up to 8 people.",
+        "The whole house for one group, on a single floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 people.",
         "A private salt-chlorinated pool, which does not sting the eyes or dry the skin.",
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
         "A properly equipped kitchen, for when you come back loaded from the winery.",
@@ -611,8 +611,8 @@
       "label": "bathrooms"
     },
     "surface": {
-      "value": "130 m²",
-      "label": "of house, on a 290 m² plot with courtyard, garden and pool"
+      "value": "290 m²",
+      "label": "plot, with courtyard, garden and pool"
     },
     "pool": {
       "value": "Pool",

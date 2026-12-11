@@ -117,7 +117,7 @@
     "inTheHeart": "En el corazón de La Mancha",
     "architectureTitle": "Arquitectura y Disposición",
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
-    "architectureP2": "La casa se distribuye en una sola planta de 130 m², dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
+    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
     "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
     "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os ayudo a organizar molinos, cuevas, vino y Quijote."
   },
@@ -378,7 +378,7 @@
       "intro": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche. Es una buena base si quieres ver los molinos y volver a dormir a una casa entera, con piscina privada, barbacoa y sitio para aparcar en la puerta. Sin vecinos de pared, sin pasillos de hotel: la casa es toda para tu grupo.",
       "whyTitle": "Por qué alojarte aquí y no en el casco urbano",
       "bullets": [
-        "Casa completa para tu grupo: 130 m² de casa en una sola planta, 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa completa para tu grupo, en una sola planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de uso exclusivo, jardín y patio con mesas de piedra.",
         "Barbacoa y horno de leña en un porche cubierto, para comer al aire libre.",
         "Aparcamiento gratis en la misma puerta, sin buscar sitio al volver de los molinos.",
@@ -395,7 +395,7 @@
         },
         {
           "question": "¿Se alquila la casa entera o por habitaciones?",
-          "answer": "Siempre la casa entera. Son 130 m² de casa en una planta, con 3 dormitorios y 2 baños, para un solo grupo de hasta 8 personas."
+          "answer": "Siempre la casa entera. Es una casa de una planta, en una parcela de 290 m², con 3 dormitorios y 2 baños, para un solo grupo de hasta 8 personas."
         },
         {
           "question": "¿Puedo ir con mi perro?",
@@ -421,7 +421,7 @@
       "intro": "Arenales de San Gregorio está a 15-20 minutos en coche de Tomelloso, así que puedes pasar el día de bodegas y cuevas y volver a una casa entera, tranquila, con piscina privada y sitio para aparcar. Si venís en grupo, cabéis los ocho sin apreturas y con dos baños.",
       "whyTitle": "Por qué os va a encajar",
       "bullets": [
-        "Casa completa para un solo grupo: 130 m² de casa en una planta, 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada, jardín y patio manchego con mesas de piedra.",
         "Barbacoa y horno de leña bajo porche, que es donde se acaban haciendo las sobremesas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
@@ -464,7 +464,7 @@
       "intro": "Socuéllamos está a 25 km de la casa, un cuarto de hora largo de carretera llana. Da para un buen plan de medio día: el museo del vino por la mañana y una bodega después de comer, y de vuelta aquí para la piscina.",
       "whyTitle": "Por qué os va a encajar",
       "bullets": [
-        "Casa completa para un solo grupo: 130 m² de casa en una planta, 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de cloración salina, que no pica en los ojos ni reseca la piel.",
         "Barbacoa y horno de leña bajo porche, para las sobremesas largas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
@@ -611,8 +611,8 @@
       "label": "baños"
     },
     "surface": {
-      "value": "130 m²",
-      "label": "de casa, en una parcela de 290 m² con patio, jardín y piscina"
+      "value": "290 m²",
+      "label": "de parcela, con patio, jardín y piscina"
     },
     "pool": {
       "value": "Piscina",
