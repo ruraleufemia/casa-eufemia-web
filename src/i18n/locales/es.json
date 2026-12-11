@@ -503,20 +503,19 @@
     "seoTitle": "Casa rural con piscina, barbacoa y horno de leña en Ciudad Real",
     "seoDescription": "Casa entera para 8 con piscina privada, barbacoa y horno de leña, a poco más de dos horas de Madrid. Reserva directa con Silvia, sin comisiones de portales.",
     "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid",
-    "h1": "Casa rural con piscina privada, barbacoa y horno de leña en Ciudad Real",
+    "h1": "Vivienda manchega en una planta con piscina exclusiva, barbacoa y horno tradicional",
     "lead": "La piscina es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
-    "intro": "Te cuento cómo es esto por fuera, que es donde al final se pasa el día. La casa tiene patio manchego con mesas de piedra, jardín, un porche cubierto con barbacoa y nuestro horno tradicional, y la piscina, que no comparte nadie más que tu grupo. Mucha gente nos reserva justo por esto: por poder comer fuera sin recoger a mediodía.",
+    "intro": "Una casa pensada para disfrutar juntos sin prisas ni horarios. El recinto exterior es totalmente privado y cerrado: mientras los pequeños juegan con seguridad en el patio o se bañan en la piscina, los adultos podéis preparar un buen asado en el horno de leña, hacer una paella o charlar bajo el porche cubierto.",
     "poolTitle": "La piscina",
     "pool": "Es privada y de uso exclusivo de quien tiene la casa. Está en el jardín, a la vista desde el porche, así que puedes estar con los niños en el agua sin levantarte de la mesa. La temporada de baño va del 1 de mayo al 15 de octubre.",
     "bbqTitle": "La barbacoa y el horno de leña",
     "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña es bajo petición: la leña podéis traerla vosotros o, si queréis que os la deje preparada, lleva suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
     "bullets": [
-      "Piscina privada, sin compartir con otros huéspedes.",
-      "Barbacoa y horno tradicional bajo porche cubierto.",
-      "Patio manchego con mesas de piedra y jardín alrededor.",
-      "Cocina equipada dentro, para lo que no se haga a la brasa.",
-      "Casa entera para un solo grupo, hasta 8 personas, todo en una planta.",
-      "Aparcamiento gratis en la puerta y pueblo tranquilo."
+      "Parcela cerrada de 290 m²: espacio exterior privado con mesas de piedra donde los niños corren sin peligro y los grupos disfrutan de sobremesas al aire libre.",
+      "Piscina de uso exclusivo: perfecta para refrescarse en verano en total intimidad, cuidada para evitar irritaciones en la piel.",
+      "Porche con barbacoa y horno de leña: zona techada junto al fuego para cocinar en grupo protegido del sol o del relente.",
+      "Confort todo el año: salón con chimenea y juegos de mesa para noches de invierno, además de climatización y estufa de pellets.",
+      "Equipamiento práctico para 8 huéspedes: cocina completa para cocinar para muchos, conexión WiFi rápida y cuna lista sin coste adicional."
     ],
     "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Si vais a usar el horno, avisadme al reservar: puedo dejaros la leña preparada, con suplemento, o la traéis vosotros.",
     "faqs": [
@@ -607,7 +606,7 @@
       "label": "espaciosas: comodidad real para grupos o dos familias"
     },
     "bathrooms": {
-      "value": "2 baños completos",
+      "value": "2 baños",
       "label": "agilidad para todos a la hora de arreglarse"
     },
     "surface": {

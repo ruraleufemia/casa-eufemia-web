@@ -121,16 +121,32 @@ const PoolAndBarbecue = () => {
               </h2>
               <p className="text-base font-light leading-relaxed text-muted-foreground">{copy.bbq}</p>
 
-              <ul className="mt-10 space-y-3">
-                {copy.bullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex gap-3 font-light leading-relaxed text-muted-foreground"
-                  >
-                    <Check className="mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
+              <h2 className="mt-12 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">
+                {isEnglish ? "Comforts for groups and families" : "Comodidades pensadas para grupos y familias"}
+              </h2>
+              <ul className="space-y-3">
+                {copy.bullets.map((bullet) => {
+                  // «Título: texto» → el título en negrita.
+                  const corte = bullet.indexOf(": ");
+                  return (
+                    <li
+                      key={bullet}
+                      className="flex font-light leading-relaxed text-muted-foreground"
+                    >
+                      <Check className="mr-3 mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} />
+                      <span>
+                        {corte > 0 ? (
+                          <>
+                            <strong className="font-medium text-foreground">{bullet.slice(0, corte)}:</strong>
+                            {bullet.slice(corte + 1)}
+                          </>
+                        ) : (
+                          bullet
+                        )}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
 
               <aside className="mt-10 rounded-xl border border-border bg-accent p-6 sm:p-7">
