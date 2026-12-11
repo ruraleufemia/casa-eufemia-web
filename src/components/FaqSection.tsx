@@ -65,23 +65,23 @@ const FaqSection = () => {
         questions: [
           {
             question: "¿Dónde está Casa Rural Eufemia?",
-            answer: "Casa Rural Eufemia está en Arenales de San Gregorio, Ciudad Real, en el corazón de La Mancha. Campo de Criptana está a menos de diez minutos en coche y Tomelloso a un cuarto de hora, así que es una buena base para conocer la Ruta del Quijote y las Lagunas de Ruidera.",
+            answer: "Estamos en Arenales de San Gregorio (Ciudad Real), un pueblo muy tranquilo en el corazón de La Mancha. Nuestra ubicación junto a la Autovía de los Viñedos (CM-42) nos convierte en un punto de encuentro estratégico: a poco más de 2 horas de Madrid y a unas 2 horas y media o 3 horas desde Valencia, Alicante, Murcia o Jaén. Además, tenéis aparcamiento gratuito justo en la puerta para quienes venís en varios coches.",
           },
           {
             question: "¿Para cuántas personas es la casa rural?",
-            answer: "La casa tiene capacidad para hasta 8 personas. Tiene tres dormitorios y dos baños. El precio es el mismo para 6 que para 8, porque se alquila la casa entera: con 6 estáis más cómodos, y está preparada para 8.",
+            answer: "La vivienda se alquila siempre íntegra (nunca por habitaciones) y tiene capacidad para hasta 8 personas repartidas en 3 dormitorios amplios y 2 baños. Es perfecta para reuniones de amigos, encuentros familiares o dos familias con niños que buscan intimidad y espacio. Si venís con bebés, disponemos de cuna gratuita avisando antes de vuestra llegada.",
           },
           {
-            question: "¿Tiene piscina privada?",
-            answer: "Sí. Casa Rural Eufemia cuenta con una piscina exterior privada de uso exclusivo para quienes se alojan en la vivienda. La temporada de baño va del 1 de mayo al 15 de octubre.",
+            question: "¿La casa rural tiene piscina privada?",
+            answer: "Sí, la piscina es de uso 100 % exclusivo para vosotros, sin compartirla con nadie más. Está dentro de nuestra parcela privada y cerrada de 290 m², lo que permite que los adultos disfrutéis del baño o de la sobremesa con total tranquilidad mientras los niños juegan cerca. La temporada de baño va del 1 de mayo al 15 de octubre.",
           },
           {
             question: "¿La casa tiene escalones?",
-            answer: "Está todo en una planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo, y la ducha de dentro no tiene bordillo. Va bien con andador; no es apta para silla de ruedas porque las puertas son estrechas.",
+            answer: "Toda la vivienda y el acceso al patio están en una sola planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo. Esto la hace comodísima y muy segura para moverse con carritos de bebé y niños pequeños, y para personas mayores: es apta para andador, aunque no para silla de ruedas, porque las puertas son estrechas.",
           },
           {
             question: "¿Hay jardín, barbacoa y horno de leña?",
-            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre, barbacoa y nuestro horno tradicional bajo porche. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
+            answer: "Sí, en nuestra parcela de 290 m² tenéis un patio manchego con zonas ajardinadas, mesas de piedra a la sombra y un porche cubierto equipado con barbacoa y horno tradicional de leña. Es el espacio favorito de nuestros huéspedes para preparar asados, paellas o comidas en grupo protegidos del sol o del relente.",
           },
           {
             question: "¿Está incluida la leña para el horno?",
@@ -89,19 +89,19 @@ const FaqSection = () => {
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
-            answer: "Sí, bajo petición. Si reservas directamente conmigo, una mascota es gratis.",
+            answer: "¡Por supuesto! Vuestro perro es uno más de la familia o del grupo. Si reservas directamente conmigo a través de la web o por WhatsApp, 1 mascota se aloja totalmente gratis (bajo petición previa). Además, al tener el patio completamente cerrado, estará seguro al aire libre.",
           },
           {
             question: "¿Qué se puede visitar cerca de Arenales de San Gregorio?",
-            answer: "Durante la estancia puedes planificar visitas a Tomelloso, los molinos de Campo de Criptana, Argamasilla de Alba y las Lagunas de Ruidera, combinando naturaleza, gastronomía y cultura manchega.",
+            answer: "A menos de 20 minutos en coche tenéis planes ideales para todas las edades: los famosos molinos de viento de Campo de Criptana y las bodegas y cuevas subterráneas de Tomelloso. Y algo más lejos, las cascadas y rutas de naturaleza de las Lagunas de Ruidera. Como anfitriona, os ayudo a organizar vuestra ruta según los días que vengáis.",
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
-            answer: "Puedes consultar disponibilidad y precio desde la página de precios, por WhatsApp o enviando una solicitud de reserva desde el formulario de contacto de la web.",
+            answer: "Puedes ver las fechas libres y el precio final directamente en el calendario de esta web o escribirme por WhatsApp desde el formulario de contacto. Al reservar directo con Silvia, te ahorras las comisiones de los portales, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y recibes un detalle manchego gratis en estancias de 5 noches o más.",
           },
           {
             question: "¿Puedo cancelar la reserva?",
-            answer: "Sí. Si reservas directamente conmigo, la cancelación es gratuita hasta 14 días antes de la llegada.",
+            answer: "Sí, entiendo perfectamente que al organizar un viaje en grupo o con niños pueden surgir imprevistos. Escríbeme directamente al hacer tu consulta y te detallo nuestras condiciones flexibles de cancelación o cambio de fechas según la temporada.",
           },
         ],
       };
