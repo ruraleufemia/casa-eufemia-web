@@ -9,9 +9,9 @@ type SeoDefaults = Record<SeoPage, SeoValues>;
 const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
   es: {
     home: {
-      title: "Casa rural para 8 con piscina y barbacoa",
-      description: "Casa rural familiar para 8 con piscina privada y barbacoa, a dos horas de Madrid. En Arenales de San Gregorio, a 13 km de los molinos de Campo de Criptana.",
-      keywords: "casa rural eufemia, casa rural cerca de Madrid con piscina, escapada rural desde Madrid, casa rural a dos horas de Madrid, casa rural cerca de Campo de Criptana, casa rural cerca de Tomelloso, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural pet friendly, casa rural con dos baños, casa rural con baño exterior, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa",
+      title: "Casa rural para 8 con piscina y horno de leña",
+      description: "Casa rural familiar para 8 con piscina privada, barbacoa y horno de leña, a dos horas de Madrid. En Arenales de San Gregorio, cerca de Tomelloso y Campo de Criptana.",
+      keywords: "casa rural eufemia, casa rural con horno de leña cerca de Madrid, casa rural cerca de Madrid con piscina, escapada rural desde Madrid, casa rural a dos horas de Madrid, casa rural cerca de Campo de Criptana, casa rural cerca de Tomelloso, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural pet friendly, casa rural con dos baños, casa rural con baño exterior, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa",
     },
     gallery: {
       title: "Fotos de casa rural con piscina privada en Ciudad Real",
@@ -32,7 +32,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
   en: {
     home: {
       title: "Private pool holiday home in La Mancha",
-      description: "Whole holiday home for 8 with a private pool, garden and barbecue 13 km from the Campo de Criptana windmills, just over two hours from Madrid.",
+      description: "Whole holiday home for 8 with a private pool, barbecue and wood-fired oven near Tomelloso and Campo de Criptana, just over two hours from Madrid.",
       keywords: "Casa Rural Eufemia, holiday home near Madrid with pool, country house two hours from Madrid, country house near Campo de Criptana, country house near Tomelloso, rural house Ciudad Real, rural house Arenales de San Gregorio, rural house for 8 people, private pool rural house Ciudad Real, pet friendly rural house, rural house two bathrooms",
     },
     gallery: {
