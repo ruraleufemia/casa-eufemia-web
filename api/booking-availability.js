@@ -1,4 +1,5 @@
 const MAX_CACHE_AGE_SECONDS = 900;
+const PRODUCTION_ENDPOINT = "https://www.casaeufemia.com/api/booking-availability";
 
 const toIsoDate = (value) => {
   const match = /^(\d{4})(\d{2})(\d{2})/.exec(value.trim());
@@ -108,6 +109,22 @@ export default async function handler(request, response) {
   const urls = calendarUrls();
 
   if (urls.length === 0) {
+    // En las vistas previas no están las direcciones del calendario (solo las
+    // tiene la web publicada). Para que Silvia vea el calendario real al
+    // probar, la vista previa pide las fechas ocupadas a la web publicada.
+    // Solo viajan fechas ocupadas, nunca las direcciones privadas.
+    if (process.env.VERCEL_ENV === "preview") {
+      try {
+        const live = await fetch(PRODUCTION_ENDPOINT, { headers: { Accept: "application/json" } });
+        if (live.ok) {
+          const body = await live.json();
+          response.setHeader("Cache-Control", "no-store");
+          return response.status(200).json({ ...body, fromProduction: true });
+        }
+      } catch {
+        // si falla, se sigue como si no hubiera calendario
+      }
+    }
     return response.status(200).json({ configured: false, ranges: [] });
   }
 
