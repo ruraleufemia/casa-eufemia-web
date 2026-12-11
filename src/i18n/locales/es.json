@@ -89,8 +89,8 @@
   },
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
-    "title": "Casa rural familiar para 8 personas con piscina, barbacoa y horno de leña, cerca de Tomelloso y Campo de Criptana",
-    "lead": "La casa entera para vosotros, en plena Ruta del Quijote y a poco más de dos horas de Madrid. Reservas directamente conmigo.",
+    "title": "Alojamiento rural para 8 personas con piscina privada y horno de leña, cerca de Tomelloso y Campo de Criptana",
+    "lead": "Alquiler íntegro en Arenales de San Gregorio, en plena Ruta del Quijote y a poco más de dos horas de Madrid. Reserva directamente conmigo, sin comisiones.",
     "ctaAvailability": "Ver fechas libres",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
@@ -124,21 +124,21 @@
   "amenities": {
     "title": "Comodidades",
     "subtitle": "Todo para una estancia perfecta",
-    "garden": "Jardín extenso",
+    "garden": "Patio manchego con piscina exclusiva",
     "gardenDesc": "Espacios verdes con plantas autóctonas",
-    "ac": "Aire acondicionado",
+    "ac": "Calefacción para el invierno",
     "acDesc": "Aire frío y calor en el comedor y un dormitorio, y estufa de pellets en el pasillo.",
     "pool": "Piscina privada",
     "poolDesc": "Piscina exterior para uso exclusivo",
-    "location": "Ubicación tranquila",
-    "locationDesc": "Entorno rural y pacífico",
+    "location": "Pueblo tranquilo en Ciudad Real",
+    "locationDesc": "Sin ruidos ni aglomeraciones",
     "wifi": "WiFi gratuito",
     "wifiDesc": "Internet de alta velocidad",
     "kitchen": "Cocina equipada",
     "kitchenDesc": "Completamente equipada con electrodomésticos",
     "entertainment": "TV y entretenimiento",
     "entertainmentDesc": "TV en salón y juegos de mesa",
-    "outdoor": "Zona exterior",
+    "outdoor": "Porche con barbacoa y horno tradicional de leña",
     "outdoorDesc": "Patio con mesas de piedra y mobiliario de jardín",
     "bathroomsTitle": "Dos baños",
     "bathroomsDesc": "Uno completo dentro de la casa y otro en el patio, junto a la piscina, que se usa para la piscina y para la casa.",
@@ -151,7 +151,7 @@
   "gallery": {
     "title": "Galería",
     "subtitle": "Descubre cada rincón",
-    "viewMore": "Ver más",
+    "viewMore": "Ver todas las fotos de la casa y el patio",
     "facade": "Fachada",
     "barbecue": "Barbacoa",
     "livingRoom": "Salón",
@@ -210,7 +210,7 @@
     }
   },
   "footer": {
-    "tagline": "Tu casa rural en el corazón de La Mancha.",
+    "tagline": "Tu escapada rural en el corazón de La Mancha.",
     "contact": "Contacto",
     "followUs": "Síguenos",
     "reviewUs": "Valóranos",
@@ -270,7 +270,7 @@
     },
     "ruidera": {
       "title": "Naturaleza cerca de las Lagunas de Ruidera",
-      "description": "Planifica una jornada de naturaleza y vuelve a la tranquilidad de una casa rural con piscina privada en Ciudad Real.",
+      "description": "Pasa el día explorando el parque natural y vuelve a descansar a tu patio privado.",
       "imageAlt": "Paisaje de las Lagunas de Ruidera"
     },
     "groups": {
@@ -629,6 +629,10 @@
     "pets": {
       "value": "Mascotas",
       "label": "bienvenidas"
+    },
+    "heating": {
+      "value": "Invierno",
+      "label": "calefacción y estufa de pellets"
     },
     "parking": {
       "value": "Aparcamiento",

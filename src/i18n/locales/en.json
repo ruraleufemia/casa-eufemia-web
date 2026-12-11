@@ -90,7 +90,7 @@
   "hero": {
     "scrollDown": "Scroll down",
     "title": "Family country house for 8 with a pool, barbecue and wood-fired oven, near Tomelloso and Campo de Criptana",
-    "lead": "The whole house to yourselves, right on the Don Quixote Route and just over two hours from Madrid. Book directly with me.",
+    "lead": "The whole house to yourselves in Arenales de San Gregorio, right on the Don Quixote Route and just over two hours from Madrid. Book directly with me, with no commission.",
     "ctaAvailability": "See free dates",
     "ctaGallery": "See the house",
     "imageAlt": "Private pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
@@ -124,21 +124,21 @@
   "amenities": {
     "title": "Amenities",
     "subtitle": "Everything for a perfect stay",
-    "garden": "Extensive garden",
+    "garden": "La Mancha courtyard with a private pool",
     "gardenDesc": "Green spaces with native plants",
-    "ac": "Air conditioning",
+    "ac": "Heating for winter",
     "acDesc": "Cooling and heating in the living-dining room and one bedroom, plus a pellet stove in the hallway.",
     "pool": "Private pool",
     "poolDesc": "Outdoor pool for exclusive use",
-    "location": "Quiet location",
-    "locationDesc": "Rural and peaceful environment",
+    "location": "Quiet village in Ciudad Real",
+    "locationDesc": "No noise, no crowds",
     "wifi": "Free WiFi",
     "wifiDesc": "High-speed internet",
     "kitchen": "Equipped kitchen",
     "kitchenDesc": "Fully equipped with appliances",
     "entertainment": "TV and entertainment",
     "entertainmentDesc": "TV in living room and board games",
-    "outdoor": "Outdoor area",
+    "outdoor": "Porch with barbecue and traditional wood-fired oven",
     "outdoorDesc": "Courtyard with stone tables and garden furniture",
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "A full bathroom inside the house and another in the courtyard, next to the pool, used for both the pool and the house.",
@@ -151,7 +151,7 @@
   "gallery": {
     "title": "Gallery",
     "subtitle": "Discover every corner",
-    "viewMore": "View more",
+    "viewMore": "See all photos of the house and courtyard",
     "facade": "Facade",
     "barbecue": "Barbecue",
     "livingRoom": "Living Room",
@@ -270,7 +270,7 @@
     },
     "ruidera": {
       "title": "Nature near the Lagunas de Ruidera",
-      "description": "Plan a day in nature and return to the peace of a rural house with a private pool in Ciudad Real.",
+      "description": "Spend the day exploring the natural park and come back to rest in your private courtyard.",
       "imageAlt": "Landscape of the Lagunas de Ruidera"
     },
     "groups": {
@@ -629,6 +629,10 @@
     "pets": {
       "value": "Dogs",
       "label": "welcome"
+    },
+    "heating": {
+      "value": "Winter",
+      "label": "heating and a pellet stove"
     },
     "parking": {
       "value": "Parking",

@@ -23,17 +23,17 @@ const Footer = () => {
   const copy = i18n.language?.startsWith("en")
     ? {
         eyebrow: "Arenales de San Gregorio · Ciudad Real",
-        description: "A pet-friendly rural house for up to 8 guests with a private pool, garden, barbecue and two bathrooms.",
+        description: "A whole house for 8 guests in Ciudad Real, with a private pool, barbecue and wood-fired oven. Your pet is welcome too.",
         locationText: "A peaceful getaway near Tomelloso, Campo de Criptana and the Lagunas de Ruidera.",
         explore: "Explore the house",
-        availability: "View pricing",
+        availability: "Check rates and availability",
       }
     : {
         eyebrow: "Arenales de San Gregorio · Ciudad Real",
-        description: "Una casa rural pet friendly para hasta 8 personas con piscina privada, jardín, barbacoa y dos baños.",
+        description: "Alojamiento completo para 8 huéspedes en Ciudad Real, con piscina exclusiva, barbacoa y horno de leña. Tu mascota también es bienvenida.",
         locationText: "Una escapada tranquila cerca de Tomelloso, Campo de Criptana y las Lagunas de Ruidera.",
         explore: "Explora la casa",
-        availability: "Ver precios",
+        availability: "Consultar tarifas y disponibilidad",
       };
 
   // Todos los enlaces del pie en el idioma de la página en la que estamos.

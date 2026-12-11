@@ -18,7 +18,7 @@ const FaqSection = () => {
         questions: [
           {
             question: "Where is Casa Rural Eufemia?",
-            answer: "Casa Rural Eufemia is in Arenales de San Gregorio, Ciudad Real, in the heart of La Mancha. It is a good base for visiting Tomelloso, Campo de Criptana, the Don Quixote Route and the Lagunas de Ruidera.",
+            answer: "Casa Rural Eufemia is in Arenales de San Gregorio, Ciudad Real, in the heart of La Mancha. Campo de Criptana is under ten minutes away by car and Tomelloso about a quarter of an hour, so it is a good base for the Don Quixote Route and the Lagunas de Ruidera.",
           },
           {
             question: "How many people can stay at the rural house?",
@@ -61,14 +61,14 @@ const FaqSection = () => {
         questions: [
           {
             question: "¿Dónde está Casa Rural Eufemia?",
-            answer: "Casa Rural Eufemia está en Arenales de San Gregorio, Ciudad Real, en el corazón de La Mancha. Es una buena base para conocer Tomelloso, Campo de Criptana, la Ruta del Quijote y las Lagunas de Ruidera.",
+            answer: "Casa Rural Eufemia está en Arenales de San Gregorio, Ciudad Real, en el corazón de La Mancha. Campo de Criptana está a menos de diez minutos en coche y Tomelloso a un cuarto de hora, así que es una buena base para conocer la Ruta del Quijote y las Lagunas de Ruidera.",
           },
           {
             question: "¿Para cuántas personas es la casa rural?",
             answer: "La casa tiene capacidad para hasta 8 personas. Tiene tres dormitorios y dos baños. El precio es el mismo para 6 que para 8, porque se alquila la casa entera: con 6 estáis más cómodos, y está preparada para 8.",
           },
           {
-            question: "¿La casa rural tiene piscina privada?",
+            question: "¿Tiene piscina privada?",
             answer: "Sí. Casa Rural Eufemia cuenta con una piscina exterior privada de uso exclusivo para quienes se alojan en la vivienda. La temporada de baño va del 1 de mayo al 15 de octubre.",
           },
           {
