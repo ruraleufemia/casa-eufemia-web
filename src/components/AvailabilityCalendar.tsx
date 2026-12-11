@@ -148,7 +148,7 @@ const AvailabilityCalendar = () => {
                   past: (date) => date < today,
                 }}
                 modifiersClassNames={{
-                  available: "bg-primary/10 text-primary font-medium hover:bg-primary/15",
+                  available: "bg-[#dcf3e3] text-[#1f6b3a] font-medium hover:bg-[#c9ecd4]",
                   booked: "bg-destructive/15 text-destructive line-through font-medium hover:bg-destructive/20",
                   past: "text-muted-foreground/35",
                 }}
