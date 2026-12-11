@@ -873,8 +873,8 @@
     ]
   },
   "whatsapp": {
-    "long": "Check availability directly with Silvia",
-    "short": "Chat with Silvia",
+    "long": "Ask and book with Silvia",
+    "short": "Ask and book with Silvia",
     "message": "Hi Silvia, I'd like to check availability at Casa Rural Eufemia.",
     "messageMadrid": "Hi Silvia, we're a family coming from Madrid and would like to check availability at Casa Rural Eufemia."
   },

@@ -54,7 +54,7 @@ const Pricing = () => {
             </p>
             <a
               className="mt-6 inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
-              href="https://silvia-linares-suarez.holiduhost.com/"
+              href="https://widget.holiduhost.com/widget/8d8ce971-974c-4d4a-a6e3-bceba5c21180?standalone=1"
               rel="noopener noreferrer"
               target="_blank"
             >

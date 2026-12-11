@@ -873,8 +873,8 @@
     ]
   },
   "whatsapp": {
-    "long": "Consulta disponibilidad directamente con Silvia",
-    "short": "Habla con Silvia",
+    "long": "Consulta y reserva con Silvia",
+    "short": "Consulta y reserva con Silvia",
     "message": "Hola Silvia, quería consultar disponibilidad en Casa Rural Eufemia.",
     "messageMadrid": "Hola Silvia, somos una familia de Madrid y queríamos consultar disponibilidad en Casa Rural Eufemia."
   },

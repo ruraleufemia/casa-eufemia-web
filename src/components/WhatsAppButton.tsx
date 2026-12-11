@@ -11,7 +11,7 @@ export const WhatsAppIcon = ({ className = "w-6 h-6" }: { className?: string }) 
   </svg>
 );
 
-export const HOLIDU_URL = "https://silvia-linares-suarez.holiduhost.com/";
+export const HOLIDU_URL = "https://widget.holiduhost.com/widget/8d8ce971-974c-4d4a-a6e3-bceba5c21180?standalone=1";
 export const PHONE = "+34638014458";
 
 /**
