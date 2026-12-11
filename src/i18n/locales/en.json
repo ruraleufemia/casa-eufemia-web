@@ -89,8 +89,8 @@
   },
   "hero": {
     "scrollDown": "Scroll down",
-    "title": "Family country house for 8 with a pool, barbecue and wood-fired oven, near Tomelloso and Campo de Criptana",
-    "lead": "The whole house to yourselves in Arenales de San Gregorio, right on the Don Quixote Route and just over two hours from Madrid. Book directly with me, with no commission.",
+    "title": "Rural holiday home for groups and families in La Mancha: private pool, barbecue and wood-fired oven",
+    "lead": "The whole house for 8 guests, all on one floor with an enclosed courtyard, just over two hours from Madrid and next to Campo de Criptana. The ideal meeting point, with no booking-site commission.",
     "ctaAvailability": "See free dates",
     "ctaGallery": "See the house",
     "imageAlt": "Private pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
@@ -603,16 +603,16 @@
       "label": "guests"
     },
     "bedrooms": {
-      "value": "3",
-      "label": "bedrooms"
+      "value": "3 bedrooms",
+      "label": "roomy: real comfort for groups or two families"
     },
     "bathrooms": {
-      "value": "2",
-      "label": "bathrooms"
+      "value": "2 full bathrooms",
+      "label": "so everyone can get ready quickly"
     },
     "surface": {
       "value": "290 m²",
-      "label": "plot, with courtyard, garden and pool"
+      "label": "private plot with enclosed courtyard, garden and private pool"
     },
     "pool": {
       "value": "Pool",
@@ -623,20 +623,20 @@
       "label": "and a wood-fired oven"
     },
     "stepFree": {
-      "value": "One floor",
-      "label": "walker accessible"
+      "value": "All on one floor",
+      "label": "comfortable and safe for children and older guests"
     },
     "pets": {
-      "value": "Dogs",
-      "label": "welcome"
+      "value": "Free cot and dogs welcome",
+      "label": "your pet stays at no extra cost"
     },
     "heating": {
       "value": "Winter",
       "label": "heating and a pellet stove"
     },
     "parking": {
-      "value": "Parking",
-      "label": "always at the door"
+      "value": "Parking at the door",
+      "label": "unload luggage and shopping without carrying far"
     }
   },
   "direct": {

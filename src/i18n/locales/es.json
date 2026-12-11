@@ -89,8 +89,8 @@
   },
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
-    "title": "Alojamiento rural para 8 personas con piscina privada y horno de leña, cerca de Tomelloso y Campo de Criptana",
-    "lead": "Alquiler íntegro en Arenales de San Gregorio, en plena Ruta del Quijote y a poco más de dos horas de Madrid. Reserva directamente conmigo, sin comisiones.",
+    "title": "Alojamiento rural para grupos y familias en La Mancha: piscina privada, barbacoa y horno de leña",
+    "lead": "Alquiler íntegro para 8 personas en una sola planta y con patio cerrado, a poco más de dos horas de Madrid y junto a Campo de Criptana. Punto de encuentro ideal para reuniros sin comisiones de portales.",
     "ctaAvailability": "Ver fechas libres",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
@@ -603,16 +603,16 @@
       "label": "personas"
     },
     "bedrooms": {
-      "value": "3",
-      "label": "dormitorios"
+      "value": "3 habitaciones",
+      "label": "espaciosas: comodidad real para grupos o dos familias"
     },
     "bathrooms": {
-      "value": "2",
-      "label": "baños"
+      "value": "2 baños completos",
+      "label": "agilidad para todos a la hora de arreglarse"
     },
     "surface": {
       "value": "290 m²",
-      "label": "de parcela, con patio, jardín y piscina"
+      "label": "parcela privada con patio cerrado, jardín y piscina exclusiva"
     },
     "pool": {
       "value": "Piscina",
@@ -623,20 +623,20 @@
       "label": "y horno de leña"
     },
     "stepFree": {
-      "value": "Una planta",
-      "label": "apta para andador"
+      "value": "Una sola planta",
+      "label": "cómoda y segura para niños y mayores"
     },
     "pets": {
-      "value": "Mascotas",
-      "label": "bienvenidas"
+      "value": "Cuna gratis y perros",
+      "label": "vuestra mascota se aloja sin coste"
     },
     "heating": {
       "value": "Invierno",
       "label": "calefacción y estufa de pellets"
     },
     "parking": {
-      "value": "Aparcamiento",
-      "label": "siempre en la puerta"
+      "value": "Estacionamiento en la puerta",
+      "label": "para descargar maletas y compras sin cargar peso"
     }
   },
   "direct": {
