@@ -117,7 +117,7 @@
     "inTheHeart": "In the heart of La Mancha",
     "architectureTitle": "Architecture and Layout",
     "architectureP1": "Casa Eufemia combines traditional La Mancha architecture with modern amenities. Its adobe walls maintain a pleasant temperature throughout the year.",
-    "architectureP2": "The house is distributed on a single floor of 130 m², with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
+    "architectureP2": "The house is distributed on a single floor of 130 m², on a 290 m² plot, with large bright spaces including a living-dining room with fireplace, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
     "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the Mediterranean climate.",
     "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I help you plan windmills, caves, wine and Don Quixote."
   },
@@ -612,7 +612,7 @@
     },
     "surface": {
       "value": "130 m²",
-      "label": "of house, plus courtyard, garden and pool"
+      "label": "of house, on a 290 m² plot with courtyard, garden and pool"
     },
     "pool": {
       "value": "Pool",

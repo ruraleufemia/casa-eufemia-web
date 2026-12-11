@@ -117,7 +117,7 @@
     "inTheHeart": "En el corazón de La Mancha",
     "architectureTitle": "Arquitectura y Disposición",
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
-    "architectureP2": "La casa se distribuye en una sola planta de 130 m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
+    "architectureP2": "La casa se distribuye en una sola planta de 130 m², dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor con chimenea, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
     "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
     "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os ayudo a organizar molinos, cuevas, vino y Quijote."
   },
@@ -612,7 +612,7 @@
     },
     "surface": {
       "value": "130 m²",
-      "label": "de casa, más patio, jardín y piscina"
+      "label": "de casa, en una parcela de 290 m² con patio, jardín y piscina"
     },
     "pool": {
       "value": "Piscina",
