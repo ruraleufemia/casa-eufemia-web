@@ -77,7 +77,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Hay jardín, barbacoa y horno de leña?",
-            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre, barbacoa y horno de leña bajo porche. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
+            answer: "Sí. El exterior de Casa Rural Eufemia incluye jardín, merendero, mobiliario para disfrutar al aire libre, barbacoa y nuestro horno tradicional bajo porche. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",

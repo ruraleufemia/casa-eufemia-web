@@ -6,7 +6,7 @@
     "seoKeywords": "dónde comer en Tomelloso, restaurantes en Tomelloso, comer en Tomelloso, tapas en Tomelloso",
     "h1": "Dónde comer en Tomelloso: mis recomendaciones",
     "lead": "Soy Silvia, de Casa Rural Eufemia. Estos son los sitios de Tomelloso, a un cuarto de hora de mi casa, que recomiendo a mis huéspedes.",
-    "note": "¿Vais a ver los molinos? En Campo de Criptana, el Restaurante Las Musas está junto a ellos. ¿Preferís no salir? En casa tenéis barbacoa y horno de leña.",
+    "note": "¿Vais a ver los molinos? En Campo de Criptana, el Restaurante Las Musas está junto a ellos. ¿Preferís no salir? Podéis asar a la leña en el patio.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir después de comer?",
     "ctaText": "Casa entera para 8 personas, con piscina privada. Consulta las fechas libres y reserva directamente conmigo.",
@@ -51,7 +51,7 @@
         "text": "Está junto a los molinos, en lo alto de la sierra. Es el que recomiendo en Campo de Criptana: comer allí y quedarse a ver la puesta de sol entre los molinos."
       }
     ],
-    "note": "¿Preferís no salir? En casa tenéis barbacoa y horno de leña.",
+    "note": "¿Preferís no salir? En casa tenéis barbacoa y nuestro horno tradicional.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir cerca de los molinos?",
     "ctaText": "Casa entera para 8 personas, con piscina privada, a 13 km de Campo de Criptana. Consulta las fechas libres y reserva directamente conmigo."
@@ -73,7 +73,7 @@
         "text": "Un cocedero, para quien venga con ganas de marisco."
       }
     ],
-    "note": "¿Vais a ver bodegas? Combinadlo con el Museo Torre del Vino. ¿Preferís no salir? En casa tenéis barbacoa y horno de leña.",
+    "note": "¿Vais a ver bodegas? Combinadlo con el Museo Torre del Vino. Y si preferís quedaros, podéis asar a la leña en el patio.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir cerca de Socuéllamos?",
     "ctaText": "Casa entera para 8 personas, con piscina privada, a 25 km de Socuéllamos. Consulta las fechas libres y reserva directamente conmigo."
@@ -101,7 +101,7 @@
     "title": "Te doy la bienvenida",
     "welcomeHeading": "La casa de mi abuela, para que la disfrutéis vosotros",
     "welcomeP1": "Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
-    "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa con horno de leña y la piscina.",
+    "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa, nuestro horno tradicional y la piscina.",
     "welcomeP3": "Estamos en Arenales de San Gregorio, cerca de Tomelloso y de Campo de Criptana. Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
     "welcomeSignoff": "Casa Eufemia. Donde nacen los recuerdos.",
     "welcomeImage": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
@@ -380,7 +380,7 @@
       "bullets": [
         "Casa completa para tu grupo, en una sola planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de uso exclusivo, jardín y patio con mesas de piedra.",
-        "Barbacoa y horno de leña en un porche cubierto, para comer al aire libre.",
+        "Barbacoa y nuestro horno tradicional en un porche cubierto, para comer al aire libre.",
         "Aparcamiento gratis en la misma puerta, sin buscar sitio al volver de los molinos.",
         "Tranquilidad de pueblo y, aun así, los molinos a un paseo en coche.",
         "Una mascota gratis si reservas directamente, bajo petición."
@@ -423,7 +423,7 @@
       "bullets": [
         "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada, jardín y patio manchego con mesas de piedra.",
-        "Barbacoa y horno de leña bajo porche, que es donde se acaban haciendo las sobremesas.",
+        "Para asar a la leña en el patio: barbacoa y horno tradicional bajo porche, que es donde se acaban haciendo las sobremesas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
         "Aparcamiento gratuito en la puerta y pueblo tranquilo para dormir.",
         "Una mascota gratis si reservas directamente, bajo petición."
@@ -466,7 +466,7 @@
       "bullets": [
         "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de cloración salina, que no pica en los ojos ni reseca la piel.",
-        "Barbacoa y horno de leña bajo porche, para las sobremesas largas.",
+        "Barbacoa y horno tradicional bajo porche, para las sobremesas largas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
         "Aparcamiento gratis en la misma puerta: la casa da a dos calles.",
         "Una mascota gratis si reservas directamente, bajo petición."
@@ -505,14 +505,14 @@
     "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid",
     "h1": "Casa rural con piscina privada, barbacoa y horno de leña en Ciudad Real",
     "lead": "La piscina es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
-    "intro": "Te cuento cómo es esto por fuera, que es donde al final se pasa el día. La casa tiene patio manchego con mesas de piedra, jardín, un porche cubierto con barbacoa y horno de leña, y la piscina, que no comparte nadie más que tu grupo. Mucha gente nos reserva justo por esto: por poder comer fuera sin recoger a mediodía.",
+    "intro": "Te cuento cómo es esto por fuera, que es donde al final se pasa el día. La casa tiene patio manchego con mesas de piedra, jardín, un porche cubierto con barbacoa y nuestro horno tradicional, y la piscina, que no comparte nadie más que tu grupo. Mucha gente nos reserva justo por esto: por poder comer fuera sin recoger a mediodía.",
     "poolTitle": "La piscina",
     "pool": "Es privada y de uso exclusivo de quien tiene la casa. Está en el jardín, a la vista desde el porche, así que puedes estar con los niños en el agua sin levantarte de la mesa. La temporada de baño va del 1 de mayo al 15 de octubre.",
     "bbqTitle": "La barbacoa y el horno de leña",
     "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña es bajo petición: la leña podéis traerla vosotros o, si queréis que os la deje preparada, lleva suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
     "bullets": [
       "Piscina privada, sin compartir con otros huéspedes.",
-      "Barbacoa y horno de leña bajo porche cubierto.",
+      "Barbacoa y horno tradicional bajo porche cubierto.",
       "Patio manchego con mesas de piedra y jardín alrededor.",
       "Cocina equipada dentro, para lo que no se haga a la brasa.",
       "Casa entera para un solo grupo, hasta 8 personas, todo en una planta.",
@@ -687,7 +687,7 @@
     "tripTitle": "Cuánto se tarda de verdad",
     "bullets": [
       "176 kilómetros desde Madrid y poco más de dos horas en coche, sin pasar por montaña.",
-      "Barbacoa y horno de leña bajo porche, para hacer el asado que en un piso de Madrid no se puede. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
+      "Barbacoa y nuestro horno tradicional bajo porche, para asar a la leña en el patio, que en un piso de Madrid no se puede. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
       "También se puede venir en tren: hay directos entre Madrid-Atocha y Alcázar de San Juan en hora y media, unas diez veces al día. Si venís así, escríbeme y organizamos el último tramo.",
       "Los molinos de Campo de Criptana quedan a 13 kilómetros, menos de diez minutos.",
       "Tomelloso, con sus cuevas y sus bodegas, a un cuarto de hora.",
@@ -707,7 +707,7 @@
       },
       {
         "question": "¿Hay alguna casa rural con horno de leña cerca de Madrid?",
-        "answer": "Esta. Está a poco más de dos horas de Madrid y tiene horno de leña y barbacoa bajo un porche cubierto, junto a la mesa. El horno es bajo petición: la leña la traéis vosotros o os la dejo preparada, con suplemento."
+        "answer": "Esta. Está a poco más de dos horas de Madrid y tiene nuestro horno tradicional y barbacoa bajo un porche cubierto, junto a la mesa. El horno es bajo petición: la leña la traéis vosotros o os la dejo preparada, con suplemento."
       },
       {
         "question": "¿Es una casa buena para niños pequeños?",
@@ -933,7 +933,7 @@
     "why": [
       "Casa entera para un solo grupo, hasta 8 personas: nadie más en la casa ni en la piscina.",
       "Todo en una planta y sin escaleras, con aparcamiento siempre en la puerta.",
-      "Patio con barbacoa y horno de leña para comer todos juntos.",
+      "Patio para asar a la leña y comer todos juntos.",
       "A 13 km de los molinos de Campo de Criptana y a un cuarto de hora de Tomelloso, para no pasar el fin de semana solo en la casa."
     ],
     "calmTitle": "Para estar juntos y tranquilos",
@@ -1041,7 +1041,7 @@
         "text": "En Tomelloso: tapas en un ambiente de los años 80, con terraza."
       }
     ],
-    "eatNote": "¿Preferís no salir? En casa tenéis barbacoa y horno de leña."
+    "eatNote": "¿Preferís no salir? Tenéis barbacoa y nuestro horno tradicional en el patio."
   },
   "quick": {
     "title": "¿Qué estás buscando?",

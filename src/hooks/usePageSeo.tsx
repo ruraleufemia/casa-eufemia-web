@@ -10,7 +10,7 @@ const SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
   es: {
     home: {
       title: "Casa rural para 8 con piscina y horno de leña",
-      description: "Casa rural familiar para 8 con piscina privada, barbacoa y horno de leña, a dos horas de Madrid. En Arenales de San Gregorio, cerca de Tomelloso y Campo de Criptana.",
+      description: "Escapada rural en Ciudad Real para 8: piscina privada, barbacoa y horno tradicional, a dos horas de Madrid. En Arenales de San Gregorio, cerca de Tomelloso y Campo de Criptana.",
       keywords: "casa rural eufemia, casa rural con horno de leña cerca de Madrid, casa rural cerca de Madrid con piscina, escapada rural desde Madrid, casa rural a dos horas de Madrid, casa rural cerca de Campo de Criptana, casa rural cerca de Tomelloso, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural pet friendly, casa rural con dos baños, casa rural con baño exterior, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa",
     },
     gallery: {
