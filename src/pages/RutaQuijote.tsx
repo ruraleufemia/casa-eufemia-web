@@ -21,7 +21,7 @@ const COPY = {
     breadcrumb: "Ruta del Quijote en 3 días",
     seoTitle: "Ruta del Quijote en 3 días desde una casa rural",
     seoDescription:
-      "La Ruta del Quijote en tres días, día a día: molinos de Campo de Criptana, El Toboso, cuevas de Tomelloso y la Cueva de Medrano. Durmiendo en una casa rural para 8 con piscina.",
+      "La Ruta del Quijote en tres días: molinos de Campo de Criptana, El Toboso, cuevas de Tomelloso y la Cueva de Medrano, durmiendo en una casa rural para 8.",
     seoKeywords:
       "ruta del Quijote en 3 días, ruta del Quijote, ruta del Quijote en coche, qué ver en la Ruta del Quijote, casa rural Ruta del Quijote, escapada Ruta del Quijote",
     eyebrow: "Plan de 3 días · en coche · para familias y grupos",
@@ -73,7 +73,7 @@ const COPY = {
     breadcrumb: "Don Quixote Route in 3 days",
     seoTitle: "Don Quixote Route in 3 days from a country house",
     seoDescription:
-      "The Don Quixote Route in three days, day by day: Campo de Criptana windmills, El Toboso, the Tomelloso wine caves and the Cave of Medrano. Staying in a house for 8 with a pool.",
+      "The Don Quixote Route in three days: Campo de Criptana windmills, El Toboso, the Tomelloso wine caves and the Cave of Medrano, staying in a house for 8.",
     seoKeywords:
       "Don Quixote route 3 days, Don Quixote route, Route of Don Quixote by car, La Mancha itinerary, country house Don Quixote route",
     eyebrow: "3-day plan · by car · for families and groups",

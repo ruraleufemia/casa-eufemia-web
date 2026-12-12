@@ -98,7 +98,10 @@
     "imageCaption": "Silvia y Maya te dan la bienvenida",
     "tagline": "Donde nacen los recuerdos",
     "priceFrom": "Desde 25 €",
-    "priceUnit": "por persona y noche, según temporada"
+    "priceUnit": "por persona y noche, según temporada",
+    "wholeHouse": "Se alquila la casa entera, nunca por habitaciones. Mínimo 2 noches.",
+    "giftExperience": "Reserva directa de 5 noches o más: una experiencia de regalo (gastronómica, cultural, cueva…)",
+    "guarantees": ["Trato directo con Silvia", "Sin comisiones", "Horario flexible", "Mascota gratis bajo petición"]
   },
   "about": {
     "title": "Te doy la bienvenida",
@@ -185,7 +188,7 @@
     "checkIn": "Fecha de entrada",
     "checkOut": "Fecha de salida",
     "message": "Mensaje",
-    "submit": "Enviar solicitud de reserva",
+    "submit": "Consultar disponibilidad por WhatsApp",
     "selectDate": "Selecciona una fecha",
     "messagePlaceholder": "Cuéntanos más sobre tu estancia, necesidades especiales, preguntas...",
     "successMessage": "Redirigiendo a WhatsApp para completar tu reserva",
@@ -369,13 +372,13 @@
   },
   "seo": {
     "home": {
-      "title": "Casa Rural Eufemia | Piscina privada y horno de leña para grupos y familias",
+      "title": "Casa Rural Eufemia: piscina privada y horno de leña, para 8",
       "description": "Alquiler íntegro para 8 personas en una planta y patio cerrado en La Mancha. Punto de encuentro ideal entre Madrid y Valencia. Reserva directo sin comisiones.",
       "keywords": "casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural cerca de Tomelloso, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa"
     },
     "gallery": {
-      "title": "La Casa: Piscina exclusiva, barbacoa y horno de leña en Ciudad Real",
-      "description": "Descubre nuestra casa rural de una sola planta en una parcela vallada de 290 m², con 3 dormitorios y 2 baños. Segura para niños, admite perros y perfecta para grupos.",
+      "title": "La casa: piscina privada, barbacoa y horno de leña",
+      "description": "Casa rural de una sola planta en una parcela vallada de 290 m², con 3 dormitorios y 2 baños. Segura para niños, admite perros e ideal para grupos.",
       "keywords": "galería casa rural Arenales de San Gregorio, fotos casa rural Ciudad Real, piscina privada casa rural, jardín y barbacoa, casa rural para 8 personas"
     },
     "blog": {
@@ -798,8 +801,8 @@
   },
   "nearbySights": {
     "breadcrumb": "Qué ver cerca",
-    "seoTitle": "Qué ver cerca de Arenales de San Gregorio: planes en familia y grupo",
-    "seoDescription": "Molinos de Campo de Criptana y cuevas de Tomelloso a menos de 20 minutos, y las Lagunas de Ruidera para un día entero. Planes con niños y rutas del vino en La Mancha.",
+    "seoTitle": "Qué ver cerca de Arenales de San Gregorio, en familia o grupo",
+    "seoDescription": "Molinos de Campo de Criptana y cuevas de Tomelloso a menos de 20 minutos, y las Lagunas de Ruidera para un día entero. Planes con niños y rutas del vino.",
     "seoKeywords": "qué ver cerca de las Lagunas de Ruidera, dónde dormir cerca de Ruidera, casa rural cerca de El Toboso, qué ver en La Mancha, casa rural cerca de Campo de Criptana",
     "h1": "Planes cerca de Arenales de San Gregorio para familias y grupos",
     "lead": "La casa está en Arenales de San Gregorio, en mitad de todo. Estas son cuatro salidas que hacen nuestros huéspedes, con los kilómetros de verdad.",

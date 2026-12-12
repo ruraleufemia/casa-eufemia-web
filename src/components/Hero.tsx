@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
@@ -58,6 +59,12 @@ const Hero = () => {
           {t("hero.priceFrom")}{" "}
           <span className="font-sans text-base font-light text-primary-foreground/90 sm:text-lg">{t("hero.priceUnit")}</span>
         </p>
+        <p className="mt-2 text-sm font-light text-primary-foreground/90 sm:text-base">{t("hero.wholeHouse")}</p>
+        <p className="mt-1 text-sm font-light sm:text-base">
+          <Link to={ruta("/experiencias-manchegas")} className="text-secondary underline underline-offset-4 hover:text-secondary/85">
+            {t("hero.giftExperience")}
+          </Link>
+        </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
           <Link
             to={`${ruta("/pricing")}#disponibilidad`}
@@ -72,6 +79,15 @@ const Hero = () => {
             {t("hero.ctaGallery")}
           </Link>
         </div>
+        {/* Garantías pequeñas bajo los botones: solo lo que de verdad ofrece Silvia. */}
+        <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2 text-sm font-light text-primary-foreground/90 sm:flex sm:flex-wrap sm:gap-x-6">
+          {(t("hero.guarantees", { returnObjects: true }) as string[]).map((item) => (
+            <li key={item} className="flex items-start gap-1.5">
+              <Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-secondary" strokeWidth={2} />
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
