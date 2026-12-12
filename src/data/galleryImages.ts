@@ -19,7 +19,8 @@ export interface GalleryImage {
  * los alrededores. Ya en WebP y con nombres que Google Imágenes entiende.
  *
  * Reparto: patio 9, casa 12, alrededores 12.
- * Las seis primeras son las que se ven en la portada, así que van las que venden.
+ * Las seis primeras son las que se ven en la portada, así que van las que venden,
+ * con un dormitorio y el baño de la ducha a ras de suelo (las familias miran las camas).
  */
 export const galleryImages: GalleryImage[] = [
   {
@@ -50,12 +51,30 @@ export const galleryImages: GalleryImage[] = [
     category: "patio",
   },
   {
+    src: "/fotos/dormitorio-matrimonio.webp",
+    srcSmall: "/fotos/dormitorio-matrimonio-800.webp",
+    width: 1200,
+    height: 800,
+    alt: "Dormitorio de matrimonio de la casa rural",
+    altEn: "The double bedroom",
+    category: "casa",
+  },
+  {
     src: "/fotos/juegos-de-mesa-familia-casa-rural.webp",
     srcSmall: "/fotos/juegos-de-mesa-familia-casa-rural-800.webp",
     width: 1600,
     height: 1066,
     alt: "Tarde de juegos de mesa en el comedor",
     altEn: "An afternoon of board games in the dining room",
+    category: "casa",
+  },
+  {
+    src: "/fotos/bano-ducha-ras-de-suelo.webp",
+    srcSmall: "/fotos/bano-ducha-ras-de-suelo-800.webp",
+    width: 1200,
+    height: 900,
+    alt: "Baño con ducha a ras de suelo y barra de apoyo",
+    altEn: "Bathroom with a step-free shower and a grab bar",
     category: "casa",
   },
   {
@@ -158,15 +177,6 @@ export const galleryImages: GalleryImage[] = [
     category: "casa",
   },
   {
-    src: "/fotos/dormitorio-matrimonio.webp",
-    srcSmall: "/fotos/dormitorio-matrimonio-800.webp",
-    width: 1200,
-    height: 800,
-    alt: "Dormitorio de matrimonio de la casa rural",
-    altEn: "The double bedroom",
-    category: "casa",
-  },
-  {
     src: "/fotos/dormitorio-dos-camas.webp",
     srcSmall: "/fotos/dormitorio-dos-camas-800.webp",
     width: 1600,
@@ -191,15 +201,6 @@ export const galleryImages: GalleryImage[] = [
     height: 1086,
     alt: "Baño completo de la casa rural",
     altEn: "One of the two full bathrooms",
-    category: "casa",
-  },
-  {
-    src: "/fotos/bano-ducha-ras-de-suelo.webp",
-    srcSmall: "/fotos/bano-ducha-ras-de-suelo-800.webp",
-    width: 1200,
-    height: 900,
-    alt: "Baño con ducha a ras de suelo y barra de apoyo",
-    altEn: "Bathroom with a step-free shower and a grab bar",
     category: "casa",
   },
   {

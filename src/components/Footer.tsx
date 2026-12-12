@@ -56,23 +56,38 @@ const Footer = () => {
       ? { href: alternatePath(pathname) ?? "/en", lang: "en", etiqueta: "English version" }
       : { href: alternatePath(pathname) ?? "/", lang: "es", etiqueta: "Versión en español" };
 
-  const landingLinks = [
-    { to: ruta("/casa-rural-con-piscina-y-barbacoa"), label: t("poolBbq.breadcrumb") },
-    { to: ruta("/escapada-rural-desde-madrid"), label: t("madrid.breadcrumb") },
-    { to: ruta("/casa-rural-centro-de-espana"), label: t("centro.breadcrumb") },
-    { to: ruta("/planes-a-medida"), label: t("planes.breadcrumb") },
-    ...eatTowns.map((town) => ({ to: ruta(`/${town.slug}`), label: t(`${town.key}.breadcrumb`) })),
-    { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
-    { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
-    { to: ruta("/ruta-del-quijote-en-3-dias"), label: lang === "en" ? "Don Quixote Route in 3 days" : "Ruta del Quijote en 3 días" },
-    { to: ruta("/eventos-2027-la-mancha"), label: t("eventos.breadcrumb") },
-    { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },
-    // Los pueblos salen de su propia lista: así, al añadir uno nuevo, el pie
-    // lo enlaza solo y no hay que acordarse de tocar esto.
-    ...nearbyTowns.map((town) => ({
-      to: ruta(`/${town.slug}`),
-      label: t(`nearby.${town.key}.breadcrumb`),
-    })),
+  // El pie enlaza todas las páginas de búsqueda (así Google las rastrea),
+  // pero agrupadas por tema para que en el móvil no sea una lista eterna.
+  const linkGroups = [
+    {
+      title: t("footer.theHouse"),
+      links: [
+        { to: ruta("/casa-rural-con-piscina-y-barbacoa"), label: t("poolBbq.breadcrumb") },
+        { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },
+        { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
+        { to: ruta("/planes-a-medida"), label: t("planes.breadcrumb") },
+        { to: ruta("/escapada-rural-desde-madrid"), label: t("madrid.breadcrumb") },
+        { to: ruta("/casa-rural-centro-de-espana"), label: t("centro.breadcrumb") },
+      ],
+    },
+    {
+      title: t("nav.eat"),
+      links: eatTowns.map((town) => ({ to: ruta(`/${town.slug}`), label: t(`${town.key}.breadcrumb`) })),
+    },
+    {
+      title: t("nav.todo"),
+      links: [
+        { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
+        { to: ruta("/ruta-del-quijote-en-3-dias"), label: lang === "en" ? "Don Quixote Route in 3 days" : "Ruta del Quijote en 3 días" },
+        { to: ruta("/eventos-2027-la-mancha"), label: t("eventos.breadcrumb") },
+        // Los pueblos salen de su propia lista: así, al añadir uno nuevo, el
+        // pie lo enlaza solo y no hay que acordarse de tocar esto.
+        ...nearbyTowns.map((town) => ({
+          to: ruta(`/${town.slug}`),
+          label: t(`nearby.${town.key}.breadcrumb`),
+        })),
+      ],
+    },
   ];
 
   return (
@@ -134,24 +149,6 @@ const Footer = () => {
               </ul>
             </nav>
 
-            <h3 className="mb-5 mt-10 text-sm font-medium uppercase tracking-[0.16em] text-background/70">
-              {t("footer.theHouse")}
-            </h3>
-            <nav aria-label={t("footer.theHouse")}>
-              <ul className="space-y-3">
-                {landingLinks.map(({ to, label }) => (
-                  <li key={to}>
-                    <Link
-                      to={to}
-                      className="group inline-flex items-start gap-2 text-sm text-background/75 transition-colors hover:text-background"
-                    >
-                      <span>{label}</span>
-                      <ArrowUpRight className="mt-1 h-3.5 w-3.5 shrink-0 opacity-0 transition-opacity group-hover:opacity-100" />
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
           </div>
 
           <div className="lg:col-span-3">
@@ -230,6 +227,29 @@ const Footer = () => {
               <span>{t("footer.reviewUs")}</span>
             </a>
           </div>
+        </div>
+
+        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 border-t border-background/15 pt-10 sm:grid-cols-3">
+          {linkGroups.map((group, i) => (
+            <nav key={group.title} aria-label={group.title} className={i === 0 ? "col-span-2 sm:col-span-1" : undefined}>
+              <h3 className="mb-4 text-sm font-medium uppercase tracking-[0.16em] text-background/70">
+                {group.title}
+              </h3>
+              <ul className="space-y-2.5">
+                {group.links.map(({ to, label }) => (
+                  <li key={to}>
+                    <Link
+                      to={to}
+                      className="group inline-flex items-start gap-2 text-sm text-background/75 transition-colors hover:text-background"
+                    >
+                      <span>{label}</span>
+                      <ArrowUpRight className="mt-1 h-3.5 w-3.5 shrink-0 opacity-0 transition-opacity group-hover:opacity-100" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-background/15 pt-6 text-xs text-background/55 sm:flex-row sm:items-center sm:justify-between">

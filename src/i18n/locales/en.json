@@ -98,7 +98,10 @@
     "imageCaption": "Silvia and Maya welcome you",
     "tagline": "Where memories are made",
     "priceFrom": "From €25",
-    "priceUnit": "per person per night, depending on the season"
+    "priceUnit": "per person per night, depending on the season",
+    "wholeHouse": "You rent the whole house, never single rooms. Minimum 2 nights.",
+    "giftExperience": "Book direct for 5 nights or more: a free experience (food, culture, wine cave…)",
+    "guarantees": ["Deal directly with Silvia", "No commission", "Flexible check-in times", "Free pet on request"]
   },
   "about": {
     "title": "Welcome",
@@ -185,7 +188,7 @@
     "checkIn": "Check-in date",
     "checkOut": "Check-out date",
     "message": "Message",
-    "submit": "Send booking request",
+    "submit": "Check availability on WhatsApp",
     "selectDate": "Select a date",
     "messagePlaceholder": "Tell us more about your stay, special needs, questions...",
     "successMessage": "Redirecting to WhatsApp to complete your booking",

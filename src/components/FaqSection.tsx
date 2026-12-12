@@ -149,8 +149,9 @@ const FaqSection = () => {
         </div>
 
         <Accordion
-          type="single"
-          collapsible
+          type="multiple"
+          // Abiertas de entrada: la leña (lo que más se pregunta) y las mascotas.
+          defaultValue={["faq-5", "faq-6"]}
           className="rounded-2xl border border-border bg-card px-5 shadow-sm sm:px-8"
         >
           {questions.map(({ question, answer }, index) => (
