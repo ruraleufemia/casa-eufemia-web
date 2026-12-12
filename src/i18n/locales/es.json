@@ -487,12 +487,12 @@
       "h1": "Casa rural cerca de Socuéllamos, en la patria del vino",
       "lead": "A 25 km de Socuéllamos y del Museo Torre del Vino. Casa entera para 8 personas, con piscina privada, en Arenales de San Gregorio.",
       "intro": "Socuéllamos está a 25 km de la casa, un cuarto de hora largo de carretera llana. Da para un buen plan de medio día: el museo del vino por la mañana y una bodega después de comer, y de vuelta aquí para la piscina.",
-      "whyTitle": "Por qué os va a encajar",
+      "whyTitle": "Por qué dormir aquí si venís por el vino",
       "bullets": [
         "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de cloración salina, que no pica en los ojos ni reseca la piel.",
         "Barbacoa y horno tradicional bajo porche, para las sobremesas largas.",
-        "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
+        "Calefacción y estufa de pellets, para venir también en otoño e invierno, cuando las bodegas se visitan con calma.",
         "Aparcamiento gratis en la misma puerta: la casa da a dos calles.",
         "Una mascota gratis si reservas directamente, bajo petición."
       ],
@@ -511,17 +511,11 @@
         {
           "question": "¿Es buena base para hacer enoturismo?",
           "answer": "Sí. Desde aquí tenéis las bodegas de Socuéllamos, las cuevas y las bodegas de Tomelloso a un cuarto de hora, y la cooperativa Virgen de las Viñas. Y al volver, la casa tranquila con la piscina."
-        },
-        {
-          "question": "¿Cuántas personas caben?",
-          "answer": "Hasta 8 personas, en 3 dormitorios y con 2 baños. Se alquila siempre entera, para un solo grupo."
-        },
-        {
-          "question": "¿Qué incluye la reserva directa?",
-          "answer": "Reservando directamente conmigo hablas conmigo, tienes más flexibilidad en la entrada y la salida si hay disponibilidad, una mascota gratis bajo petición y, a partir de 5 noches, una experiencia manchega de regalo."
         }
       ]
-    }
+    },
+    "eatTitle": "Dónde comer en {town}",
+    "eatMore": "Ver mis recomendaciones con detalle"
   },
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",

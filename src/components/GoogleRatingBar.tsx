@@ -62,7 +62,7 @@ const GoogleRatingBar = () => {
           href={enlace}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={total ? t("ratingBar.aria", { nota: notaTexto, total }) : t("ratingBar.ariaGeneric", { nota: notaTexto })}
+          title={total ? t("ratingBar.aria", { nota: notaTexto, total }) : t("ratingBar.ariaGeneric", { nota: notaTexto })}
           className="flex items-center justify-center gap-3 py-4 text-accent-foreground transition-opacity hover:opacity-80 sm:gap-4"
         >
           <span className="font-display text-4xl font-light leading-none sm:text-5xl">

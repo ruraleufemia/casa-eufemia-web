@@ -44,7 +44,6 @@ await writeFile(notFoundPath, injectRender(render("/404")), "utf8");
 
 // El sitemap, con los pares de idioma, generado a partir de las mismas rutas
 // que se acaban de prerenderizar. Sobrescribe el que viene de public/.
-const hoy = new Date().toISOString().slice(0, 10);
 const entries = sitemapEntries();
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
@@ -58,7 +57,6 @@ const sitemap = [
         (alt) =>
           `    <xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${alt.href}"/>`,
       ),
-      `    <lastmod>${hoy}</lastmod>`,
       `    <priority>${entry.priority}</priority>`,
       "  </url>",
     ].join("\n"),

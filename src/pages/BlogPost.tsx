@@ -1,6 +1,7 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import { ArrowLeft, Loader2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
@@ -12,7 +13,8 @@ import { nearbyTowns } from "@/data/nearbyTowns";
 
 const BlogPost = () => {
   const ruta = useLocalePath();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isEnglish = i18n.language?.startsWith("en");
   const { id } = useParams();
   const { posts, loading } = useBlogPosts();
   const post = posts.find((p) => p.id === String(id));
@@ -161,6 +163,23 @@ const BlogPost = () => {
         type="article"
         keywords={`casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, alojamiento rural en La Mancha, ${title}`}
       />
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: title,
+            description: excerpt,
+            image: post.image ? `https://www.casaeufemia.com${post.image}` : undefined,
+            datePublished: post.published,
+            dateModified: post.updated,
+            inLanguage: isEnglish ? "en" : "es",
+            author: { "@type": "Person", name: "Silvia Linares", url: "https://www.casaeufemia.com/" },
+            publisher: { "@type": "Organization", name: "Casa Rural Eufemia", url: "https://www.casaeufemia.com/" },
+            mainEntityOfPage: `https://www.casaeufemia.com${isEnglish ? "/en" : ""}/blog/${post.id}`,
+          })}
+        </script>
+      </Helmet>
       <div className="min-h-screen bg-background">
         <Navbar />
       
@@ -192,6 +211,14 @@ const BlogPost = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-white mb-4 drop-shadow-lg">
                 {title}
               </h1>
+              <p className="text-white/90 font-light drop-shadow">
+                {isEnglish ? "By Silvia, from Casa Rural Eufemia" : "Por Silvia, de Casa Rural Eufemia"}
+                {" · "}
+                {isEnglish ? "Updated " : "Actualizado el "}
+                <time dateTime={post.updated}>
+                  {new Date(`${post.updated}T12:00:00`).toLocaleDateString(isEnglish ? "en-GB" : "es-ES", { day: "numeric", month: "long", year: "numeric" })}
+                </time>
+              </p>
             </div>
           </div>
         </div>

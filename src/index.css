@@ -40,7 +40,7 @@ All colors MUST be HSL.
 
     /* Crema a la sombra: las franjas que separan secciones */
     --muted: 44 45% 91%;
-    --muted-foreground: 23 22% 38%;
+    --muted-foreground: 23 22% 33%;
 
     /* Ocre muy rebajado: avisos, consejos y estados al pasar el ratón */
     --accent: 43 70% 88%;

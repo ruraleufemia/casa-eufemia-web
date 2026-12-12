@@ -487,12 +487,12 @@
       "h1": "A rural house near Socuéllamos, in the homeland of wine",
       "lead": "25 km from Socuéllamos and its Torre del Vino museum. The whole house for 8, with a private pool, in Arenales de San Gregorio.",
       "intro": "Socuéllamos is 25 km from the house, a quarter of an hour or so across flat country. It makes a good half-day: the wine museum in the morning, a winery after lunch, and back here for the pool.",
-      "whyTitle": "Why it will suit you",
+      "whyTitle": "Why stay here if you are coming for the wine",
       "bullets": [
         "The whole house for one group, on a single floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 people.",
         "A private salt-chlorinated pool, which does not sting the eyes or dry the skin.",
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
-        "A properly equipped kitchen, for when you come back loaded from the winery.",
+        "Heating and a pellet stove, so you can also come in autumn and winter, when the wineries are quieter.",
         "Free parking right at the door: the house opens onto two streets.",
         "One pet free if you book directly, by prior arrangement."
       ],
@@ -511,17 +511,11 @@
         {
           "question": "Is it a good base for wine tourism?",
           "answer": "Yes. From here you have the wineries of Socuéllamos, the caves and cellars of Tomelloso a quarter of an hour away, and the Virgen de las Viñas cooperative. And the quiet house with the pool to come back to."
-        },
-        {
-          "question": "How many people does it sleep?",
-          "answer": "Up to 8 people, in 3 bedrooms and with 2 bathrooms. It is always let whole, to a single group."
-        },
-        {
-          "question": "What does booking directly include?",
-          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available, one pet free by prior arrangement and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
-    }
+    },
+    "eatTitle": "Where to eat in {town}",
+    "eatMore": "See my recommendations in detail"
   },
   "poolBbq": {
     "breadcrumb": "Country house with pool and barbecue",

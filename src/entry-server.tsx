@@ -20,8 +20,12 @@ export const prerenderRoutes = allPaths(blogPosts.map((post) => post.slug));
  * mano: así no puede quedarse desfasado cuando añadimos una página, que es
  * justo lo que hace que Google no la encuentre.
  */
+// Páginas que existen pero no queremos en Google (Experiencias es corta a
+// propósito, por decisión de Silvia, y se pisaba con la de Tomelloso).
+const FUERA_DE_GOOGLE = new Set(["/experiencias-manchegas", "/en/la-mancha-experiences"]);
+
 export const sitemapEntries = () =>
-  prerenderRoutes.map((route) => {
+  prerenderRoutes.filter((route) => !FUERA_DE_GOOGLE.has(route)).map((route) => {
     const other = alternatePath(route);
     const lang = langOf(route);
     const es = lang === "es" ? route : other;

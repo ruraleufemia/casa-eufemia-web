@@ -9,6 +9,8 @@ export interface ResolvedPost {
   content: string;
   image?: string;
   images: string[];
+  published: string;
+  updated: string;
 }
 
 /** Entradas del blog, traducidas al idioma activo. */
@@ -23,6 +25,8 @@ export const useBlogPosts = () => {
     content: t(p.contentKey),
     image: p.image,
     images: p.images ?? [],
+    published: p.published,
+    updated: p.updated,
   }));
 
   return { posts, loading: false };

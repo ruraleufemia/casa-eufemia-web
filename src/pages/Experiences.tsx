@@ -52,6 +52,7 @@ const Experiences = () => {
         description={copy.seoDescription}
         keywords={copy.seoKeywords}
         url={url}
+        noindex
       />
       <Helmet>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
