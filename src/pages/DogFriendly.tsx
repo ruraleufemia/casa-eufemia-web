@@ -145,17 +145,6 @@ const DogFriendly = () => {
                   className="h-full w-full rounded-xl object-cover"
                 />
               </div>
-              <img
-                src="/fotos/maya-sofa-casa-rural-mascotas.webp"
-                srcSet="/fotos/maya-sofa-casa-rural-mascotas-800.webp 800w, /fotos/maya-sofa-casa-rural-mascotas.webp 1200w"
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                alt="Maya, la perrita de la casa, en el sofá: casa rural que admite mascotas"
-                width={1200}
-                height={800}
-                loading="lazy"
-                decoding="async"
-                className="mt-3 w-full rounded-xl object-cover sm:mt-4"
-              />
 
               <h2 className="mt-12 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">
                 {copy.walksTitle}
