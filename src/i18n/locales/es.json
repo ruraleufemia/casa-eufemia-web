@@ -1087,7 +1087,7 @@
     "h1": "Dónde comer y qué hacer en Tomelloso y Campo de Criptana",
     "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
     "seeTitle": "Qué ver y hacer",
-    "eatTitle": "Restaurantes y gastronomía local en Arenales, Tomelloso y Campo de Criptana",
+    "eatTitle": "Restaurantes y gastronomía local en Arenales, Tomelloso, Socuéllamos y Campo de Criptana",
     "eatIntro": "Cuando no apetezca encender las brasas, la comarca ofrece una cocina manchega espectacular para compartir en grupo o ir con niños. Como anfitriona, os facilito mis recomendaciones personales de mesones con salones amplios, terrazas agradables y menús caseros, así como locales donde encargar comida para llevar y disfrutarla en el patio de la casa.",
     "ctaTitle": "¿Preparamos vuestra escapada?",
     "ctaText": "Consulta las fechas libres y reserva directamente conmigo.",
@@ -1125,40 +1125,7 @@
         "text": "A 70 km: os dejarán con la boca abierta."
       }
     ],
-    "eat": [
-      {
-        "name": "Bar de la piscina El Lerele",
-        "text": "Es el único bar del pueblo: reserva previa."
-      },
-      {
-        "name": "La Antigua Restaurante & Bar",
-        "text": "Restaurante y bar de cocina manchega y de temporada ubicado en una casa tradicional castellana en el centro de Tomelloso."
-      },
-      {
-        "name": "Restaurante La Parrilla",
-        "text": "Restaurante especializado en carnes a la brasa y cocina manchega, en Tomelloso."
-      },
-      {
-        "name": "Pizzería Marquinetti",
-        "text": "En Tomelloso, pizzería de alta cocina recomendada por la Guía Repsol."
-      },
-      {
-        "name": "Restaurante Las Musas",
-        "text": "En Campo de Criptana, junto a los molinos."
-      },
-      {
-        "name": "Restaurante Epílogo",
-        "text": "En Tomelloso, con una estrella Michelin."
-      },
-      {
-        "name": "Mercado de Abastos de Tomelloso",
-        "text": "Espacio comercial, gastronómico y cultural rehabilitado en el centro de la ciudad, que combina la compra tradicional de producto fresco con restauración, vinoteca y eventos."
-      },
-      {
-        "name": "Tapería EGB",
-        "text": "En Tomelloso: tapas en un ambiente de los años 80, con terraza."
-      }
-    ],
+    "eat": [],
     "eatNote": "¿Preferís no salir? Tenéis barbacoa y nuestro horno tradicional en el patio."
   },
   "quick": {
@@ -1179,5 +1146,27 @@
       "title": "Punto de encuentro",
       "text": "Reuniones de amigos y familia, a mitad de camino"
     }
+  },
+  "comerArenales": {
+    "breadcrumb": "Dónde comer en Arenales de San Gregorio",
+    "seoTitle": "Dónde comer en Arenales de San Gregorio",
+    "seoDescription": "Dónde comer y comprar en Arenales de San Gregorio: el bar de la piscina El Lerele, la tienda y el estanco del pueblo. Recomendaciones de Casa Rural Eufemia.",
+    "seoKeywords": "dónde comer en Arenales de San Gregorio, bar Arenales de San Gregorio, tienda Arenales de San Gregorio",
+    "h1": "Dónde comer en Arenales de San Gregorio",
+    "lead": "Soy Silvia, de Casa Rural Eufemia. Arenales es un pueblo pequeño y tranquilo: esto es lo que tenéis aquí mismo, a un paseo de la casa.",
+    "places": [
+      {
+        "name": "Bar de la piscina El Lerele",
+        "text": "Es el único bar del pueblo: reserva previa."
+      },
+      {
+        "name": "La tienda y el estanco del pueblo",
+        "text": "Hay una tienda, de alimentación y droguería, y un estanco, los dos abiertos solo de lunes a sábado por la mañana. Si venís un fin de semana, aprovechad el sábado por la mañana; si no, comprad lo que necesitéis de camino. Y si puedo, os ayudo en lo que haga falta."
+      }
+    ],
+    "note": "¿Preferís no salir? Tenéis barbacoa y nuestro horno tradicional en el patio.",
+    "morePlans": "Ver también qué hacer por la zona",
+    "ctaTitle": "¿Dónde dormir en Arenales de San Gregorio?",
+    "ctaText": "Casa entera para 8 personas, con piscina privada. Consulta las fechas libres y reserva directamente conmigo."
   }
 }

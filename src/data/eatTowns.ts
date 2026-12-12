@@ -15,9 +15,10 @@ export interface EatTown {
 }
 
 const allEatTowns: EatTown[] = [
+  { key: "comerArenales", slug: "donde-comer-en-arenales-de-san-gregorio", slugEn: "where-to-eat-in-arenales-de-san-gregorio" },
   { key: "comer", slug: "donde-comer-en-tomelloso", slugEn: "where-to-eat-in-tomelloso", nearbySlug: "casa-rural-cerca-de-tomelloso" },
-  { key: "comerCriptana", slug: "donde-comer-en-campo-de-criptana", slugEn: "where-to-eat-in-campo-de-criptana", nearbySlug: "casa-rural-cerca-de-campo-de-criptana" },
   { key: "comerSocuellamos", slug: "donde-comer-en-socuellamos", slugEn: "where-to-eat-in-socuellamos", nearbySlug: "casa-rural-cerca-de-socuellamos" },
+  { key: "comerCriptana", slug: "donde-comer-en-campo-de-criptana", slugEn: "where-to-eat-in-campo-de-criptana", nearbySlug: "casa-rural-cerca-de-campo-de-criptana" },
 ];
 
 export const eatTowns: EatTown[] = allEatTowns.filter(

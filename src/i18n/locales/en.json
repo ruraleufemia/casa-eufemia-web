@@ -1087,7 +1087,7 @@
     "h1": "Where to eat and what to do in Tomelloso and Campo de Criptana",
     "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
     "seeTitle": "What to see and do",
-    "eatTitle": "Restaurants and local food in Arenales, Tomelloso and Campo de Criptana",
+    "eatTitle": "Restaurants and local food in Arenales, Tomelloso, Socuéllamos and Campo de Criptana",
     "eatIntro": "When you do not feel like lighting the grill, the area offers wonderful La Mancha cooking to share as a group or with children. As your host, I share my personal recommendations: inns with large dining rooms, pleasant terraces and home-style set menus, plus places where you can order takeaway to enjoy in the courtyard.",
     "ctaTitle": "Shall we plan your getaway?",
     "ctaText": "Check the free dates and book directly with me.",
@@ -1125,40 +1125,7 @@
         "text": "70 km away: they will take your breath away."
       }
     ],
-    "eat": [
-      {
-        "name": "El Lerele pool bar",
-        "text": "It is the only bar in the village: advance booking required."
-      },
-      {
-        "name": "La Antigua Restaurante & Bar",
-        "text": "A restaurant and bar serving seasonal La Mancha cooking, in a traditional Castilian house in the centre of Tomelloso."
-      },
-      {
-        "name": "Restaurante La Parrilla",
-        "text": "A restaurant specialising in chargrilled meat and La Mancha cooking, in Tomelloso."
-      },
-      {
-        "name": "Pizzería Marquinetti",
-        "text": "In Tomelloso, a haute cuisine pizzeria recommended by the Repsol Guide."
-      },
-      {
-        "name": "Restaurante Las Musas",
-        "text": "In Campo de Criptana, next to the windmills."
-      },
-      {
-        "name": "Restaurante Epílogo",
-        "text": "In Tomelloso, with one Michelin star."
-      },
-      {
-        "name": "Tomelloso Food Market",
-        "text": "A restored retail, food and cultural space in the city centre, combining traditional fresh-produce shopping with dining, a wine bar and events."
-      },
-      {
-        "name": "Tapería EGB",
-        "text": "In Tomelloso: tapas in an 80s-themed setting, with a terrace."
-      }
-    ],
+    "eat": [],
     "eatNote": "Rather stay in? The house has a barbecue and a wood-fired oven."
   },
   "quick": {
@@ -1179,5 +1146,27 @@
       "title": "Meeting point",
       "text": "Friends and family get-togethers, halfway for everyone"
     }
+  },
+  "comerArenales": {
+    "breadcrumb": "Where to eat in Arenales de San Gregorio",
+    "seoTitle": "Where to eat in Arenales de San Gregorio",
+    "seoDescription": "Where to eat and shop in Arenales de San Gregorio: El Lerele pool bar, the village shop and tobacconist. Tips from Casa Rural Eufemia.",
+    "seoKeywords": "where to eat in Arenales de San Gregorio, bar Arenales de San Gregorio, shop Arenales de San Gregorio",
+    "h1": "Where to eat in Arenales de San Gregorio",
+    "lead": "I'm Silvia, from Casa Rural Eufemia. Arenales is a small, quiet village: this is what you have right here, a short walk from the house.",
+    "places": [
+      {
+        "name": "El Lerele pool bar",
+        "text": "It is the only bar in the village: advance booking required."
+      },
+      {
+        "name": "The village shop and tobacconist",
+        "text": "There is one shop, for groceries and household goods, and one tobacconist, both open Monday to Saturday mornings only. If you come for a weekend, shop on Saturday morning; otherwise, buy what you need on the way. And if I can help with anything, just tell me."
+      }
+    ],
+    "note": "Rather stay in? The house has a barbecue and a wood-fired oven in the patio.",
+    "morePlans": "See what else to do in the area",
+    "ctaTitle": "Where to stay in Arenales de San Gregorio?",
+    "ctaText": "A whole house for 8 with a private pool. Check the free dates and book direct with me."
   }
 }

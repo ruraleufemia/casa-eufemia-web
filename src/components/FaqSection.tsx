@@ -49,6 +49,10 @@ const FaqSection = () => {
             answer: "During your stay you can plan visits to Tomelloso, the Campo de Criptana windmills, Argamasilla de Alba and the Lagunas de Ruidera, combining nature, gastronomy and La Mancha culture.",
           },
           {
+            question: "Are there shops in the village?",
+            answer: "Yes. Arenales has one shop, for groceries and household goods, and one tobacconist, both open Monday to Saturday mornings only. If you come for a weekend, do your shopping on Saturday morning; otherwise, stop on the way and buy what you need before you arrive. And if I can help with anything, just tell me.",
+          },
+          {
             question: "How can I check availability and prices?",
             answer: "You can check availability and prices on the pricing page, via WhatsApp or by sending a booking request through the website contact form.",
           },
@@ -90,6 +94,10 @@ const FaqSection = () => {
           {
             question: "¿Qué se puede visitar cerca de Arenales de San Gregorio?",
             answer: "A menos de 20 minutos en coche tenéis planes ideales para todas las edades: los famosos molinos de viento de Campo de Criptana y las bodegas y cuevas subterráneas de Tomelloso. Y algo más lejos, las cascadas y rutas de naturaleza de las Lagunas de Ruidera. Como anfitriona, os ayudo a organizar vuestra ruta según los días que vengáis.",
+          },
+          {
+            question: "¿Hay tiendas en el pueblo?",
+            answer: "Sí. En Arenales hay una tienda, de alimentación y droguería, y un estanco, los dos abiertos solo de lunes a sábado por la mañana. Si venís un fin de semana, aprovechad el sábado por la mañana para hacer las compras. Si no, mejor que paréis de camino y compréis lo que necesitéis antes de llegar. Y si puedo, os ayudo en lo que haga falta.",
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",

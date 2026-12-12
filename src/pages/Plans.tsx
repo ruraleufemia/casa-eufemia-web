@@ -102,20 +102,26 @@ const Plans = () => {
                 {block.id === "donde-comer" && copy.eatIntro && (
                   <p className="-mt-2 mb-6 font-light leading-relaxed text-muted-foreground">{copy.eatIntro}</p>
                 )}
-                <ul className="space-y-4">
-                  {block.items.map((plan) => (
-                    <li className="rounded-lg border border-border bg-card p-5" key={plan.name}>
-                      <h3 className="font-medium text-foreground">{plan.name}</h3>
-                      <p className="mt-1 font-light leading-relaxed text-muted-foreground">{plan.text}</p>
-                    </li>
-                  ))}
-                </ul>
+                {block.items.length > 0 && (
+                  <ul className="space-y-4">
+                    {block.items.map((plan) => (
+                      <li className="rounded-lg border border-border bg-card p-5" key={plan.name}>
+                        <h3 className="font-medium text-foreground">{plan.name}</h3>
+                        <p className="mt-1 font-light leading-relaxed text-muted-foreground">{plan.text}</p>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {block.id === "donde-comer" && (
-                  <ul className="mt-4 space-y-2">
+                  <ul className="space-y-3">
                     {eatTowns.map((town) => (
                       <li key={town.key}>
-                        <Link to={ruta(`/${town.slug}`)} className="text-primary underline underline-offset-4">
-                          {t(`${town.key}.breadcrumb`)}
+                        <Link
+                          to={ruta(`/${town.slug}`)}
+                          className="flex h-full items-center justify-between rounded-lg border border-border bg-card p-5 font-medium text-primary transition-colors hover:border-primary"
+                        >
+                          <span>{t(`${town.key}.breadcrumb`)}</span>
+                          <span aria-hidden="true" className="ml-3">→</span>
                         </Link>
                       </li>
                     ))}
