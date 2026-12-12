@@ -1168,5 +1168,111 @@
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir en Arenales de San Gregorio?",
     "ctaText": "Casa entera para 8 personas, con piscina privada. Consulta las fechas libres y reserva directamente conmigo."
+  },
+  "eventos": {
+    "breadcrumb": "Eventos 2027 en La Mancha",
+    "seoTitle": "Eventos 2027 en La Mancha: festivales, conciertos y deporte",
+    "seoDescription": "Viña Rock, FESTIAL!, Copa del Rey de balonmano, Festival de Almagro y más: los grandes eventos de 2027 cerca de Casa Rural Eufemia, casa para 8 con piscina.",
+    "seoKeywords": "eventos 2027 La Mancha, alojamiento Viña Rock 2027, alojamiento FESTIAL Alcázar de San Juan, dónde dormir Festival de Almagro 2027, casa rural para grupos Ciudad Real",
+    "imageAlt": "Grupo de amigos cenando de noche junto a la piscina de Casa Rural Eufemia",
+    "h1": "Eventos 2027 en La Mancha y dónde dormir para disfrutarlos",
+    "lead": "Festivales, conciertos y deporte cerca de Arenales de San Gregorio. Venís al evento y volvéis a descansar a una casa solo para vosotros.",
+    "intro": "2027 viene cargado en La Mancha. He reunido los eventos más importantes que ya tienen fecha, cerca de mi casa rural. Si vais en grupo, os sale mejor una casa entera para 8 que varias habitaciones de hotel: cocina, patio, barbacoa y piscina para vosotros, y sin vecinos de pared.",
+    "listTitle": "Calendario de eventos 2027",
+    "statusConfirmed": "Fecha confirmada",
+    "statusPending": "Fecha por confirmar",
+    "source": "Fuente",
+    "events": [
+      {
+        "name": "Viña Rock 2027",
+        "when": "29 y 30 de abril y 1 de mayo de 2027",
+        "where": "Villarrobledo (Albacete)",
+        "confirmed": true,
+        "text": "Uno de los festivales más grandes de España. En el primer avance del cartel están Mägo de Oz, Mala Rodríguez, Rulo y la Contrabanda, Hard GZ o Dubioza Kolektiv. Después de tres días de música, se agradece dormir en una cama de verdad y desayunar tranquilos en el patio.",
+        "sourceLabel": "La Ganzúa",
+        "sourceUrl": "https://www.laganzua.net/noticias/32866-el-festival-vina-rock-2027-desvela-parte-de-su-cartel-con-hard-gz-dubioza-kolektiv-o-rulo-y-la-contrabanda-a-la-cabeza"
+      },
+      {
+        "name": "FESTIAL! 2027",
+        "when": "20, 21 y 22 de mayo de 2027",
+        "where": "Alcázar de San Juan",
+        "confirmed": true,
+        "text": "Cuarta edición del festival de Alcázar, con La M.O.D.A., Leire Martínez, Alcalá Norte y Ruth en cabeza de cartel. Los conciertos grandes son en el polideportivo municipal, y hay actividades en el auditorio y en la Plaza de España, algunas gratis.",
+        "sourceLabel": "MiCiudadReal.es",
+        "sourceUrl": "https://www.miciudadreal.es/2026/12/03/festial-2027-presenta-su-cartel-con-la-m-o-d-a-leire-martinez-y-alcala-norte-y-anuncia-una-sorpresa-para-reyes/"
+      },
+      {
+        "name": "Copa del Rey de Balonmano 2027 (fase final)",
+        "when": "Junio de 2027 (días por confirmar)",
+        "where": "Quijote Arena, Ciudad Real",
+        "confirmed": false,
+        "text": "Ciudad Real vuelve a ser la capital del balonmano con la fase final de la Copa del Rey. Ideal para venir con la familia o con el equipo y aprovechar el resto del fin de semana en La Mancha.",
+        "sourceLabel": "Lanza",
+        "sourceUrl": "https://www.lanzadigital.com/provincia/ciudad-real/ciudad-real-toma-el-testigo-de-alicante-como-sede-de-la-copa-del-rey-de-balonmano-2027/"
+      },
+      {
+        "name": "Campeonato de España Máster de Verano de Natación",
+        "when": "Del 24 al 27 de junio de 2027 (fechas provisionales)",
+        "where": "Ciudad Real",
+        "confirmed": false,
+        "text": "Nadadores máster de toda España compiten en Ciudad Real. Si venís con el club, la casa tiene sitio para 8 y piscina propia para soltar las piernas.",
+        "sourceLabel": "Lanza",
+        "sourceUrl": "https://www.lanzadigital.com/provincia/ciudad-real/ciudad-real-acogera-el-campeonato-de-espana-master-de-verano-en-2027/"
+      },
+      {
+        "name": "Festival Internacional de Teatro Clásico de Almagro (50.ª edición)",
+        "when": "Julio de 2027 (fechas por anunciar)",
+        "where": "Almagro",
+        "confirmed": false,
+        "text": "El festival cumple 50 años y está declarado acontecimiento de excepcional interés público. Teatro del Siglo de Oro en el Corral de Comedias y en toda la villa. En cuanto se publiquen las fechas, las pondré aquí.",
+        "sourceLabel": "Festival de Almagro",
+        "sourceUrl": "https://www.festivaldealmagro.com/wp-content/uploads/2026/07/28_28-07-2026_NP-Balance-y-conclusiones-de-Almagro49.pdf"
+      },
+      {
+        "name": "10K Ciudad de Tomelloso",
+        "when": "Domingo 3 de octubre de 2027",
+        "where": "Tomelloso",
+        "confirmed": true,
+        "text": "Carrera popular del Circuito de Carreras Populares de Ciudad Real. Corréis por la mañana y por la tarde os espera una visita a las cuevas de Tomelloso o la puesta de sol en los molinos.",
+        "sourceLabel": "enTomelloso",
+        "sourceUrl": "https://entomelloso.com/tomelloso/la-10k-ciudad-de-tomelloso-ya-tiene-fecha-para-2027/548850/"
+      }
+    ],
+    "yearTitle": "Y además, cada año",
+    "year": [
+      {
+        "name": "Semana Santa",
+        "text": "En 2027 cae del 21 al 28 de marzo. Buen momento para conocer los pueblos de La Mancha con tiempo suave."
+      },
+      {
+        "name": "Vendimia",
+        "text": "En septiembre se vendimia en toda la comarca. Si os quedáis 5 noches o más, una de las experiencias que podéis elegir es la agrícola."
+      }
+    ],
+    "whyTitle": "Por qué dormir en Casa Rural Eufemia si venís a un evento",
+    "why": [
+      "Casa entera para 8 personas: un solo precio para todo el grupo.",
+      "Aparcamiento siempre en la puerta, para ir y volver en coche sin líos.",
+      "Piscina privada, barbacoa y horno tradicional para los días sin evento.",
+      "En el centro de La Mancha, cerca de Tomelloso, Campo de Criptana, Alcázar de San Juan y Villarrobledo.",
+      "Trato directo conmigo: si necesitáis entrar antes o salir más tarde, preguntadme."
+    ],
+    "note": "Las fechas son las que han publicado los organizadores. Os recomiendo comprobarlas en su web antes de reservar, sobre todo las que aún están por confirmar.",
+    "ctaTitle": "¿Venís a alguno de estos eventos?",
+    "ctaText": "Mirad las fechas libres o escribidme y os guardo la casa.",
+    "faqs": [
+      {
+        "question": "¿Dónde dormir para ir al Viña Rock 2027?",
+        "answer": "Casa Rural Eufemia está en Arenales de San Gregorio, en el centro de La Mancha y cerca de Villarrobledo. Es una casa entera para hasta 8 personas, perfecta para un grupo de amigos que quiera descansar bien entre jornada y jornada."
+      },
+      {
+        "question": "¿Hay alojamiento cerca de Alcázar de San Juan para el FESTIAL! 2027?",
+        "answer": "Sí. Mi casa rural está muy cerca de Alcázar de San Juan, con aparcamiento en la puerta, piscina privada y barbacoa. Es mejor reservar pronto, porque esos fines de semana se llenan."
+      },
+      {
+        "question": "¿La casa se alquila entera?",
+        "answer": "Sí, siempre entera y solo para vuestro grupo: tres dormitorios, cocina, salón, patio, piscina y barbacoa. Es una casa para familias y grupos tranquilos, no para fiestas."
+      }
+    ]
   }
 }

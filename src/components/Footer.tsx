@@ -64,6 +64,7 @@ const Footer = () => {
     { to: ruta("/experiencias-manchegas"), label: t("experiences.breadcrumb") },
     { to: ruta("/que-ver-cerca"), label: t("nearbySights.breadcrumb") },
     { to: ruta("/ruta-del-quijote-en-3-dias"), label: lang === "en" ? "Don Quixote Route in 3 days" : "Ruta del Quijote en 3 días" },
+    { to: ruta("/eventos-2027-la-mancha"), label: t("eventos.breadcrumb") },
     { to: ruta("/casa-rural-que-admite-perros"), label: t("dogs.breadcrumb") },
     // Los pueblos salen de su propia lista: así, al añadir uno nuevo, el pie
     // lo enlaza solo y no hay que acordarse de tocar esto.

@@ -112,6 +112,25 @@ const Plans = () => {
                     ))}
                   </ul>
                 )}
+                {block.id === "que-hacer" && (
+                  <ul className="mt-6 space-y-3">
+                    {[
+                      { to: "/ruta-del-quijote-en-3-dias", label: isEnglish ? "Don Quixote Route in 3 days" : "Ruta del Quijote en 3 días" },
+                      { to: "/que-ver-cerca", label: t("nearbySights.breadcrumb") },
+                      { to: "/eventos-2027-la-mancha", label: t("eventos.breadcrumb") },
+                    ].map((link) => (
+                      <li key={link.to}>
+                        <Link
+                          to={ruta(link.to)}
+                          className="flex h-full items-center justify-between rounded-lg border border-border bg-card p-5 font-medium text-primary transition-colors hover:border-primary"
+                        >
+                          <span>{link.label}</span>
+                          <span aria-hidden="true" className="ml-3">→</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {block.id === "donde-comer" && (
                   <ul className="space-y-3">
                     {eatTowns.map((town) => (

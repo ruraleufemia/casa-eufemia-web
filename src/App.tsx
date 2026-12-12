@@ -24,6 +24,7 @@ import Plans from "./pages/Plans";
 import EatTown from "./pages/EatTown";
 import Legal from "./pages/Legal";
 import RutaQuijote from "./pages/RutaQuijote";
+import Events2027 from "./pages/Events2027";
 import { eatTowns } from "@/data/eatTowns";
 import Experiences from "./pages/Experiences";
 import NearbySights from "./pages/NearbySights";
@@ -35,6 +36,7 @@ import {
   PLANS_SLUG,
   NEARBY_SIGHTS_SLUG,
   RUTA_QUIJOTE_SLUG,
+  EVENTS_SLUG,
   POOL_BBQ_SLUG,
 } from "@/lib/slugs";
 import { nearbyTowns } from "@/data/nearbyTowns";
@@ -88,6 +90,8 @@ export const AppRoutes = () => {
         <Route path="/aviso-legal" element={<Legal />} />
         <Route path={`/${RUTA_QUIJOTE_SLUG}`} element={<RutaQuijote />} />
         <Route path="/en/don-quixote-route-3-days" element={<RutaQuijote />} />
+        <Route path={`/${EVENTS_SLUG}`} element={<Events2027 />} />
+        <Route path="/en/la-mancha-events-2027" element={<Events2027 />} />
         <Route path="/en/legal-notice" element={<Legal />} />
         {eatTowns.map((town) => (
           <Route key={town.slug} path={`/${town.slug}`} element={<EatTown town={town} />} />

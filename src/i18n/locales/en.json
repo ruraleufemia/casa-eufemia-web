@@ -1168,5 +1168,111 @@
     "morePlans": "See what else to do in the area",
     "ctaTitle": "Where to stay in Arenales de San Gregorio?",
     "ctaText": "A whole house for 8 with a private pool. Check the free dates and book direct with me."
+  },
+  "eventos": {
+    "breadcrumb": "La Mancha events 2027",
+    "seoTitle": "La Mancha events 2027: festivals, concerts and sport",
+    "seoDescription": "Viña Rock, FESTIAL!, the Copa del Rey handball finals, the Almagro Festival and more: the big 2027 events near Casa Rural Eufemia, a house for 8 with a pool.",
+    "seoKeywords": "La Mancha events 2027, Viña Rock 2027 accommodation, where to stay Almagro festival 2027, group rural house Ciudad Real",
+    "imageAlt": "Friends having dinner at night beside the pool at Casa Rural Eufemia",
+    "h1": "La Mancha events in 2027 and where to stay for them",
+    "lead": "Festivals, concerts and sport near Arenales de San Gregorio. Go to the event, then come back to a house that is all yours.",
+    "intro": "2027 is a busy year in La Mancha. I have gathered the biggest events that already have dates, close to my rural house. For a group, a whole house for 8 works out better than several hotel rooms: kitchen, courtyard, barbecue and pool just for you.",
+    "listTitle": "2027 events calendar",
+    "statusConfirmed": "Date confirmed",
+    "statusPending": "Date to be confirmed",
+    "source": "Source",
+    "events": [
+      {
+        "name": "Viña Rock 2027",
+        "when": "29 and 30 April and 1 May 2027",
+        "where": "Villarrobledo (Albacete)",
+        "confirmed": true,
+        "text": "One of the biggest festivals in Spain. The first line-up announcement includes Mägo de Oz, Mala Rodríguez, Rulo y la Contrabanda, Hard GZ and Dubioza Kolektiv. After three days of music, a proper bed and a quiet breakfast in the courtyard feel great.",
+        "sourceLabel": "La Ganzúa",
+        "sourceUrl": "https://www.laganzua.net/noticias/32866-el-festival-vina-rock-2027-desvela-parte-de-su-cartel-con-hard-gz-dubioza-kolektiv-o-rulo-y-la-contrabanda-a-la-cabeza"
+      },
+      {
+        "name": "FESTIAL! 2027",
+        "when": "20, 21 and 22 May 2027",
+        "where": "Alcázar de San Juan",
+        "confirmed": true,
+        "text": "The fourth edition of the Alcázar festival, headlined by La M.O.D.A., Leire Martínez, Alcalá Norte and Ruth. The main concerts are at the municipal sports centre, with more activities at the auditorium and in Plaza de España, some of them free.",
+        "sourceLabel": "MiCiudadReal.es",
+        "sourceUrl": "https://www.miciudadreal.es/2026/12/03/festial-2027-presenta-su-cartel-con-la-m-o-d-a-leire-martinez-y-alcala-norte-y-anuncia-una-sorpresa-para-reyes/"
+      },
+      {
+        "name": "Copa del Rey handball finals 2027",
+        "when": "June 2027 (days to be confirmed)",
+        "where": "Quijote Arena, Ciudad Real",
+        "confirmed": false,
+        "text": "Ciudad Real hosts the final stage of the Spanish handball cup. Ideal for a family or team trip, with the rest of the weekend to enjoy La Mancha.",
+        "sourceLabel": "Lanza",
+        "sourceUrl": "https://www.lanzadigital.com/provincia/ciudad-real/ciudad-real-toma-el-testigo-de-alicante-como-sede-de-la-copa-del-rey-de-balonmano-2027/"
+      },
+      {
+        "name": "Spanish Masters Summer Swimming Championships",
+        "when": "24 to 27 June 2027 (provisional dates)",
+        "where": "Ciudad Real",
+        "confirmed": false,
+        "text": "Masters swimmers from all over Spain compete in Ciudad Real. Coming with your club? The house sleeps 8 and has its own pool.",
+        "sourceLabel": "Lanza",
+        "sourceUrl": "https://www.lanzadigital.com/provincia/ciudad-real/ciudad-real-acogera-el-campeonato-de-espana-master-de-verano-en-2027/"
+      },
+      {
+        "name": "Almagro International Classical Theatre Festival (50th edition)",
+        "when": "July 2027 (dates to be announced)",
+        "where": "Almagro",
+        "confirmed": false,
+        "text": "The festival turns 50. Golden Age theatre in the Corral de Comedias and all over town. I will add the dates as soon as they are published.",
+        "sourceLabel": "Festival de Almagro",
+        "sourceUrl": "https://www.festivaldealmagro.com/wp-content/uploads/2026/07/28_28-07-2026_NP-Balance-y-conclusiones-de-Almagro49.pdf"
+      },
+      {
+        "name": "10K Ciudad de Tomelloso",
+        "when": "Sunday 3 October 2027",
+        "where": "Tomelloso",
+        "confirmed": true,
+        "text": "A popular race in the Ciudad Real running circuit. Run in the morning, then visit the Tomelloso caves or watch the sunset at the windmills.",
+        "sourceLabel": "enTomelloso",
+        "sourceUrl": "https://entomelloso.com/tomelloso/la-10k-ciudad-de-tomelloso-ya-tiene-fecha-para-2027/548850/"
+      }
+    ],
+    "yearTitle": "And every year",
+    "year": [
+      {
+        "name": "Holy Week",
+        "text": "In 2027 it runs from 21 to 28 March, a lovely time to explore La Mancha's villages in mild weather."
+      },
+      {
+        "name": "Grape harvest",
+        "text": "In September the whole area harvests its grapes. Stay 5 nights or more and you can choose the farming experience."
+      }
+    ],
+    "whyTitle": "Why stay at Casa Rural Eufemia for an event",
+    "why": [
+      "A whole house for 8: one price for the whole group.",
+      "Parking always right at the door.",
+      "Private pool, barbecue and traditional oven for the days off.",
+      "In the heart of La Mancha, close to Tomelloso, Campo de Criptana, Alcázar de San Juan and Villarrobledo.",
+      "You deal directly with me: ask about early check-in or late check-out."
+    ],
+    "note": "Dates are those published by the organisers. Please check their websites before booking, especially those still to be confirmed.",
+    "ctaTitle": "Coming to one of these events?",
+    "ctaText": "Check the free dates or message me and I will hold the house for you.",
+    "faqs": [
+      {
+        "question": "Where to stay for Viña Rock 2027?",
+        "answer": "Casa Rural Eufemia is in Arenales de San Gregorio, in the heart of La Mancha and close to Villarrobledo. It is a whole house for up to 8 people, perfect for friends who want to rest well between festival days."
+      },
+      {
+        "question": "Is there accommodation near Alcázar de San Juan for FESTIAL! 2027?",
+        "answer": "Yes. My rural house is very close to Alcázar de San Juan, with parking at the door, a private pool and a barbecue. Book early: those weekends fill up."
+      },
+      {
+        "question": "Is the whole house rented?",
+        "answer": "Yes, always the whole house and only for your group: three bedrooms, kitchen, living room, courtyard, pool and barbecue. It is a house for families and quiet groups, not for parties."
+      }
+    ]
   }
 }

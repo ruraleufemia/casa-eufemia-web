@@ -16,3 +16,4 @@ export const CENTRO_SLUG = "casa-rural-centro-de-espana";
 export const EXPERIENCES_SLUG = "experiencias-manchegas";
 export const NEARBY_SIGHTS_SLUG = "que-ver-cerca";
 export const RUTA_QUIJOTE_SLUG = "ruta-del-quijote-en-3-dias";
+export const EVENTS_SLUG = "eventos-2027-la-mancha";
