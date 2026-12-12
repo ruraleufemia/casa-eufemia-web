@@ -1274,5 +1274,9 @@
         "answer": "Sí, siempre entera y solo para vuestro grupo: tres dormitorios, cocina, salón, patio, piscina y barbacoa. Es una casa para familias y grupos tranquilos, no para fiestas."
       }
     ]
+  },
+  "share": {
+    "label": "Mándaselo a tu grupo",
+    "message": "Mirad esta casa rural para ir juntos: Casa Rural Eufemia, en La Mancha. Casa entera para 8, con piscina privada, barbacoa y horno de leña. ¿Qué os parece? 👉"
   }
 }
