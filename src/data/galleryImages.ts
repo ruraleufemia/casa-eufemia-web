@@ -18,7 +18,7 @@ export interface GalleryImage {
  * Las fotos de la casa, en tres secciones: la casa, el patio y la piscina, y
  * los alrededores. Ya en WebP y con nombres que Google Imágenes entiende.
  *
- * Reparto: patio 9, casa 12, alrededores 13.
+ * Reparto: patio 9, casa 12, alrededores 12.
  * Las seis primeras son las que se ven en la portada, así que van las que venden.
  */
 export const galleryImages: GalleryImage[] = [
@@ -218,15 +218,6 @@ export const galleryImages: GalleryImage[] = [
     height: 1066,
     alt: "Molinos de viento de Campo de Criptana, a 13 km de la casa rural",
     altEn: "The Campo de Criptana windmills, 13 km from the house",
-    category: "alrededores",
-  },
-  {
-    src: "/fotos/molino-atardecer-campo-de-criptana.webp",
-    srcSmall: "/fotos/molino-atardecer-campo-de-criptana-800.webp",
-    width: 1204,
-    height: 1600,
-    alt: "Molino de Campo de Criptana al atardecer",
-    altEn: "A Campo de Criptana windmill at sunset",
     category: "alrededores",
   },
   {
