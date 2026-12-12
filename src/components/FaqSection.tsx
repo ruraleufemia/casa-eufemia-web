@@ -50,7 +50,7 @@ const FaqSection = () => {
           },
           {
             question: "Are there shops in the village?",
-            answer: "Yes, but with short opening hours. Arenales has just one shop, for groceries and household goods, and one tobacconist, both open Monday to Saturday mornings only. Outside those hours nothing is open in the village except the bar, and the bar does not sell tobacco. If you come for a weekend, do your shopping on Saturday morning, or buy what you need on the way, before you arrive. And if I can help with anything, just tell me.",
+            answer: "Yes. Arenales has an old-style village shop that sells a bit of everything (groceries, household goods…) and a tobacconist. Both open Monday to Saturday, mornings only. If you arrive at Casa Eufemia on a Friday evening, say from Madrid, the only place open will be the village bar, which serves what you have there and does not sell tobacco. So I recommend doing your shopping on the way, or popping into the shop or the tobacconist on Saturday morning. Nothing else is open in the village for the rest of the weekend. Forgotten something? Message me and, if I can, I'll help you out.",
           },
           {
             question: "How can I check availability and prices?",
@@ -97,7 +97,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Hay tiendas en el pueblo?",
-            answer: "Sí, pero con horario corto. En Arenales hay una sola tienda, de alimentación y droguería, y un solo estanco, y los dos abren solo de lunes a sábado por la mañana. Fuera de ese horario no hay nada abierto en el pueblo salvo el bar, y en el bar no se vende tabaco. Si venís un fin de semana, aprovechad el sábado por la mañana para hacer las compras, o comprad lo que necesitéis de camino, antes de llegar. Y si puedo, os ayudo en lo que haga falta.",
+            answer: "Sí. Arenales tiene una tienda de las de siempre, donde encontrarás un poco de todo (alimentación, droguería…), y un estanco. Los dos abren de lunes a sábado, solo por la mañana. Si llegas a Casa Eufemia un viernes por la tarde, por ejemplo desde Madrid, solo encontrarás abierto el bar del pueblo, que sirve lo que se toma allí y no vende tabaco. Por eso te recomiendo hacer la compra de camino, o aprovechar el sábado por la mañana para pasar por la tienda o el estanco. El resto del fin de semana no hay nada más abierto en el pueblo. ¿Se te ha olvidado algo? Escríbeme y, si puedo, te echo una mano.",
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
