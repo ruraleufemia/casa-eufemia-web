@@ -50,7 +50,7 @@ const FaqSection = () => {
           },
           {
             question: "Are there shops in the village?",
-            answer: "Yes. Arenales has one shop, for groceries and household goods, and one tobacconist, both open Monday to Saturday mornings only. If you come for a weekend, do your shopping on Saturday morning; otherwise, stop on the way and buy what you need before you arrive. And if I can help with anything, just tell me.",
+            answer: "Yes, but with short opening hours. Arenales has just one shop, for groceries and household goods, and one tobacconist, both open Monday to Saturday mornings only. Outside those hours nothing is open in the village except the bar, and the bar does not sell tobacco. If you come for a weekend, do your shopping on Saturday morning, or buy what you need on the way, before you arrive. And if I can help with anything, just tell me.",
           },
           {
             question: "How can I check availability and prices?",
@@ -97,7 +97,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Hay tiendas en el pueblo?",
-            answer: "Sí. En Arenales hay una tienda, de alimentación y droguería, y un estanco, los dos abiertos solo de lunes a sábado por la mañana. Si venís un fin de semana, aprovechad el sábado por la mañana para hacer las compras. Si no, mejor que paréis de camino y compréis lo que necesitéis antes de llegar. Y si puedo, os ayudo en lo que haga falta.",
+            answer: "Sí, pero con horario corto. En Arenales hay una sola tienda, de alimentación y droguería, y un solo estanco, y los dos abren solo de lunes a sábado por la mañana. Fuera de ese horario no hay nada abierto en el pueblo salvo el bar, y en el bar no se vende tabaco. Si venís un fin de semana, aprovechad el sábado por la mañana para hacer las compras, o comprad lo que necesitéis de camino, antes de llegar. Y si puedo, os ayudo en lo que haga falta.",
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
