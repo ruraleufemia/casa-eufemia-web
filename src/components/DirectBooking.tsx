@@ -2,6 +2,7 @@ import { Check } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useLocalePath } from "@/hooks/useLocalePath";
+import ShareWhatsApp from "@/components/ShareWhatsApp";
 
 type CompareRow = { label: string; portals: string; direct: string };
 
@@ -10,7 +11,8 @@ type CompareRow = { label: string; portals: string; direct: string };
  *
  * Aquí está el precio "desde", que filtra curiosos y trae consultas más
  * serias, y la comparativa con los portales. Un solo botón, al calendario:
- * WhatsApp ya está en el botón flotante y no se repite.
+ * WhatsApp ya está en el botón flotante y no se repite. Debajo, en
+ * contorno, "Mándaselo a tu grupo", para que lo reenvíen a sus amigos.
  */
 const DirectBooking = ({ showCta = true }: { showCta?: boolean }) => {
   const { t } = useTranslation();
@@ -76,6 +78,7 @@ const DirectBooking = ({ showCta = true }: { showCta?: boolean }) => {
               >
                 {t("direct.cta")}
               </Link>
+              <ShareWhatsApp />
             </div>
           )}
         </div>

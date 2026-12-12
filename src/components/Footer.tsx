@@ -15,6 +15,7 @@ import { useTranslation } from "react-i18next";
 import { alternatePath, langOf, localizedPath } from "@/lib/locales";
 import { eatTowns } from "@/data/eatTowns";
 import { nearbyTowns } from "@/data/nearbyTowns";
+import ShareWhatsApp from "@/components/ShareWhatsApp";
 
 const GOOGLE_MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Casa+Rural+Eufemia,+Calle+Juan+Jos%C3%A9+Jim%C3%A9nez+4,+13619+Arenales+de+San+Gregorio,+Ciudad+Real,+Espa%C3%B1a";
@@ -108,6 +109,7 @@ const Footer = () => {
                 <CalendarCheck2 className="h-4 w-4" />
                 {copy.availability}
               </Link>
+              <ShareWhatsApp className="rounded-full border-background/40 px-5 text-background" />
             </div>
           </div>
 
@@ -192,7 +194,7 @@ const Footer = () => {
                 href="https://www.facebook.com/profile.php?id=61579453261697"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mr-3 flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground"
+                className="mr-3 flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-background/60 hover:bg-background/10 hover:text-background"
                 aria-label="Facebook"
               >
                 <Facebook className="h-5 w-5" />
@@ -201,7 +203,7 @@ const Footer = () => {
                 href="https://www.instagram.com/casa_eufemia"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mr-3 flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground"
+                className="mr-3 flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-background/60 hover:bg-background/10 hover:text-background"
                 aria-label="Instagram"
               >
                 <Instagram className="h-5 w-5" />
@@ -210,7 +212,7 @@ const Footer = () => {
                 href="https://www.tiktok.com/@casa_eufemia"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-background/60 hover:bg-background/10 hover:text-background"
                 aria-label="TikTok"
               >
                 <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
