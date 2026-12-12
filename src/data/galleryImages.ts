@@ -18,7 +18,7 @@ export interface GalleryImage {
  * Las fotos de la casa, en tres secciones: la casa, el patio y la piscina, y
  * los alrededores. Ya en WebP y con nombres que Google Imágenes entiende.
  *
- * Reparto: patio 9, casa 11, alrededores 13.
+ * Reparto: patio 10, casa 14, alrededores 14.
  * Las seis primeras son las que se ven en la portada, así que van las que venden.
  */
 export const galleryImages: GalleryImage[] = [
@@ -64,7 +64,7 @@ export const galleryImages: GalleryImage[] = [
     width: 1200,
     height: 800,
     alt: "Salón de la casa con vigas de madera",
-    altEn: "Living room with the fire lit and wooden beams",
+    altEn: "Living room with wooden beams",
     category: "casa",
   },
   {
@@ -113,6 +113,15 @@ export const galleryImages: GalleryImage[] = [
     category: "patio",
   },
   {
+    src: "/fotos/parra-uvas-patio.webp",
+    srcSmall: "/fotos/parra-uvas-patio-800.webp",
+    width: 1200,
+    height: 800,
+    alt: "Parra con racimos de uvas en el patio de la casa rural",
+    altEn: "Grapevine heavy with grapes in the courtyard",
+    category: "patio",
+  },
+  {
     src: "/fotos/aseo-piscina.webp",
     srcSmall: "/fotos/aseo-piscina-800.webp",
     width: 1086,
@@ -137,6 +146,15 @@ export const galleryImages: GalleryImage[] = [
     height: 1086,
     alt: "Cocina equipada de la casa rural, con todo para cocinar en familia",
     altEn: "A fully equipped kitchen, with everything for cooking together",
+    category: "casa",
+  },
+  {
+    src: "/fotos/salon-comedor-rustico.webp",
+    srcSmall: "/fotos/salon-comedor-rustico-800.webp",
+    width: 1200,
+    height: 900,
+    alt: "Salón comedor rústico con mesa de madera y aparador",
+    altEn: "Rustic living and dining room with a wooden table and dresser",
     category: "casa",
   },
   {
@@ -167,12 +185,12 @@ export const galleryImages: GalleryImage[] = [
     category: "casa",
   },
   {
-    src: "/fotos/dormitorio-dos-camas.webp",
-    srcSmall: "/fotos/dormitorio-dos-camas-800.webp",
-    width: 1600,
-    height: 1200,
-    alt: "Dormitorio con dos camas individuales",
-    altEn: "A bedroom with two single beds",
+    src: "/fotos/dormitorio-dos-camas-comunicado.webp",
+    srcSmall: "/fotos/dormitorio-dos-camas-comunicado-800.webp",
+    width: 1200,
+    height: 800,
+    alt: "Dormitorio con dos camas individuales, comunicado con el dormitorio de matrimonio",
+    altEn: "Bedroom with two single beds, connected to the double bedroom",
     category: "casa",
   },
   {
@@ -191,6 +209,24 @@ export const galleryImages: GalleryImage[] = [
     height: 1086,
     alt: "Baño completo de la casa rural",
     altEn: "One of the two full bathrooms",
+    category: "casa",
+  },
+  {
+    src: "/fotos/bano-completo-vigas-madera.webp",
+    srcSmall: "/fotos/bano-completo-vigas-madera-800.webp",
+    width: 1200,
+    height: 900,
+    alt: "Baño completo con vigas de madera y azulejo manchego",
+    altEn: "Full bathroom with wooden beams and La Mancha tiles",
+    category: "casa",
+  },
+  {
+    src: "/fotos/bano-ducha-ras-de-suelo.webp",
+    srcSmall: "/fotos/bano-ducha-ras-de-suelo-800.webp",
+    width: 1200,
+    height: 900,
+    alt: "Baño con ducha a ras de suelo y barra de apoyo",
+    altEn: "Bathroom with a step-free shower and a grab bar",
     category: "casa",
   },
   {
