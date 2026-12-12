@@ -96,7 +96,9 @@
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
     "imageCaption": "Silvia y Maya te dan la bienvenida",
-    "tagline": "Donde nacen los recuerdos"
+    "tagline": "Donde nacen los recuerdos",
+    "priceFrom": "Desde 25 €",
+    "priceUnit": "por persona y noche, según temporada"
   },
   "about": {
     "title": "Te doy la bienvenida",

@@ -53,7 +53,12 @@ const Hero = () => {
         <p className="mt-5 max-w-[56ch] text-base font-light leading-relaxed text-primary-foreground/90 sm:text-lg">
           {t("hero.lead")}
         </p>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+        {/* Precio orientativo, decidido por Silvia. */}
+        <p className="mt-5 font-display text-2xl font-light text-secondary sm:text-3xl">
+          {t("hero.priceFrom")}{" "}
+          <span className="font-sans text-base font-light text-primary-foreground/90 sm:text-lg">{t("hero.priceUnit")}</span>
+        </p>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
           <Link
             to={`${ruta("/pricing")}#disponibilidad`}
             className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"

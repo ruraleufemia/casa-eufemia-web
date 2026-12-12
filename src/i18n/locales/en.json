@@ -96,7 +96,9 @@
     "ctaGallery": "See the house",
     "imageAlt": "Private pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
     "imageCaption": "Silvia and Maya welcome you",
-    "tagline": "Where memories are made"
+    "tagline": "Where memories are made",
+    "priceFrom": "From €25",
+    "priceUnit": "per person per night, depending on the season"
   },
   "about": {
     "title": "Welcome",
