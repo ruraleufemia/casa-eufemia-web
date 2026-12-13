@@ -40,7 +40,7 @@ const Gallery = () => {
         description={seo.description}
         url="/gallery"
         keywords={seo.keywords}
-        image="/galeria/casa-rural-piscina-privada-ciudad-real.jpg"
+        image="/og/casa-rural-eufemia-piscina-jardin.jpg"
       />
       <div className="min-h-screen flex flex-col">
         <Navbar />
