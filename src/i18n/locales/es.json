@@ -51,7 +51,7 @@
         "text": "Está junto a los molinos, en lo alto de la sierra. Es el que recomiendo en Campo de Criptana: comer allí y quedarse a ver la puesta de sol entre los molinos."
       }
     ],
-    "note": "¿Preferís no salir? En casa tenéis barbacoa y nuestro horno tradicional.",
+    "note": "¿Preferís no salir? En casa tenéis barbacoa y, bajo petición, nuestro horno tradicional.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir cerca de los molinos?",
     "ctaText": "Casa entera para 8 personas, con piscina privada, a 13 km de Campo de Criptana. Consulta las fechas libres y reserva directamente conmigo."
@@ -105,7 +105,7 @@
     "title": "Te doy la bienvenida",
     "welcomeHeading": "La casa de mi abuela, para que la disfrutéis vosotros",
     "welcomeP1": "Ahora la alquilo entera: durante unos días es vuestra, sin compartir la piscina ni la mesa del patio con nadie.",
-    "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa, nuestro horno tradicional y la piscina.",
+    "welcomeP2": "Está todo en una sola planta: tres dormitorios, dos baños, salón manchego y una cocina en la que de verdad se puede cocinar. Fuera tenéis el patio con sus mesas de piedra, el jardín, la barbacoa, nuestro horno tradicional (bajo petición) y la piscina.",
     "welcomeP3": "Estamos en Arenales de San Gregorio, cerca de Tomelloso y de Campo de Criptana. Te ayudo a cuadrar las fechas y a decidir qué merece la pena según cuándo vengáis.",
     "welcomeSignoff": "Casa Eufemia. Donde nacen los recuerdos.",
     "welcomeImage": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
@@ -142,7 +142,7 @@
     "kitchenDesc": "Completamente equipada con electrodomésticos",
     "entertainment": "TV y entretenimiento",
     "entertainmentDesc": "TV en salón y juegos de mesa",
-    "outdoor": "Porche con barbacoa y horno tradicional de leña",
+    "outdoor": "Porche con barbacoa y horno tradicional de leña (bajo petición)",
     "outdoorDesc": "Patio con mesas de piedra y mobiliario de jardín",
     "bathroomsTitle": "Dos baños",
     "bathroomsDesc": "Uno completo dentro de la casa y otro en el patio, junto a la piscina, que se usa para la piscina y para la casa.",
@@ -239,7 +239,7 @@
         "Aparcamiento gratis en la puerta"
       ],
       "extraTitle": "Aparte",
-      "extra": "La leña del horno y el carbón de la barbacoa llevan suplemento si os los dejo preparados; también podéis traerlos vosotros."
+      "extra": "El horno de leña se usa bajo petición y con suplemento: avisadnos al reservar, porque lo preparamos con las vasijas de barro y todo lo necesario. Si queréis, también os dejamos el carbón para la barbacoa, con suplemento."
     },
     "perks": [
       "Precio final sin comisiones ni recargos de plataformas externas.",
@@ -407,7 +407,7 @@
       "bullets": [
         "Casa completa para tu grupo, en una sola planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de uso exclusivo, jardín y patio con mesas de piedra.",
-        "Barbacoa y nuestro horno tradicional en un porche cubierto, para comer al aire libre.",
+        "Barbacoa y nuestro horno tradicional (bajo petición, con suplemento) en un porche cubierto, para comer al aire libre.",
         "Aparcamiento gratis en la misma puerta, sin buscar sitio al volver de los molinos.",
         "Tranquilidad de pueblo y, aun así, los molinos a un paseo en coche.",
         "Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia)."
@@ -450,7 +450,7 @@
       "bullets": [
         "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada, jardín y patio manchego con mesas de piedra.",
-        "Para asar a la leña en el patio: barbacoa y horno tradicional bajo porche, que es donde se acaban haciendo las sobremesas.",
+        "Para asar a la leña en el patio: barbacoa y horno tradicional (bajo petición, con suplemento) bajo porche, que es donde se acaban haciendo las sobremesas.",
         "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
         "Aparcamiento gratuito en la puerta y pueblo tranquilo para dormir.",
         "Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia)."
@@ -493,7 +493,7 @@
       "bullets": [
         "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
         "Piscina privada de cloración salina, que no pica en los ojos ni reseca la piel.",
-        "Barbacoa y horno tradicional bajo porche, para las sobremesas largas.",
+        "Barbacoa y horno tradicional (bajo petición, con suplemento) bajo porche, para las sobremesas largas.",
         "Calefacción y estufa de pellets, para venir también en otoño e invierno, cuando las bodegas se visitan con calma.",
         "Aparcamiento gratis en la misma puerta: la casa da a dos calles.",
         "Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia)."
@@ -526,19 +526,19 @@
     "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid",
     "h1": "Vivienda manchega en una planta con piscina exclusiva, barbacoa y horno tradicional",
     "lead": "La piscina es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
-    "intro": "Una casa pensada para disfrutar juntos sin prisas ni horarios. El recinto exterior es totalmente privado y cerrado: mientras los pequeños juegan con seguridad en el patio o se bañan en la piscina, los adultos podéis preparar un buen asado en el horno de leña, hacer una paella o charlar bajo el porche cubierto.",
+    "intro": "Una casa pensada para disfrutar juntos sin prisas ni horarios. El recinto exterior es totalmente privado y cerrado: mientras los pequeños juegan con seguridad en el patio o se bañan en la piscina, los adultos podéis preparar un buen asado en el horno de leña (bajo petición), hacer una paella o charlar bajo el porche cubierto.",
     "poolTitle": "La piscina",
     "pool": "Es privada y de uso exclusivo de quien tiene la casa. Está en el jardín, a la vista desde el porche, así que puedes estar con los niños en el agua sin levantarte de la mesa. La temporada de baño va del 1 de mayo al 15 de octubre.",
     "bbqTitle": "La barbacoa y el horno de leña",
-    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña es bajo petición. La leña y el carbón podéis traerlos vosotros o, si queréis que os los deje preparados, llevan suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
+    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña se usa bajo petición y con suplemento: avisadnos al reservar, porque lo preparamos con las vasijas de barro y todo lo necesario. Si queréis, también os dejamos el carbón para la barbacoa, con suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
     "bullets": [
       "Parcela cerrada de 290 m²: espacio exterior privado con mesas de piedra donde los niños corren sin peligro y los grupos disfrutan de sobremesas al aire libre.",
       "Piscina de uso exclusivo: perfecta para refrescarse en verano en total intimidad, cuidada para evitar irritaciones en la piel.",
-      "Porche con barbacoa y horno de leña: zona techada junto al fuego para cocinar en grupo protegido del sol o del relente.",
+      "Porche con barbacoa y horno de leña (bajo petición, con suplemento): zona techada junto al fuego para cocinar en grupo protegido del sol o del relente.",
       "Confort todo el año: climatización y estufa de pellets para el invierno, y juegos de mesa en el salón para las noches largas.",
       "Equipamiento práctico para 8 huéspedes: cocina completa para cocinar para muchos, conexión WiFi rápida y cuna lista sin coste adicional."
     ],
-    "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Si vais a usar el horno, avisadme al reservar: puedo dejaros la leña preparada, con suplemento, o la traéis vosotros.",
+    "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Si queréis usar el horno, pedídmelo al reservar: es siempre bajo petición y con suplemento.",
     "faqs": [
       {
         "question": "¿La piscina es privada o se comparte?",
@@ -550,7 +550,7 @@
       },
       {
         "question": "¿Hay horno de leña además de la barbacoa?",
-        "answer": "Sí, los dos están en el porche. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento. Si no lo has usado nunca, te explico cómo va al llegar."
+        "answer": "Sí, los dos están en el porche. El horno es siempre bajo petición y con suplemento: pídemelo al reservar. Si no lo has usado nunca, te explico cómo va al llegar."
       },
       {
         "question": "¿Hasta cuántas personas caben?",
@@ -640,7 +640,7 @@
     },
     "bbq": {
       "value": "Barbacoa",
-      "label": "y horno de leña"
+      "label": "y horno de leña bajo petición"
     },
     "stepFree": {
       "value": "Una sola planta",
@@ -706,7 +706,7 @@
     "tripTitle": "Cuánto se tarda de verdad",
     "bullets": [
       "176 kilómetros desde Madrid y poco más de dos horas en coche, sin pasar por montaña.",
-      "Barbacoa y nuestro horno tradicional bajo porche, para asar a la leña en el patio, que en un piso de Madrid no se puede. El horno es bajo petición: la leña podéis traerla vosotros o dejárosla yo preparada, con suplemento.",
+      "Barbacoa y nuestro horno tradicional bajo porche, para asar a la leña en el patio, que en un piso de Madrid no se puede. El horno es siempre bajo petición y con suplemento.",
       "También se puede venir en tren: hay directos entre Madrid-Atocha y Alcázar de San Juan en hora y media, unas diez veces al día. Si venís así, escríbeme y organizamos el último tramo.",
       "Los molinos de Campo de Criptana quedan a 13 kilómetros, menos de diez minutos.",
       "Tomelloso, con sus cuevas y sus bodegas, a un cuarto de hora.",
@@ -726,7 +726,7 @@
       },
       {
         "question": "¿Hay alguna casa rural con horno de leña cerca de Madrid?",
-        "answer": "Esta. Está a poco más de dos horas de Madrid y tiene nuestro horno tradicional y barbacoa bajo un porche cubierto, junto a la mesa. El horno es bajo petición: la leña la traéis vosotros o os la dejo preparada, con suplemento."
+        "answer": "Esta. Está a poco más de dos horas de Madrid y tiene nuestro horno tradicional y barbacoa bajo un porche cubierto, junto a la mesa. El horno es siempre bajo petición y con suplemento."
       },
       {
         "question": "¿Es una casa buena para niños pequeños?",
@@ -1059,7 +1059,7 @@
     "block3": [
       {
         "title": "Comidas largas junto al fuego.",
-        "text": "Encended la barbacoa o el horno tradicional de leña bajo el porche cubierto mientras ponéis al día todas las historias pendientes."
+        "text": "Encended la barbacoa o, si lo habéis pedido, el horno tradicional de leña bajo el porche cubierto mientras ponéis al día todas las historias pendientes."
       },
       {
         "title": "Piscina privada y sobremesas al aire libre.",
@@ -1123,7 +1123,7 @@
       }
     ],
     "eat": [],
-    "eatNote": "¿Preferís no salir? Tenéis barbacoa y nuestro horno tradicional en el patio."
+    "eatNote": "¿Preferís no salir? Tenéis barbacoa y, bajo petición, nuestro horno tradicional en el patio."
   },
   "quick": {
     "title": "¿Qué estás buscando?",
@@ -1161,7 +1161,7 @@
         "text": "Arenales de San Gregorio tiene una tienda de las de siempre, donde encontrarás un poco de todo (alimentación, droguería…), y un estanco. Los dos abren de lunes a sábado, solo por la mañana. Si llegas a mi casa rural un viernes por la tarde, por ejemplo desde Madrid, solo encontrarás abierto el bar del pueblo, que sirve lo que se toma allí y no vende tabaco. Por eso te recomiendo hacer la compra de camino, o aprovechar el sábado por la mañana para pasar por la tienda o el estanco. El resto del fin de semana no hay nada más abierto en el pueblo. ¿Se te ha olvidado algo? Escríbeme y, si puedo, te echo una mano."
       }
     ],
-    "note": "¿Preferís no salir? Tenéis barbacoa y nuestro horno tradicional en el patio.",
+    "note": "¿Preferís no salir? Tenéis barbacoa y, bajo petición, nuestro horno tradicional en el patio.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir en Arenales de San Gregorio?",
     "ctaText": "Casa entera para 8 personas, con piscina privada. Consulta las fechas libres y reserva directamente conmigo."
@@ -1250,7 +1250,7 @@
     "why": [
       "Casa entera para 8 personas: un solo precio para todo el grupo.",
       "Aparcamiento siempre en la puerta, para ir y volver en coche sin líos.",
-      "Piscina privada, barbacoa y horno tradicional para los días sin evento.",
+      "Piscina privada, barbacoa y horno tradicional (bajo petición) para los días sin evento.",
       "En el centro de La Mancha, cerca de Tomelloso, Campo de Criptana, Alcázar de San Juan y Villarrobledo.",
       "Trato directo conmigo: si necesitáis entrar antes o salir más tarde, preguntadme."
     ],
