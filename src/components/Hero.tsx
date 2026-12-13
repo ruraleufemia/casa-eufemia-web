@@ -54,7 +54,7 @@ const Hero = () => {
         <p className="mt-5 max-w-[56ch] text-base font-light leading-relaxed text-primary-foreground/90 sm:text-lg">
           {t("hero.lead")}
         </p>
-        <p className="mt-2 text-sm font-light text-primary-foreground/90 sm:text-base">{t("hero.wholeHouse")}</p>
+        <p className="mt-5 text-sm font-light text-primary-foreground/90 sm:text-base">{t("hero.wholeHouse")}</p>
         <p className="mt-1 text-sm font-light sm:text-base">
           <Link to={ruta("/experiencias-manchegas")} className="text-secondary underline underline-offset-4 hover:text-secondary/85">
             {t("hero.giftExperience")}
