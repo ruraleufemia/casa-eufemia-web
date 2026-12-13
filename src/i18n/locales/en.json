@@ -101,7 +101,7 @@
     "priceUnit": "per person per night, depending on the season",
     "wholeHouse": "You rent the whole house, never single rooms. Minimum 2 nights.",
     "giftExperience": "Book direct for 5 nights or more: a free experience (food, culture, wine cave…)",
-    "guarantees": ["Deal directly with Silvia", "No commission", "Flexible check-in times", "Free pet on request"]
+    "guarantees": ["Deal directly with Silvia", "No commission", "Flexible check-in times", "Pets welcome"]
   },
   "about": {
     "title": "Welcome",
@@ -149,7 +149,7 @@
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "A full bathroom inside the house and another in the courtyard, next to the pool, used for both the pool and the house.",
     "petsTitle": "Pet friendly",
-    "petsDesc": "One pet free if you book directly, by prior arrangement.",
+    "petsDesc": "Pets welcome on request (20 € supplement).",
     "poolBbqLink": "See the pool, the barbecue and the wood oven",
     "cribTitle": "Free cot",
     "cribDesc": "Tell me when you book and I'll have it ready."
@@ -238,7 +238,6 @@
         "Pellets for the stove",
         "Free cot, on request",
         "Welcome gift",
-        "1 free pet when booking direct, on request",
         "Free parking at the door"
       ],
       "extraTitle": "Extra",
@@ -248,7 +247,7 @@
       "Final price with no commission or booking-site surcharges.",
       "A strategic location halfway between Madrid, Andalusia and the Valencia region, so groups coming from different cities can meet easily.",
       "Flexible check-in and check-out times, subject to availability, to make the most of your weekend.",
-      "Free cot and 1 pet included at no extra cost, with prior notice.",
+      "Free cot with prior notice. Pets welcome on request (20 € supplement).",
       "A La Mancha experience of your choice, on me, for stays of 5 nights or more."
     ],
     "directBookingNote": "We improve prices and conditions for direct bookings",
@@ -260,7 +259,7 @@
     "exactTitle": "The exact price for your dates",
     "exactText": "Choose your dates and the number of guests to see the price and whether the house is free. You can book from there too.",
     "exactCta": "See price and book",
-    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability, one pet free on request and, from 5 nights, a free La Mancha experience."
+    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability and, from 5 nights, a free La Mancha experience."
   },
   "notFound": {
     "title": "404",
@@ -357,7 +356,7 @@
     "lagunasRuidera": {
       "title": "A day at the Lagunas de Ruidera from a house with a pool",
       "excerpt": "A day trip to the Lagunas de Ruidera, 70 km from Casa Rural Eufemia: a whole house for 8 with private pool and barbecue in La Mancha.",
-      "content": "## A day trip from Arenales de San Gregorio\n\nThe Lagunas de Ruidera are 70 km from my house. They are not next door, and they deserve a whole day. It is a trip I always recommend to the families and groups who stay with me.\n\n## What are the Lagunas de Ruidera\n\nFifteen stepped lakes spilling into one another over waterfalls, between the provinces of Ciudad Real and Albacete. A Natural Park since 1979, covering 3,772 hectares, and part of the La Mancha Húmeda Biosphere Reserve.\n\n## What to do: swimming, kayak, paddle surf and cycling\n\nIn summer you can **swim** in the designated areas, go **kayaking** or **paddle surfing**, explore the park by **bike** or walk its trails and viewpoints. In summer, arrive early to find parking.\n\nOn the northern edge of the park stands Peñarroya Castle, from the 12th century, which you can combine with the lakes on the same day.\n\n## The Lagunas de Ruidera with your dog\n\nDogs are allowed in the park. They must be kept under control at all times and cannot swim in the bathing areas.\n\n## And back to a house all to yourselves\n\nA family house, entirely yours, for up to 8 people, with 3 bedrooms, 2 bathrooms, a private pool, a barbecue and no steps. And you deal directly with me, before and during your stay.\n\nPets are always welcome, on request: one pet per booking, with no extra charge if you book directly with me.\n\n## More to see near the house\n\nThe windmills of Campo de Criptana are 13 km away. In Tomelloso, a quarter of an hour away, you have the wine caves and the wine route. Dulcinea's House in El Toboso is 30 km away, and the Cueva de Medrano in Argamasilla de Alba 35 km.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
+      "content": "## A day trip from Arenales de San Gregorio\n\nThe Lagunas de Ruidera are 70 km from my house. They are not next door, and they deserve a whole day. It is a trip I always recommend to the families and groups who stay with me.\n\n## What are the Lagunas de Ruidera\n\nFifteen stepped lakes spilling into one another over waterfalls, between the provinces of Ciudad Real and Albacete. A Natural Park since 1979, covering 3,772 hectares, and part of the La Mancha Húmeda Biosphere Reserve.\n\n## What to do: swimming, kayak, paddle surf and cycling\n\nIn summer you can **swim** in the designated areas, go **kayaking** or **paddle surfing**, explore the park by **bike** or walk its trails and viewpoints. In summer, arrive early to find parking.\n\nOn the northern edge of the park stands Peñarroya Castle, from the 12th century, which you can combine with the lakes on the same day.\n\n## The Lagunas de Ruidera with your dog\n\nDogs are allowed in the park. They must be kept under control at all times and cannot swim in the bathing areas.\n\n## And back to a house all to yourselves\n\nA family house, entirely yours, for up to 8 people, with 3 bedrooms, 2 bathrooms, a private pool, a barbecue and no steps. And you deal directly with me, before and during your stay.\n\nPets are always welcome, on request: one pet per booking, with a 20 € supplement.\n\n## More to see near the house\n\nThe windmills of Campo de Criptana are 13 km away. In Tomelloso, a quarter of an hour away, you have the wine caves and the wine route. Dulcinea's House in El Toboso is 30 km away, and the Cueva de Medrano in Argamasilla de Alba 35 km.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
     },
     "cooperativaVinas": {
       "title": "Tomelloso wine caves and the La Mancha wine route",
@@ -413,7 +412,7 @@
         "Barbecue and wood oven under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
         "Village quiet, with the windmills still a short drive away.",
-        "One pet free if you book directly, by prior arrangement."
+        "Pets welcome on request (20 € supplement)."
       ],
       "whatToSeeTitle": "What to see in Campo de Criptana",
       "whatToSee": "The windmills on the ridge and their sunset are the main draw, but the whitewashed Albaicín quarter is worth a walk, and El Toboso is very close. From the house you can also reach Tomelloso, with its wine caves and wineries, and the Lagunas de Ruidera.",
@@ -429,7 +428,7 @@
         },
         {
           "question": "Can I bring my dog?",
-          "answer": "Yes, by prior arrangement: one pet free if you book directly with me."
+          "answer": "Yes, on request, with a 20 € supplement."
         },
         {
           "question": "What is the minimum stay?",
@@ -456,7 +455,7 @@
         "Barbecue and wood oven under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
         "Free parking at the door and a quiet village to sleep in.",
-        "One pet free if you book directly, by prior arrangement."
+        "Pets welcome on request (20 € supplement)."
       ],
       "whatToSeeTitle": "What to see in Tomelloso",
       "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
@@ -480,7 +479,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available, one pet free by prior arrangement and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and, from 5 nights, a La Mancha experience as a gift."
         }
       ]
     },
@@ -499,7 +498,7 @@
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
         "Heating and a pellet stove, so you can also come in autumn and winter, when the wineries are quieter.",
         "Free parking right at the door: the house opens onto two streets.",
-        "One pet free if you book directly, by prior arrangement."
+        "Pets welcome on request (20 € supplement)."
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
@@ -579,14 +578,14 @@
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
     "seoTitle": "Dog-friendly holiday home in La Mancha",
-    "seoDescription": "Whole house for 8 with courtyard, enclosed garden and private pool in La Mancha. One pet stays free on request when you book direct.",
+    "seoDescription": "Whole house for 8 with courtyard, enclosed garden and private pool in La Mancha. Pets welcome on request (20 € supplement).",
     "seoKeywords": "dog friendly country house Spain, pet friendly rural house Ciudad Real, rural house with dogs La Mancha, pet friendly accommodation Campo de Criptana",
     "h1": "A country house that welcomes dogs, with an enclosed courtyard and garden",
-    "lead": "Maya lives here, so I know what it is to look for somewhere with a pet. Book directly with me and one pet is free.",
-    "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they charge per night, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
+    "lead": "Maya lives here, so I know what it is to look for somewhere with a pet. Pets are welcome on request, with a 20 € supplement.",
+    "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
     "rulesTitle": "How it works, no small print",
     "bullets": [
-      "One pet free if you book directly with me, by prior arrangement.",
+      "Pets welcome on request, with a 20 € supplement.",
       "The courtyard and garden are enclosed, so your dog can be off the lead without escaping.",
       "The whole house is yours: no crossing paths with other guests or other animals.",
       "Everything is on one floor, no stairs, which older dogs appreciate.",
@@ -599,11 +598,11 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "Nothing, if you book directly with me: one pet is free, by prior arrangement."
+        "answer": "A 20 € supplement. Just tell me when you book and we will sort it out."
       },
       {
         "question": "Is there a size or number limit?",
-        "answer": "One pet per booking, free and by prior arrangement. On size I have no fixed rule: message me on WhatsApp and tell me about yours."
+        "answer": "One pet per booking, on request and with a 20 € supplement. On size I have no fixed rule: message me on WhatsApp and tell me about yours."
       },
       {
         "question": "Can the dog be off the lead?",
@@ -650,8 +649,8 @@
       "label": "comfortable and safe for children and older guests"
     },
     "pets": {
-      "value": "Free cot and dogs welcome",
-      "label": "your pet stays at no extra cost"
+      "value": "Free cot and pets welcome",
+      "label": "pets on request, 20 € supplement"
     },
     "heating": {
       "value": "Winter",
@@ -668,7 +667,7 @@
     "priceUnit": "The whole house, no booking-site commission. Pick your dates to see the price; for long stays, message me and I will make you an offer.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
-      "pets": "Your pet, free if you book direct",
+      "pets": "Pets welcome on request (20 €)",
       "experience": "A free La Mancha experience from 5 nights"
     },
     "note": "No booking-site commission: book with me and what you save stays in your trip.",
@@ -679,11 +678,6 @@
       "portals": "On a booking site",
       "direct": "With me",
       "rows": [
-        {
-          "label": "Your pet",
-          "portals": "Depends on the booking site",
-          "direct": "One free, by prior arrangement"
-        },
         {
           "label": "Check-in and check-out",
           "portals": "Check-in from 16:00, check-out before 11:00",

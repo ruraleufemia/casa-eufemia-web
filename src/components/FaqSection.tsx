@@ -42,7 +42,7 @@ const FaqSection = () => {
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
-            answer: "Yes, by prior arrangement. If you book directly with me, one pet is free.",
+            answer: "Yes, on request, with a 20 € supplement.",
           },
           {
             question: "What can I visit near Arenales de San Gregorio?",
@@ -89,7 +89,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
-            answer: "¡Por supuesto! Vuestro perro es uno más de la familia o del grupo. Si reservas directamente conmigo a través de la web o por WhatsApp, 1 mascota se aloja totalmente gratis (bajo petición previa). Además, al tener el patio completamente cerrado, estará seguro al aire libre.",
+            answer: "¡Por supuesto! Vuestro perro es uno más de la familia o del grupo. Las mascotas son bienvenidas bajo petición, con un suplemento de 20 €. Además, al tener el patio completamente cerrado, estará seguro al aire libre.",
           },
           {
             question: "¿Qué se puede visitar cerca de Arenales de San Gregorio?",
