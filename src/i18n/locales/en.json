@@ -97,8 +97,6 @@
     "imageAlt": "Private pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
     "imageCaption": "Silvia and Maya welcome you",
     "tagline": "Where memories are made",
-    "priceFrom": "From €25",
-    "priceUnit": "per person per night, depending on the season",
     "wholeHouse": "You rent the whole house, never single rooms. Minimum 2 nights.",
     "giftExperience": "Book direct for 5 nights or more: a free experience (food, culture, wine cave…)",
     "guarantees": ["Deal directly with Silvia", "No commission", "Flexible check-in times", "Pets welcome"]
@@ -149,7 +147,7 @@
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "A full bathroom inside the house and another in the courtyard, next to the pool, used for both the pool and the house.",
     "petsTitle": "Pet friendly",
-    "petsDesc": "Pets welcome on request (20 € supplement per stay).",
+    "petsDesc": "Pets welcome on request (20 € per pet per stay, maximum 2).",
     "poolBbqLink": "See the pool, the barbecue and the wood oven",
     "cribTitle": "Free cot",
     "cribDesc": "Tell me when you book and I'll have it ready."
@@ -247,7 +245,7 @@
       "Final price with no commission or booking-site surcharges.",
       "A strategic location halfway between Madrid, Andalusia and the Valencia region, so groups coming from different cities can meet easily.",
       "Flexible check-in and check-out times, subject to availability, to make the most of your weekend.",
-      "Free cot with prior notice. Pets welcome on request (20 € supplement per stay).",
+      "Free cot with prior notice. Pets welcome on request (20 € per pet per stay, maximum 2).",
       "A La Mancha experience of your choice, on me, for stays of 5 nights or more."
     ],
     "directBookingNote": "We improve prices and conditions for direct bookings",
@@ -412,7 +410,7 @@
         "Barbecue and wood oven under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
         "Village quiet, with the windmills still a short drive away.",
-        "Pets welcome on request (20 € supplement per stay)."
+        "Pets welcome on request (20 € per pet per stay, maximum 2)."
       ],
       "whatToSeeTitle": "What to see in Campo de Criptana",
       "whatToSee": "The windmills on the ridge and their sunset are the main draw, but the whitewashed Albaicín quarter is worth a walk, and El Toboso is very close. From the house you can also reach Tomelloso, with its wine caves and wineries, and the Lagunas de Ruidera.",
@@ -428,7 +426,7 @@
         },
         {
           "question": "Can I bring my dog?",
-          "answer": "Yes, on request, with a 20 € supplement per stay."
+          "answer": "Yes, on request, with a 20 € supplement per pet per stay (maximum 2)."
         },
         {
           "question": "What is the minimum stay?",
@@ -455,7 +453,7 @@
         "Barbecue and wood oven under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
         "Free parking at the door and a quiet village to sleep in.",
-        "Pets welcome on request (20 € supplement per stay)."
+        "Pets welcome on request (20 € per pet per stay, maximum 2)."
       ],
       "whatToSeeTitle": "What to see in Tomelloso",
       "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
@@ -498,7 +496,7 @@
         "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
         "Heating and a pellet stove, so you can also come in autumn and winter, when the wineries are quieter.",
         "Free parking right at the door: the house opens onto two streets.",
-        "Pets welcome on request (20 € supplement per stay)."
+        "Pets welcome on request (20 € per pet per stay, maximum 2)."
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
@@ -578,14 +576,14 @@
   "dogs": {
     "breadcrumb": "Dog-friendly country house",
     "seoTitle": "Dog-friendly holiday home in La Mancha",
-    "seoDescription": "Whole house for 8 with courtyard, enclosed garden and private pool in La Mancha. Pets welcome on request (20 € supplement per stay).",
+    "seoDescription": "Whole house for 8 with courtyard, enclosed garden and private pool in La Mancha. Pets welcome on request (20 € per pet per stay, maximum 2).",
     "seoKeywords": "dog friendly country house Spain, pet friendly rural house Ciudad Real, rural house with dogs La Mancha, pet friendly accommodation Campo de Criptana",
     "h1": "A country house that welcomes dogs, with an enclosed courtyard and garden",
-    "lead": "Maya lives here, so I know what it is to look for somewhere with a pet. Pets are welcome on request, with a 20 € supplement per stay.",
+    "lead": "Maya lives here, so I know what it is to look for somewhere with a pet. Pets are welcome on request, with a 20 € supplement per pet per stay (maximum 2).",
     "intro": "Finding a country house with a dog is usually a mess: either they do not take them, or they say yes and then the animal cannot get past the door. Not here. Maya is my dog and this is her house too, so it is set up for the two of you to arrive and relax.",
     "rulesTitle": "How it works, no small print",
     "bullets": [
-      "Pets welcome on request, with a 20 € supplement per stay.",
+      "Pets welcome on request, with a 20 € supplement per pet per stay (maximum 2).",
       "The courtyard and garden are enclosed, so your dog can be off the lead without escaping.",
       "The whole house is yours: no crossing paths with other guests or other animals.",
       "Everything is on one floor, no stairs, which older dogs appreciate.",
@@ -598,11 +596,11 @@
     "faqs": [
       {
         "question": "How much does it cost to bring the dog?",
-        "answer": "A 20 € supplement per stay. Just tell me when you book and we will sort it out."
+        "answer": "A 20 € supplement per pet per stay. Just tell me when you book and we will sort it out."
       },
       {
         "question": "Is there a size or number limit?",
-        "answer": "It is on request: message me on WhatsApp and tell me what pets they are and how many. The supplement is 20 € per stay."
+        "answer": "Up to 2 pets, on request: message me on WhatsApp and tell me what pets they are. The supplement is 20 € per pet per stay."
       },
       {
         "question": "Can the dog be off the lead?",
@@ -650,7 +648,7 @@
     },
     "pets": {
       "value": "Free cot and pets welcome",
-      "label": "pets on request, 20 € supplement per stay"
+      "label": "pets on request, 20 € per pet per stay, maximum 2"
     },
     "heating": {
       "value": "Winter",
@@ -667,7 +665,7 @@
     "priceUnit": "The whole house, no booking-site commission. Pick your dates to see the price; for long stays, message me and I will make you an offer.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
-      "pets": "Pets welcome on request (20 € per stay)",
+      "pets": "Pets welcome on request (20 € per pet per stay, maximum 2)",
       "experience": "A free La Mancha experience from 5 nights"
     },
     "note": "No booking-site commission: book with me and what you save stays in your trip.",
