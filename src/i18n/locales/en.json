@@ -6,7 +6,7 @@
     "seoKeywords": "where to eat in Tomelloso, restaurants in Tomelloso, tapas in Tomelloso",
     "h1": "Where to eat in Tomelloso: my recommendations",
     "lead": "I am Silvia, from Casa Rural Eufemia. These are the places in Tomelloso, a quarter of an hour from my house, that I recommend to my guests.",
-    "note": "Going to see the windmills? In Campo de Criptana, Restaurante Las Musas is right next to them. Rather stay in? The house has a barbecue and a wood-fired oven.",
+    "note": "Going to see the windmills? In Campo de Criptana, Restaurante Las Musas is right next to them. Rather stay in? The house has a barbecue and, on request, a wood-fired oven.",
     "morePlans": "See also what to do in the area",
     "ctaTitle": "Where to stay afterwards?",
     "ctaText": "A whole house for 8 with a private pool. Check the free dates and book directly with me.",
@@ -51,7 +51,7 @@
         "text": "It sits next to the windmills, at the top of the ridge. It is the one I recommend in Campo de Criptana: eat there and stay for the sunset among the windmills."
       }
     ],
-    "note": "Rather stay in? The house has a barbecue and a wood-fired oven.",
+    "note": "Rather stay in? The house has a barbecue and, on request, a wood-fired oven.",
     "morePlans": "See what else to do in the area",
     "ctaTitle": "Where to stay near the windmills?",
     "ctaText": "A whole house for 8 with a private pool, 13 km from Campo de Criptana. Check the free dates and book direct with me."
@@ -73,7 +73,7 @@
         "text": "A seafood place, for anyone in the mood for shellfish."
       }
     ],
-    "note": "Visiting wineries? Pair it with the Torre del Vino museum. Rather stay in? The house has a barbecue and a wood-fired oven.",
+    "note": "Visiting wineries? Pair it with the Torre del Vino museum. Rather stay in? The house has a barbecue and, on request, a wood-fired oven.",
     "morePlans": "See what else to do in the area",
     "ctaTitle": "Where to stay near Socuéllamos?",
     "ctaText": "A whole house for 8 with a private pool, 25 km from Socuéllamos. Check the free dates and book direct with me."
@@ -105,7 +105,7 @@
     "title": "Welcome",
     "welcomeHeading": "My grandmother's house, for you to enjoy",
     "welcomeP1": "Now I rent it out whole: for a few days it is yours, with no sharing the pool or the courtyard table with anyone.",
-    "welcomeP2": "Everything is on one floor: three bedrooms, two bathrooms, a La Mancha sitting room and a kitchen you can really cook in. Outside there is the courtyard with its stone tables, the garden, the barbecue with a wood oven, and the pool.",
+    "welcomeP2": "Everything is on one floor: three bedrooms, two bathrooms, a La Mancha sitting room and a kitchen you can really cook in. Outside there is the courtyard with its stone tables, the garden, the barbecue, the wood oven (on request) and the pool.",
     "welcomeP3": "We are in Arenales de San Gregorio, near Tomelloso and Campo de Criptana. I will help you settle the dates and work out what is worth seeing depending on when you come.",
     "welcomeSignoff": "Casa Rural Eufemia. Where memories begin.",
     "welcomeImage": "/silvia-maya-bienvenida-casa-rural-eufemia.webp",
@@ -142,7 +142,7 @@
     "kitchenDesc": "Fully equipped with appliances",
     "entertainment": "TV and entertainment",
     "entertainmentDesc": "TV in living room and board games",
-    "outdoor": "Porch with barbecue and traditional wood-fired oven",
+    "outdoor": "Porch with barbecue and traditional wood-fired oven (on request)",
     "outdoorDesc": "Courtyard with stone tables and garden furniture",
     "bathroomsTitle": "Two bathrooms",
     "bathroomsDesc": "A full bathroom inside the house and another in the courtyard, next to the pool, used for both the pool and the house.",
@@ -239,7 +239,7 @@
         "Free parking at the door"
       ],
       "extraTitle": "Extra",
-      "extra": "Firewood for the oven and charcoal for the barbecue cost extra if I leave them ready; you can also bring your own."
+      "extra": "The wood-fired oven is always on request, with an extra charge. Charcoal for the barbecue costs extra if I leave it ready; you can also bring your own."
     },
     "perks": [
       "Final price with no commission or booking-site surcharges.",
@@ -407,7 +407,7 @@
       "bullets": [
         "The whole house for your group, on one floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 guests.",
         "Private pool for your group only, garden and courtyard with stone tables.",
-        "Barbecue and wood oven under a covered porch, for eating outdoors.",
+        "Barbecue and wood oven (on request, extra charge) under a covered porch, for eating outdoors.",
         "Free parking right at the door, so no hunting for a space after the windmills.",
         "Village quiet, with the windmills still a short drive away.",
         "Pets welcome on request (20 € per pet per stay, maximum 2)."
@@ -450,7 +450,7 @@
       "bullets": [
         "The whole house for one group, on one floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 guests.",
         "Private pool, garden and a La Mancha courtyard with stone tables.",
-        "Barbecue and wood oven under the porch, where the long lunches always end up.",
+        "Barbecue and wood oven (on request, extra charge) under the porch, where the long lunches always end up.",
         "A properly equipped kitchen, in case you come back loaded from the winery.",
         "Free parking at the door and a quiet village to sleep in.",
         "Pets welcome on request (20 € per pet per stay, maximum 2)."
@@ -493,7 +493,7 @@
       "bullets": [
         "The whole house for one group, on a single floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 people.",
         "A private salt-chlorinated pool, which does not sting the eyes or dry the skin.",
-        "Barbecue and wood-fired oven under a porch, for long afternoons at the table.",
+        "Barbecue and wood-fired oven (on request, extra charge) under a porch, for long afternoons at the table.",
         "Heating and a pellet stove, so you can also come in autumn and winter, when the wineries are quieter.",
         "Free parking right at the door: the house opens onto two streets.",
         "Pets welcome on request (20 € per pet per stay, maximum 2)."
@@ -526,19 +526,19 @@
     "seoKeywords": "country house with pool and barbecue, rural house barbecue Ciudad Real, private pool rural house La Mancha, house with wood oven, house for 8 guests with pool, country house with wood oven near Madrid",
     "h1": "A one-floor La Mancha house with a private pool, barbecue and traditional oven",
     "lead": "The pool is for your group alone and the barbecue sits under a covered porch, so it works whether it rains or the sun beats down. In Arenales de San Gregorio, in the heart of La Mancha.",
-    "intro": "A house made for enjoying time together, with no rush and no timetables. The outdoor area is completely private and enclosed: while the little ones play safely in the courtyard or swim in the pool, the adults can roast in the wood-fired oven, make a paella or chat under the covered porch.",
+    "intro": "A house made for enjoying time together, with no rush and no timetables. The outdoor area is completely private and enclosed: while the little ones play safely in the courtyard or swim in the pool, the adults can roast in the wood-fired oven (on request), make a paella or chat under the covered porch.",
     "poolTitle": "The pool",
     "pool": "It is private and used only by whoever has the house. It sits in the garden, in view from the porch, so you can have the children in the water without leaving the table. The swimming season runs from 1 May to 15 October.",
     "bbqTitle": "The barbecue and the wood oven",
-    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood oven is available on request. You can bring your own firewood and charcoal or, if you would like me to have them ready, there is an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
+    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood oven is always on request, with an extra charge. You can bring your own charcoal or, if you would like me to have it ready, there is an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
     "bullets": [
       "Enclosed 290 m² plot: private outdoor space with stone tables where children can run about safely and groups enjoy long meals outdoors.",
       "Private pool: perfect for cooling off in summer in total privacy, looked after to avoid skin irritation.",
-      "Porch with barbecue and wood-fired oven: a covered area by the fire for cooking together, sheltered from the sun or the evening damp.",
+      "Porch with barbecue and wood-fired oven (on request, extra charge): a covered area by the fire for cooking together, sheltered from the sun or the evening damp.",
       "Comfort all year round: heating and cooling and a pellet stove for winter, plus board games in the living room for long evenings.",
       "Practical equipment for 8 guests: full kitchen for cooking for a crowd, fast WiFi and a cot ready at no extra cost."
     ],
-    "tip": "If you are coming for a barbecue, buy the meat in Tomelloso or Campo de Criptana, 13 km away, and keep the afternoon for the pool. If you want to use the oven, tell me when you book: I can have the firewood ready for an extra charge, or you can bring your own.",
+    "tip": "If you are coming for a barbecue, buy the meat in Tomelloso or Campo de Criptana, 13 km away, and keep the afternoon for the pool. If you want to use the oven, ask me when you book: it is always on request, with an extra charge.",
     "faqs": [
       {
         "question": "Is the pool private or shared?",
@@ -550,7 +550,7 @@
       },
       {
         "question": "Is there a wood oven as well as the barbecue?",
-        "answer": "Yes, both are on the porch. The oven is on request: bring your own firewood or I can have it ready for an extra charge. If you have never used one, I will show you how when you arrive."
+        "answer": "Yes, both are on the porch. The oven is always on request, with an extra charge: ask me when you book. If you have never used one, I will show you how when you arrive."
       },
       {
         "question": "How many people does it sleep?",
@@ -640,7 +640,7 @@
     },
     "bbq": {
       "value": "Barbecue",
-      "label": "and a wood-fired oven"
+      "label": "and a wood-fired oven on request"
     },
     "stepFree": {
       "value": "All on one floor",
@@ -706,7 +706,7 @@
     "tripTitle": "How long it really takes",
     "bullets": [
       "176 kilometres from Madrid and just over two hours by car, with no mountain driving.",
-      "A barbecue and a wood-fired oven under a covered porch, for the roast you can't do in a Madrid flat. The oven is on request: bring your own firewood or I can have it ready for an extra charge.",
+      "A barbecue and a wood-fired oven under a covered porch, for the roast you can't do in a Madrid flat. The oven is always on request, with an extra charge.",
       "You can also come by train: there are direct services between Madrid-Atocha and Alcázar de San Juan in about an hour and a half, around ten times a day. Message me and we'll sort out the last stretch.",
       "The Campo de Criptana windmills are 13 kilometres away, under ten minutes.",
       "Tomelloso, with its wine caves and bodegas, is a quarter of an hour away.",
@@ -726,7 +726,7 @@
       },
       {
         "question": "Is there a country house with a wood-fired oven near Madrid?",
-        "answer": "This one. It is just over two hours from Madrid and has a wood-fired oven and a barbecue under a covered porch, next to the table. The oven is on request: bring your own firewood or I can have it ready for an extra charge."
+        "answer": "This one. It is just over two hours from Madrid and has a wood-fired oven and a barbecue under a covered porch, next to the table. The oven is always on request, with an extra charge."
       },
       {
         "question": "Is the house good for young children?",
@@ -1059,7 +1059,7 @@
     "block3": [
       {
         "title": "Long meals by the fire.",
-        "text": "Light the barbecue or the traditional wood-fired oven under the covered porch while you catch up on everything."
+        "text": "Light the barbecue or, if you have asked for it, the traditional wood-fired oven under the covered porch while you catch up on everything."
       },
       {
         "title": "Private pool and long meals outdoors.",
@@ -1123,7 +1123,7 @@
       }
     ],
     "eat": [],
-    "eatNote": "Rather stay in? The house has a barbecue and a wood-fired oven."
+    "eatNote": "Rather stay in? The house has a barbecue and, on request, a wood-fired oven."
   },
   "quick": {
     "title": "What are you looking for?",
@@ -1161,7 +1161,7 @@
         "text": "Arenales de San Gregorio has an old-style village shop that sells a bit of everything (groceries, household goods…) and a tobacconist. Both open Monday to Saturday, mornings only. If you arrive at my rural house on a Friday evening, say from Madrid, the only place open will be the village bar, which serves what you have there and does not sell tobacco. So I recommend doing your shopping on the way, or popping into the shop or the tobacconist on Saturday morning. Nothing else is open in the village for the rest of the weekend. Forgotten something? Message me and, if I can, I'll help you out."
       }
     ],
-    "note": "Rather stay in? The house has a barbecue and a wood-fired oven in the patio.",
+    "note": "Rather stay in? The house has a barbecue and, on request, a wood-fired oven in the patio.",
     "morePlans": "See what else to do in the area",
     "ctaTitle": "Where to stay in Arenales de San Gregorio?",
     "ctaText": "A whole house for 8 with a private pool. Check the free dates and book direct with me."
@@ -1250,7 +1250,7 @@
     "why": [
       "A whole house for 8: one price for the whole group.",
       "Parking always right at the door.",
-      "Private pool, barbecue and traditional oven for the days off.",
+      "Private pool, barbecue and traditional oven (on request) for the days off.",
       "In the heart of La Mancha, close to Tomelloso, Campo de Criptana, Alcázar de San Juan and Villarrobledo.",
       "You deal directly with me: ask about early check-in or late check-out."
     ],

@@ -34,11 +34,11 @@ const FaqSection = () => {
           },
           {
             question: "Is there a garden, barbecue and wood oven?",
-            answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch. The oven is on request: bring your own firewood or I can have it ready for an extra charge.",
+            answer: "Yes. Casa Rural Eufemia's outdoor area includes a garden, dining area, outdoor furniture, and a barbecue and wood oven under a covered porch. The oven is always on request, with an extra charge.",
           },
           {
             question: "Are firewood and charcoal included?",
-            answer: "No. Firewood for the oven and charcoal for the barbecue cost extra if I leave them ready; you can also bring your own. Just let me know when you book. Bed linen, towels and pellets for the stove are included.",
+            answer: "No. The wood-fired oven is always on request, with an extra charge. Charcoal for the barbecue costs extra if I leave it ready; you can also bring your own. Just let me know when you book. Bed linen, towels and pellets for the stove are included.",
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
@@ -81,11 +81,11 @@ const FaqSection = () => {
           },
           {
             question: "¿Hay jardín, barbacoa y horno de leña?",
-            answer: "Sí, en nuestra parcela de 290 m² tenéis un patio manchego con zonas ajardinadas, mesas de piedra a la sombra y un porche cubierto equipado con barbacoa y horno tradicional de leña. Es el espacio favorito de nuestros huéspedes para preparar asados, paellas o comidas en grupo protegidos del sol o del relente.",
+            answer: "Sí, en nuestra parcela de 290 m² tenéis un patio manchego con zonas ajardinadas, mesas de piedra a la sombra y un porche cubierto equipado con barbacoa y horno tradicional de leña (el horno, siempre bajo petición y con suplemento). Es el espacio favorito de nuestros huéspedes para preparar asados, paellas o comidas en grupo protegidos del sol o del relente.",
           },
           {
             question: "¿Están incluidas la leña y el carbón?",
-            answer: "No. La leña del horno y el carbón de la barbacoa llevan suplemento si os los dejo preparados; también podéis traerlos vosotros. Avisadme al reservar. Lo que sí está incluido: sábanas, toallas y los pellets de la estufa.",
+            answer: "No. El horno de leña es siempre bajo petición y con suplemento. El carbón de la barbacoa lleva suplemento si os lo dejo preparado; también podéis traerlo vosotros. Avisadme al reservar. Lo que sí está incluido: sábanas, toallas y los pellets de la estufa.",
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
