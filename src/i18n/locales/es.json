@@ -224,7 +224,7 @@
   },
   "pricing": {
     "title": "Tarifas de alquiler íntegro y ventajas por reservar directo",
-    "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico al evitar comisiones de intermediarios y sumas beneficios exclusivos:",
+    "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico y sumas beneficios exclusivos:",
     "included": {
       "title": "Qué está incluido",
       "items": [
@@ -248,7 +248,7 @@
       "Cuna gratuita avisando previamente. Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia).",
       "Experiencia manchega de regalo, a elegir, en estancias de 5 noches o más."
     ],
-    "directBookingNote": "Mejoramos precios y condiciones por reservas directas",
+    "directBookingNote": "Mejores condiciones por reserva directa",
     "whatsappCta": "Consultar por WhatsApp",
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
     "locationTitle": "Ubicación",
@@ -661,14 +661,14 @@
   },
   "direct": {
     "eyebrow": "Reserva directa",
-    "priceFrom": "El mejor precio, aquí",
-    "priceUnit": "La casa entera, sin comisión de portales. Elige tus fechas y verás el precio; para estancias largas, escríbeme y te hago una oferta.",
+    "priceFrom": "Mismo precio, más ventajas",
+    "priceUnit": "La casa entera. Elige tus fechas y verás el precio; para estancias largas, escríbeme y te hago una oferta.",
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Mascotas bienvenidas bajo petición (20 € por mascota y estancia, máximo 2)",
       "experience": "Experiencia manchega gratis desde 5 noches"
     },
-    "note": "Sin comisión de portales: reservas conmigo y lo que te ahorras se queda en tu viaje.",
+    "note": "El precio es el mismo que en los portales y, reservando conmigo, sumas horarios flexibles, trato directo y una experiencia de regalo desde 5 noches.",
     "cta": "Elegir mis fechas",
     "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia.",
     "compare": {

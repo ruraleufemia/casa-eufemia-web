@@ -72,7 +72,7 @@ const LEGACY_SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
     },
     pricing: {
       title: "Precios y Disponibilidad - Casa Eufemia",
-      description: "Consulta precio y disponibilidad de Casa Eufemia por WhatsApp. Mejoramos precios y condiciones en reservas directas.",
+      description: "Consulta precio y disponibilidad de Casa Eufemia por WhatsApp. Mejores condiciones en reservas directas.",
       keywords: "precios casa rural, tarifas alquiler, alojamiento Ciudad Real, casa rural económica, reservar casa rural",
     },
   },
@@ -94,7 +94,7 @@ const LEGACY_SEO_DEFAULTS: Record<"es" | "en", SeoDefaults> = {
     },
     pricing: {
       title: "Rates and Availability - Casa Eufemia",
-      description: "Check price and availability of Casa Eufemia via WhatsApp. We improve prices and conditions for direct bookings.",
+      description: "Check price and availability of Casa Eufemia via WhatsApp. Better conditions for direct bookings.",
       keywords: "rural house rates, rental prices, Ciudad Real accommodation, book rural house",
     },
   },
