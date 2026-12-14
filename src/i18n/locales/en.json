@@ -224,7 +224,7 @@
   },
   "pricing": {
     "title": "Whole-house rates and the benefits of booking direct",
-    "subtitle": "You rent the whole property exclusively for your family or group of up to 8. Booking directly on our website or by WhatsApp keeps the cost per person very low, with no middleman commission, and adds exclusive benefits:",
+    "subtitle": "You rent the whole property exclusively for your family or group of up to 8. Booking directly on our website or by WhatsApp keeps the cost per person very low and adds exclusive benefits:",
     "included": {
       "title": "What's included",
       "items": [
@@ -248,7 +248,7 @@
       "Free cot with prior notice. Pets welcome on request (20 € per pet per stay, maximum 2).",
       "A La Mancha experience of your choice, on me, for stays of 5 nights or more."
     ],
-    "directBookingNote": "We improve prices and conditions for direct bookings",
+    "directBookingNote": "Better conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
     "locationTitle": "Location",
@@ -661,14 +661,14 @@
   },
   "direct": {
     "eyebrow": "Book direct",
-    "priceFrom": "The best price is here",
-    "priceUnit": "The whole house, no booking-site commission. Pick your dates to see the price; for long stays, message me and I will make you an offer.",
+    "priceFrom": "Same price, more perks",
+    "priceUnit": "The whole house. Pick your dates to see the price; for long stays, message me and I will make you an offer.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
       "pets": "Pets welcome on request (20 € per pet per stay, maximum 2)",
       "experience": "A free La Mancha experience from 5 nights"
     },
-    "note": "No booking-site commission: book with me and what you save stays in your trip.",
+    "note": "The price is the same as on booking sites and, when you book with me, you also get flexible times, direct contact and a free experience from 5 nights.",
     "cta": "Choose my dates",
     "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia.",
     "compare": {

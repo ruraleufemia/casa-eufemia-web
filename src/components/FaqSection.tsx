@@ -101,7 +101,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
-            answer: "Puedes ver las fechas libres y el precio final directamente en el calendario de esta web o escribirme por WhatsApp desde el formulario de contacto. Al reservar directo con Silvia, te ahorras las comisiones de los portales, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y, desde 5 noches, tienes una experiencia manchega de regalo a elegir.",
+            answer: "Puedes ver las fechas libres y el precio final directamente en el calendario de esta web o escribirme por WhatsApp desde el formulario de contacto. Al reservar directo con Silvia, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y, desde 5 noches, tienes una experiencia manchega de regalo a elegir.",
           },
         ],
       };
