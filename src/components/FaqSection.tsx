@@ -26,7 +26,7 @@ const FaqSection = () => {
           },
           {
             question: "Does the rural house have a private pool?",
-            answer: "Yes. Casa Rural Eufemia has a private outdoor pool for the exclusive use of guests staying at the property. The swimming season runs from 1 May to 15 October.",
+            answer: "Yes. Casa Rural Eufemia has a private outdoor saltwater pool for the exclusive use of guests staying at the property. The swimming season runs from 1 May to 15 October.",
           },
           {
             question: "Are there any steps?",
@@ -73,7 +73,7 @@ const FaqSection = () => {
           },
           {
             question: "¿La casa rural tiene piscina privada?",
-            answer: "Sí, la piscina es de uso 100 % exclusivo para vosotros, sin compartirla con nadie más. Está dentro de nuestra parcela privada y cerrada de 290 m², lo que permite que los adultos disfrutéis del baño o de la sobremesa con total tranquilidad mientras los niños juegan cerca. La temporada de baño va del 1 de mayo al 15 de octubre.",
+            answer: "Sí, la piscina es de agua salina y de uso 100 % exclusivo para vosotros, sin compartirla con nadie más. Está dentro de nuestra parcela privada y cerrada de 290 m², lo que permite que los adultos disfrutéis del baño o de la sobremesa con total tranquilidad mientras los niños juegan cerca. La temporada de baño va del 1 de mayo al 15 de octubre.",
           },
           {
             question: "¿La casa tiene escalones?",

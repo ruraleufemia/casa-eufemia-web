@@ -16,6 +16,7 @@ import { alternatePath, langOf, localizedPath } from "@/lib/locales";
 import { eatTowns } from "@/data/eatTowns";
 import { nearbyTowns } from "@/data/nearbyTowns";
 import ShareWhatsApp from "@/components/ShareWhatsApp";
+import HornoYPiscinaBanda from "@/components/HornoYPiscinaBanda";
 
 const GOOGLE_MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Casa+Rural+Eufemia,+Calle+Juan+Jos%C3%A9+Jim%C3%A9nez+4,+13619+Arenales+de+San+Gregorio,+Ciudad+Real,+Espa%C3%B1a";
@@ -24,14 +25,14 @@ const Footer = () => {
   const copy = i18n.language?.startsWith("en")
     ? {
         eyebrow: "Arenales de San Gregorio · Ciudad Real",
-        description: "A whole house for 8 guests in Ciudad Real, with a private pool, barbecue and wood-fired oven. Your pet is welcome too.",
+        description: "A whole house for 8 guests in Ciudad Real, with a private saltwater pool, barbecue and a wood-fired oven on request. Your pet is welcome too.",
         locationText: "A peaceful getaway near Tomelloso, Campo de Criptana and the Lagunas de Ruidera.",
         explore: "Explore the house",
         availability: "Check rates and availability",
       }
     : {
         eyebrow: "Arenales de San Gregorio · Ciudad Real",
-        description: "Alojamiento completo para 8 huéspedes en Ciudad Real, con piscina exclusiva, barbacoa y horno de leña. Tu mascota también es bienvenida.",
+        description: "Alojamiento completo para 8 huéspedes en Ciudad Real, con piscina exclusiva de agua salina, barbacoa y horno de leña bajo petición. Tu mascota también es bienvenida.",
         locationText: "Una escapada tranquila cerca de Tomelloso, Campo de Criptana y las Lagunas de Ruidera.",
         explore: "Explora la casa",
         availability: "Consultar tarifas y disponibilidad",
@@ -91,6 +92,8 @@ const Footer = () => {
   ];
 
   return (
+    <>
+    <HornoYPiscinaBanda />
     <footer className="overflow-hidden bg-primary text-background">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
@@ -277,6 +280,7 @@ const Footer = () => {
         </div>
       </div>
     </footer>
+    </>
   );
 };
 
