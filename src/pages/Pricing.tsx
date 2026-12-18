@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { useTranslation } from "react-i18next";
 import { usePageSeo } from "@/hooks/usePageSeo";
-import AvailabilityCalendar from "@/components/AvailabilityCalendar";
+import { PHONE, WhatsAppIcon, whatsappLink } from "@/components/WhatsAppButton";
 import RatesSection from "@/components/RatesSection";
 import DirectBooking from "@/components/DirectBooking";
 
@@ -50,7 +50,40 @@ const Pricing = () => {
           </div>
         </section>
 
-        <AvailabilityCalendar />
+        {/* Antes aquí iba el calendario de disponibilidad y un botón a Holidu.
+            Silvia los quitó (18/12/2026): un calendario vacío da mala imagen y va
+            a cambiar de plataforma. Se reserva escribiéndole; el ancla
+            #disponibilidad se mantiene porque muchos botones de la web llevan aquí. */}
+        <section id="disponibilidad" className="scroll-mt-24 px-4 pb-14" aria-labelledby="reservar-title">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-8 text-center shadow-sm md:p-10">
+            <h2 id="reservar-title" className="font-display text-2xl font-light text-foreground sm:text-3xl">
+              {t('pricing.exactTitle')}
+            </h2>
+            <p className="mx-auto mt-3 max-w-2xl font-light leading-relaxed text-muted-foreground">
+              {t('pricing.exactText')}
+            </p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              <a
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-[#20BA5A]"
+                href={whatsappLink(t('pricing.exactMessage'))}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <WhatsAppIcon className="h-5 w-5" />
+                {t('pricing.exactCta')}
+              </a>
+              <a
+                className="inline-flex items-center justify-center rounded-full border border-border px-6 py-3.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
+                href={`tel:${PHONE}`}
+              >
+                {t('pricing.exactCall')}
+              </a>
+            </div>
+            <p className="mx-auto mt-5 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
+              {t('pricing.exactDirect')}
+            </p>
+          </div>
+        </section>
         <section className="px-4 pb-14">
           <div className="mx-auto max-w-3xl rounded-2xl border border-primary/25 bg-card p-6 shadow-sm sm:p-8">
             <h2 className="mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{t('pricing.included.title')}</h2>
@@ -69,28 +102,6 @@ const Pricing = () => {
         </section>
         <DirectBooking showCta={false} />
         <RatesSection />
-        <section className="pb-14 px-4">
-          <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-8 text-center shadow-sm md:p-10">
-            <h2 className="font-display text-2xl font-light text-foreground sm:text-3xl">
-              {t('pricing.exactTitle')}
-            </h2>
-            <p className="mx-auto mt-3 max-w-2xl font-light leading-relaxed text-muted-foreground">
-              {t('pricing.exactText')}
-            </p>
-            <a
-              className="mt-6 inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
-              href="https://widget.holiduhost.com/widget/8d8ce971-974c-4d4a-a6e3-bceba5c21180?standalone=1"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              {t('pricing.exactCta')}
-            </a>
-            <p className="mx-auto mt-5 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
-              {t('pricing.exactDirect')}
-            </p>
-          </div>
-        </section>
-
         {/* Location Section */}
         <section className="pb-20 px-4">
           <div className="max-w-5xl mx-auto">
