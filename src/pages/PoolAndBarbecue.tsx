@@ -15,6 +15,24 @@ import { useLocalePath } from "@/hooks/useLocalePath";
 
 const SITE_URL = "https://www.casaeufemia.com";
 
+// Fotos reales de Silvia (diciembre 2026): el horno encendido y las cazuelas de barro con el cordero.
+const FOTOS_HORNO = [
+  {
+    src: "/fotos/horno-lena-encendido",
+    alt: "Horno de leña tradicional encendido bajo el porche de Casa Rural Eufemia",
+    altEn: "Traditional wood-fired oven lit under the porch at Casa Rural Eufemia",
+    caption: "El horno, encendido y cogiendo temperatura.",
+    captionEn: "The oven, lit and warming up.",
+  },
+  {
+    src: "/fotos/cazuelas-barro-cordero-horno",
+    alt: "Cazuelas de barro con cordero, patatas y romero listas para el horno tradicional",
+    altEn: "Clay pots with lamb, potatoes and rosemary ready for the wood oven",
+    caption: "Cordero con patatas y romero, en cazuela de barro.",
+    captionEn: "Lamb with potatoes and rosemary, in clay pots.",
+  },
+];
+
 interface PoolBbqCopy {
   breadcrumb: string;
   seoTitle: string;
@@ -120,6 +138,27 @@ const PoolAndBarbecue = () => {
                 {copy.bbqTitle}
               </h2>
               <p className="text-base font-light leading-relaxed text-muted-foreground">{copy.bbq}</p>
+
+              <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5">
+                {FOTOS_HORNO.map((foto) => (
+                  <figure key={foto.src}>
+                    <img
+                      src={`${foto.src}.webp`}
+                      srcSet={`${foto.src}-800.webp 800w, ${foto.src}.webp 1200w`}
+                      sizes="(min-width: 768px) 360px, 50vw"
+                      alt={isEnglish ? foto.altEn : foto.alt}
+                      width={1200}
+                      height={1600}
+                      loading="lazy"
+                      decoding="async"
+                      className="aspect-[3/4] w-full rounded-xl object-cover"
+                    />
+                    <figcaption className="mt-2 text-xs font-light leading-snug text-muted-foreground sm:text-sm">
+                      {isEnglish ? foto.captionEn : foto.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
 
               <h2 className="mt-12 mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">
                 {isEnglish ? "Comforts for groups and families" : "Comodidades pensadas para grupos y familias"}
