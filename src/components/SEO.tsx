@@ -20,7 +20,7 @@ interface SEOProps {
 
 const SEO = ({
   title = "Casa Rural Eufemia | Arenales de San Gregorio",
-  description = "Casa Rural Eufemia en Arenales de San Gregorio, Ciudad Real: hasta 8 personas, piscina privada, jardín, barbacoa, dos baños y mascotas bajo consulta.",
+  description = "Casa Rural Eufemia en Arenales de San Gregorio, Ciudad Real: hasta 8 personas, piscina privada de agua salina, jardín, barbacoa, dos baños y mascotas bajo consulta.",
   keywords = "casa rural eufemia, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural cerca de Tomelloso, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural pet friendly, casa rural con dos baños",
   image = "/og/casa-rural-eufemia-piscina-jardin.jpg",
   url = "https://www.casaeufemia.com/",

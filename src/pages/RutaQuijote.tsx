@@ -55,7 +55,7 @@ const COPY = {
     includesTitle: "Qué incluye si reservas directamente conmigo",
     includes: [
       "La casa entera para tu grupo, hasta 8 personas: 3 dormitorios y 2 baños, todo en una planta",
-      "Piscina privada en temporada, barbacoa y horno de leña bajo petición, con suplemento",
+      "Piscina privada de agua salina en temporada, barbacoa y horno de leña bajo petición, con suplemento",
       "Te ayudo a reservar las visitas, como las cuevas de Tomelloso",
       "Mis recomendaciones de dónde comer en cada pueblo",
       "Entrada antes o salida más tarde si hay disponibilidad",
@@ -106,7 +106,7 @@ const COPY = {
     includesTitle: "What you get when you book direct with me",
     includes: [
       "The whole house for your group, up to 8 people: 3 bedrooms and 2 bathrooms, all on one floor",
-      "Private pool in season, barbecue and a wood-fired oven on request, with an extra charge",
+      "Private saltwater pool in season, barbecue and a wood-fired oven on request, with an extra charge",
       "Help booking visits, such as the Tomelloso caves",
       "My tips on where to eat in each town",
       "Early check-in or late check-out when available",
