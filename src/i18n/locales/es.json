@@ -92,7 +92,7 @@
     "scrollDown": "Desplazar hacia abajo",
     "title": "Alojamiento rural para grupos y familias en La Mancha: piscina privada, barbacoa y horno de leña",
     "lead": "Alquiler íntegro para 8 personas en una sola planta y con patio cerrado, a poco más de dos horas de Madrid y junto a Campo de Criptana. Punto de encuentro ideal para reuniros sin comisiones de portales.",
-    "ctaAvailability": "Ver fechas libres",
+    "ctaAvailability": "Consultar fechas",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Piscina privada de Casa Rural Eufemia, con el jardín y las paredes encaladas, en Arenales de San Gregorio (Ciudad Real)",
     "imageCaption": "Silvia y Maya te dan la bienvenida",
@@ -253,10 +253,12 @@
     "whatsappMessage": "¡Hola! Me gustaría consultar precio y disponibilidad en Casa Eufemia.",
     "locationTitle": "Ubicación",
     "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
-    "ctaDates": "Ver fechas libres",
-    "exactTitle": "El precio exacto de tus fechas",
-    "exactText": "Elige las fechas y el número de personas y verás cuánto cuesta y si está libre. Desde ahí también puedes reservar.",
-    "exactCta": "Ver precio y reservar",
+    "ctaDates": "Consultar fechas",
+    "exactTitle": "Reserva tus fechas",
+    "exactText": "Dime qué fechas te interesan y cuántos sois, y te contesto yo misma con el precio exacto y si la casa está libre.",
+    "exactCall": "Llamar al 638 01 44 58",
+    "exactMessage": "¡Hola Silvia! Me gustaría reservar Casa Rural Eufemia. Somos __ personas y nos interesan estas fechas: ",
+    "exactCta": "Consultar fechas por WhatsApp",
     "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad y, desde 5 noches, una experiencia manchega de regalo."
   },
   "notFound": {
@@ -1256,7 +1258,7 @@
     ],
     "note": "Las fechas son las que han publicado los organizadores. Os recomiendo comprobarlas en su web antes de reservar, sobre todo las que aún están por confirmar.",
     "ctaTitle": "¿Venís a alguno de estos eventos?",
-    "ctaText": "Mirad las fechas libres o escribidme y os guardo la casa.",
+    "ctaText": "Escribidme con vuestras fechas y os guardo la casa.",
     "faqs": [
       {
         "question": "¿Dónde dormir para ir al Viña Rock 2027?",

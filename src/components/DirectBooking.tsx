@@ -10,7 +10,7 @@ type CompareRow = { label: string; portals: string; direct: string };
  * El motivo para reservar conmigo y no por un portal.
  *
  * Aquí está el precio "desde", que filtra curiosos y trae consultas más
- * serias, y la comparativa con los portales. Un solo botón, al calendario:
+ * serias, y la comparativa con los portales. Un solo botón, a la parte de reservar de /pricing:
  * WhatsApp ya está en el botón flotante y no se repite. Debajo, en
  * contorno, "Mándaselo a tu grupo", para que lo reenvíen a sus amigos.
  */

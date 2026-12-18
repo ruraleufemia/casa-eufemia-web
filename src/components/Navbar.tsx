@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Home, ImageIcon, Compass, Euro, Utensils, MapPin } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { HOLIDU_URL } from "@/components/WhatsAppButton";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { langOf, localizedPath } from "@/lib/locales";
 
@@ -109,14 +108,14 @@ const Navbar = () => {
                   </Link>
                 );
               })}
-              <a
-                href={HOLIDU_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+              {/* Lleva a la parte de "Reservar" de la página de precios (WhatsApp y
+                  formulario). Ya no enlaza a Holidu: Silvia va a cambiar de plataforma. */}
+              <Link
+                to={`${ruta("/pricing")}#disponibilidad`}
                 className="rounded-md bg-secondary px-5 py-2.5 text-sm font-medium uppercase tracking-widest text-secondary-foreground transition-colors hover:bg-secondary/90"
               >
                 {lang === "en" ? "Book" : "Reservar"}
-              </a>
+              </Link>
               <LanguageSwitcher isTransparent />
             </div>
 

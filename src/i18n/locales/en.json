@@ -92,7 +92,7 @@
     "scrollDown": "Scroll down",
     "title": "Rural holiday home for groups and families in La Mancha: private pool, barbecue and wood-fired oven",
     "lead": "The whole house for 8 guests, all on one floor with an enclosed courtyard, just over two hours from Madrid and next to Campo de Criptana. The ideal meeting point, with no booking-site commission.",
-    "ctaAvailability": "See free dates",
+    "ctaAvailability": "Check dates",
     "ctaGallery": "See the house",
     "imageAlt": "Private pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
     "imageCaption": "Silvia and Maya welcome you",
@@ -253,10 +253,12 @@
     "whatsappMessage": "Hello! I would like to check price and availability at Casa Eufemia.",
     "locationTitle": "Location",
     "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
-    "ctaDates": "See free dates",
-    "exactTitle": "The exact price for your dates",
-    "exactText": "Choose your dates and the number of guests to see the price and whether the house is free. You can book from there too.",
-    "exactCta": "See price and book",
+    "ctaDates": "Check dates",
+    "exactTitle": "Book your dates",
+    "exactText": "Tell me the dates you have in mind and how many you are, and I will reply myself with the exact price and whether the house is free.",
+    "exactCall": "Call +34 638 01 44 58",
+    "exactMessage": "Hello Silvia! I would like to book Casa Rural Eufemia. We are __ people and we are interested in these dates: ",
+    "exactCta": "Ask about dates on WhatsApp",
     "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability and, from 5 nights, a free La Mancha experience."
   },
   "notFound": {
@@ -1256,7 +1258,7 @@
     ],
     "note": "Dates are those published by the organisers. Please check their websites before booking, especially those still to be confirmed.",
     "ctaTitle": "Coming to one of these events?",
-    "ctaText": "Check the free dates or message me and I will hold the house for you.",
+    "ctaText": "Message me with your dates and I will hold the house for you.",
     "faqs": [
       {
         "question": "Where to stay for Viña Rock 2027?",
