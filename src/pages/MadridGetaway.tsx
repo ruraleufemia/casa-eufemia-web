@@ -43,10 +43,9 @@ interface MadridCopy {
 /**
  * Página para el público de Madrid, que es de donde viene la mayoría.
  *
- * No peleamos por "casa rural cerca de Madrid": ahí están las casas de la
- * sierra, a 50 km, y no hay nada que hacer. Peleamos por "escapada rural
- * desde Madrid" y "casa rural a dos horas de Madrid", que es lo que busca
- * quien ya ha aceptado coger la autovía y es verdad en nuestro caso.
+ * Frase principal: "casa rural cerca de Madrid" (decisión de Silvia, 19 dic
+ * 2026: dos horas es estar cerca). Siempre con el dato real de apoyo, 176 km
+ * y poco más de dos horas, para que nadie se lleve una sorpresa.
  */
 const MadridGetaway = () => {
   const { t, i18n } = useTranslation();
@@ -95,7 +94,7 @@ const MadridGetaway = () => {
             src={FOTO}
             srcSet={`${FOTO_800} 800w, ${FOTO} 1200w`}
             sizes="100vw"
-            alt="Mesa de piedra junto a la piscina privada de Casa Rural Eufemia, a poco más de dos horas de Madrid"
+            alt="Mesa de piedra junto a la piscina privada de Casa Rural Eufemia, casa rural cerca de Madrid"
             width={1200}
             height={800}
             fetchpriority="high"

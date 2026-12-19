@@ -99,7 +99,12 @@
     "tagline": "Donde nacen los recuerdos",
     "wholeHouse": "Se alquila la casa entera, nunca por habitaciones. Mínimo 2 noches.",
     "giftExperience": "Reserva directa de 5 noches o más: una experiencia de regalo (gastronómica, cultural, cueva…)",
-    "guarantees": ["Trato directo con Silvia", "Sin comisiones", "Horario flexible", "Mascotas bienvenidas"]
+    "guarantees": [
+      "Trato directo con Silvia",
+      "Sin comisiones",
+      "Horario flexible",
+      "Mascotas bienvenidas"
+    ]
   },
   "about": {
     "title": "Te doy la bienvenida",
@@ -371,9 +376,9 @@
   },
   "seo": {
     "home": {
-      "title": "Casa Rural Eufemia: piscina de agua salina y horno de leña, para 8",
-      "description": "Alquiler íntegro para 8 personas en una planta y patio cerrado en La Mancha. Punto de encuentro ideal entre Madrid y Valencia. Reserva directo sin comisiones.",
-      "keywords": "casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural cerca de Tomelloso, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural con piscina de agua salina, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa"
+      "title": "Casa Rural Eufemia: casa rural cerca de Madrid con piscina, para 8",
+      "description": "Casa rural entera cerca de Madrid (176 km) para 8 personas, en una sola planta, con piscina de agua salina y patio cerrado en La Mancha. Reserva directa sin comisiones.",
+      "keywords": "casa rural cerca de Madrid, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural cerca de Tomelloso, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural con piscina de agua salina, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa"
     },
     "gallery": {
       "title": "La casa: piscina de agua salina, barbacoa y horno de leña",
@@ -523,9 +528,9 @@
   },
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
-    "seoTitle": "Casa rural con piscina, barbacoa y horno de leña en Ciudad Real",
-    "seoDescription": "Casa entera para 8 con piscina privada de agua salina, barbacoa y horno de leña bajo petición, a poco más de dos horas de Madrid. Reserva directa con Silvia, sin comisiones de portales.",
-    "seoKeywords": "casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid, casa rural con piscina de agua salina",
+    "seoTitle": "Casa rural con piscina, barbacoa y horno de leña cerca de Madrid",
+    "seoDescription": "Casa entera para 8 cerca de Madrid (poco más de 2 h) con piscina privada de agua salina, barbacoa y horno de leña bajo petición. Reserva directa con Silvia, sin comisiones de portales.",
+    "seoKeywords": "casa rural con piscina cerca de Madrid, casa rural con barbacoa cerca de Madrid, casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid, casa rural con piscina de agua salina",
     "h1": "Vivienda manchega en una planta con piscina de agua salina, barbacoa y horno tradicional bajo petición",
     "lead": "La piscina, de agua salina, es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
     "intro": "Una casa pensada para disfrutar juntos sin prisas ni horarios. El recinto exterior es totalmente privado y cerrado: mientras los pequeños juegan con seguridad en el patio o se bañan en la piscina, los adultos podéis preparar un buen asado en el horno de leña (bajo petición), hacer una paella o charlar bajo el porche cubierto.",
@@ -698,12 +703,12 @@
     "ctaSilvia": "Consulta disponibilidad directamente con Silvia"
   },
   "madrid": {
-    "breadcrumb": "Escapada desde Madrid",
-    "seoTitle": "Escapada rural desde Madrid: piscina y horno de leña",
-    "seoDescription": "Casa rural entera con piscina privada de agua salina, barbacoa y horno de leña bajo petición a 176 km de Madrid, poco más de dos horas en coche. Hasta 8 personas, todo en una planta.",
-    "seoKeywords": "casa rural con horno de leña cerca de Madrid, escapada rural desde Madrid, casa rural a dos horas de Madrid, casa rural cerca de Madrid con piscina, escapada en familia desde Madrid, casa rural con piscina para familias, casa rural entera cerca de Madrid, fin de semana rural desde Madrid, casa rural La Mancha desde Madrid",
-    "h1": "Escapada rural desde Madrid: la casa entera, con piscina, a poco más de dos horas",
-    "lead": "Si vives en Madrid y buscáis un sitio donde los niños puedan corretear sin molestar a nadie, esta casa está a 176 kilómetros. Se sale después de comer y se llega con luz.",
+    "breadcrumb": "Casa rural cerca de Madrid",
+    "seoTitle": "Casa rural cerca de Madrid con piscina privada y horno de leña",
+    "seoDescription": "Casa rural entera cerca de Madrid, a 176 km (poco más de 2 h en coche): piscina privada de agua salina, barbacoa y horno de leña bajo petición. Hasta 8 personas, todo en una planta.",
+    "seoKeywords": "casa rural cerca de Madrid, casa rural cerca de Madrid con piscina privada, casa rural entera cerca de Madrid, casa rural para 8 personas cerca de Madrid, casa rural cerca de Madrid con niños, casa rural para grupos de amigos cerca de Madrid, casa rural con horno de leña cerca de Madrid, casa rural cerca de Madrid que admite perros, escapada rural desde Madrid, casa rural a dos horas de Madrid, fin de semana rural cerca de Madrid, casa rural La Mancha cerca de Madrid",
+    "h1": "Casa rural cerca de Madrid: la casa entera, con piscina privada, a poco más de dos horas",
+    "lead": "Si vives en Madrid y buscáis una casa rural cerca, donde los niños puedan corretear sin molestar a nadie, esta está a 176 kilómetros. Se sale después de comer y se llega con luz.",
     "intro": "La mayoría de las familias que vienen son de Madrid. Y casi todas me dicen lo mismo al llegar: que esperaban más viaje. Arenales de San Gregorio está en pleno centro de La Mancha, en la salida natural hacia el sur, así que el trayecto es corto y aburrido en el buen sentido: sin puertos, sin curvas y sin atascos de sierra un domingo por la tarde.",
     "tripTitle": "Cuánto se tarda de verdad",
     "bullets": [
@@ -718,6 +723,10 @@
     "families": "La casa está entera en una sola planta, sin escaleras (solo hay un escalón en la puerta principal, y por la de atrás se entra a ras de suelo), así que los peques se mueven solos y tú no vas detrás con el alma en vilo. La piscina es privada y no la comparte nadie más: ni horarios, ni toallas de otros, ni esperar para bañarse. Hay cuna gratis si la pedís, juegos de mesa para la siesta larga y un parque en el pueblo a un paseo corto. Y por la noche se oye el campo, que para quien viene de Madrid es media escapada.",
     "tip": "Mi consejo: si podéis, veníos de jueves a domingo en vez de solo el fin de semana. El jueves se conduce mejor, la casa sale más a cuenta por noche y da tiempo a hacer una excursión sin que el viaje se coma el día.",
     "faqs": [
+      {
+        "question": "¿Está cerca de Madrid?",
+        "answer": "Sí: está a 176 kilómetros de Madrid, poco más de dos horas en coche por autovía, sin puertos de montaña. También hay tren directo de Madrid-Atocha a Alcázar de San Juan en hora y media."
+      },
       {
         "question": "¿Cuánto se tarda desde Madrid a la casa?",
         "answer": "Son 176 kilómetros y poco más de dos horas en coche. Es un trayecto llano y directo, sin puertos de montaña."
@@ -737,6 +746,18 @@
       {
         "question": "¿Cuántas noches merece la pena desde Madrid?",
         "answer": "Con dos noches se disfruta, pero desde tres el viaje se nota mucho menos y da tiempo a ver los molinos, Tomelloso y Ruidera sin prisa. Desde cinco noches incluyo una experiencia manchega gratis."
+      },
+      {
+        "question": "¿Sirve para un grupo de amigos de Madrid?",
+        "answer": "Sí. Se alquila la casa entera para hasta 8 personas, con 3 dormitorios y 2 baños, piscina privada, barbacoa bajo porche y horno de leña bajo petición. No la compartís con nadie."
+      },
+      {
+        "question": "¿Puedo ir con mi perro desde Madrid?",
+        "answer": "Sí. Las mascotas son bienvenidas bajo petición, con un máximo de 2 y un suplemento de 20 € por mascota y estancia. El patio y el jardín están cerrados."
+      },
+      {
+        "question": "¿Merece la pena en invierno?",
+        "answer": "Sí. La casa tiene calefacción y estufa de pellets, y en invierno se disfrutan mucho las cuevas y bodegas de Tomelloso, los molinos de Campo de Criptana y el horno de leña (bajo petición y con suplemento)."
       }
     ],
     "planTitle": "Un plan de jueves a domingo",
