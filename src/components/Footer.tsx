@@ -209,7 +209,7 @@ const Footer = () => {
                 <Instagram className="h-5 w-5" />
               </a>
               <a
-                href="https://www.tiktok.com/@casa_eufemia"
+                href="https://www.tiktok.com/@casaeufemia"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-background/20 text-background/80 transition-colors hover:border-background/60 hover:bg-background/10 hover:text-background"
