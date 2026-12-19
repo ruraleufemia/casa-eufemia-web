@@ -98,7 +98,7 @@
     "imageCaption": "Silvia y Maya te dan la bienvenida",
     "tagline": "Donde nacen los recuerdos",
     "wholeHouse": "Se alquila la casa entera, nunca por habitaciones. Mínimo 2 noches.",
-    "giftExperience": "Reserva directa de 5 noches o más: una experiencia de regalo (gastronómica, cultural, cueva…)",
+    "giftExperience": "Mi guía manchega: cuevas, bodegas, molinos y rutas, con mis contactos de confianza",
     "guarantees": [
       "Trato directo con Silvia",
       "Sin comisiones",
@@ -128,7 +128,7 @@
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
     "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
     "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
-    "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os ayudo a organizar molinos, cuevas, vino y Quijote."
+    "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os cuento qué merece la pena de molinos, cuevas, vino y Quijote."
   },
   "amenities": {
     "title": "Comodidades",
@@ -244,14 +244,14 @@
         "Aparcamiento gratis en la puerta"
       ],
       "extraTitle": "Aparte",
-      "extra": "El horno de leña se usa bajo petición y con suplemento: avisadnos al reservar, porque lo preparamos con las vasijas de barro y todo lo necesario. Si queréis, también os dejamos el carbón para la barbacoa, con suplemento."
+      "extra": "El horno de leña se puede usar bajo petición y con suplemento, que incluye la leña y las cazuelas de barro: avisadnos al reservar. También tenéis carbón para la barbacoa, con suplemento."
     },
     "perks": [
       "Precio final sin comisiones ni recargos de plataformas externas.",
       "Ubicación estratégica a mitad de camino entre Madrid, Andalucía y Levante para facilitar el encuentro de grupos que vienen de distintas ciudades.",
       "Flexibilidad horaria de entrada y salida según disponibilidad para aprovechar el fin de semana al máximo.",
       "Cuna gratuita avisando previamente. Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia).",
-      "Experiencia manchega de regalo, a elegir, en estancias de 5 noches o más."
+      "Mi guía manchega, con mis contactos de confianza para cuevas, bodegas y rutas."
     ],
     "directBookingNote": "Mejores condiciones por reserva directa",
     "whatsappCta": "Consultar por WhatsApp",
@@ -264,7 +264,7 @@
     "exactCall": "Llamar al 638 01 44 58",
     "exactMessage": "¡Hola Silvia! Me gustaría reservar Casa Rural Eufemia. Somos __ personas y nos interesan estas fechas: ",
     "exactCta": "Consultar fechas por WhatsApp",
-    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad y, desde 5 noches, una experiencia manchega de regalo."
+    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad y trato directo conmigo desde el primer mensaje."
   },
   "notFound": {
     "title": "404",
@@ -365,8 +365,8 @@
     },
     "cooperativaVinas": {
       "title": "Cuevas de Tomelloso y ruta del vino en La Mancha",
-      "excerpt": "Cuevas excavadas bajo las casas, bodegas y vino manchego a un cuarto de hora de Casa Rural Eufemia. La visita a la cueva os la reservo yo.",
-      "content": "## Bajar a una cueva de Tomelloso\n\nTomelloso está a un cuarto de hora de mi casa. Bajo sus calles hay más de dos mil cuevas excavadas a mano, a unos doce metros de profundidad, donde se hacía y se guardaba el vino. Arriba casi nadie sabe que están ahí.\n\n## De la reserva me encargo yo\n\nDecidme cuándo venís y cuántos sois, y os la cuadro. Hay que pedirla con días de antelación, porque algunas cuevas no admiten más de doce personas y las que se pueden ver dependen de la época del año.\n\n## La ruta del vino\n\nTomelloso es tierra de vino: bodegas que se pueden visitar, como la cooperativa Virgen de las Viñas, una de las más grandes de España, los bombos del campo y el Museo del Carro.\n\nA 25 km de casa está Socuéllamos, con el Museo Torre del Vino. A primeros de septiembre celebra el Patio del Vino, junto con la vendimia.\n\n## Una experiencia manchega de regalo\n\nSi reserváis directamente conmigo 5 noches o más, os regalo una experiencia manchega a elegir.\n\n## Y después, a la piscina\n\nMi casa es familiar y se alquila entera, para 8 personas, con piscina privada de agua salina y barbacoa. Habláis directamente conmigo. Las mascotas son siempre bienvenidas, bajo petición.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
+      "excerpt": "Cuevas excavadas bajo las casas, bodegas y vino manchego a un cuarto de hora de Casa Rural Eufemia. Os digo cómo reservar la visita a la cueva.",
+      "content": "## Bajar a una cueva de Tomelloso\n\nTomelloso está a un cuarto de hora de mi casa. Bajo sus calles hay más de dos mil cuevas excavadas a mano, a unos doce metros de profundidad, donde se hacía y se guardaba el vino. Arriba casi nadie sabe que están ahí.\n\n## Cómo reservar la visita\n\nDecidme cuándo venís y os paso el contacto de las cuevas que se pueden visitar en esas fechas. La reserva la hacéis directamente con ellas, con días de antelación, porque algunas cuevas no admiten más de doce personas y las que se pueden ver dependen de la época del año.\n\n## La ruta del vino\n\nTomelloso es tierra de vino: bodegas que se pueden visitar, como la cooperativa Virgen de las Viñas, una de las más grandes de España, los bombos del campo y el Museo del Carro.\n\nA 25 km de casa está Socuéllamos, con el Museo Torre del Vino. A primeros de septiembre celebra el Patio del Vino, junto con la vendimia.\n\n## Mi guía manchega\n\nA quien se aloja en casa le paso mi lista de cuevas, bodegas y rutas, con mis contactos de confianza.\n\n## Y después, a la piscina\n\nMi casa es familiar y se alquila entera, para 8 personas, con piscina privada de agua salina y barbacoa. Habláis directamente conmigo. Las mascotas son siempre bienvenidas, bajo petición.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
     },
     "toboso": {
       "title": "El Toboso y la Casa de Dulcinea desde una casa rural",
@@ -421,7 +421,7 @@
       ],
       "whatToSeeTitle": "Qué ver en Campo de Criptana",
       "whatToSee": "Lo más conocido son los molinos de viento de la sierra y su atardecer, pero también merece la pena el barrio del Albaicín, con sus casas encaladas, y muy cerca tienes El Toboso. Desde casa llegas fácil a Tomelloso, con sus cuevas y bodegas, y a las Lagunas de Ruidera.",
-      "tip": "Sube a los molinos a la caída del sol y vuelve a cenar al patio, con la barbacoa encendida. Y si te quedas 5 noches o más reservando directamente, te regalamos una experiencia manchega a elegir.",
+      "tip": "Sube a los molinos a la caída del sol y vuelve a cenar al patio, con la barbacoa encendida. Y si queréis más planes, os paso mi guía manchega con mis sitios de confianza.",
       "faqs": [
         {
           "question": "¿A cuánto está la casa de Campo de Criptana?",
@@ -464,7 +464,7 @@
       ],
       "whatToSeeTitle": "Qué ver en Tomelloso",
       "whatToSee": "Tomelloso es tierra de vino: bodegas visitables, las cuevas excavadas bajo las casas y los bombos del campo. Añade el Museo del Carro y la gastronomía manchega, y tienes el fin de semana resuelto. Desde casa también llegas a Campo de Criptana y a las Lagunas de Ruidera.",
-      "tip": "Reserva la visita a la bodega con antelación, sobre todo en vendimia, y deja la tarde libre para volver a la piscina. Si os quedáis 5 noches o más reservando directamente, os regalo una experiencia manchega a elegir.",
+      "tip": "Reserva la visita a la bodega con antelación, sobre todo en vendimia, y deja la tarde libre para volver a la piscina. Y os paso mi guía manchega, con bodegas y cuevas de confianza.",
       "faqs": [
         {
           "question": "¿A cuánto está la casa de Tomelloso?",
@@ -484,7 +484,7 @@
         },
         {
           "question": "¿Qué incluye la reserva directa?",
-          "answer": "Reservando directamente conmigo hablas conmigo, tienes más flexibilidad en la entrada y la salida si hay disponibilidad y, a partir de 5 noches, una experiencia manchega de regalo."
+          "answer": "Reservando directamente conmigo hablas conmigo, tienes más flexibilidad en la entrada y la salida si hay disponibilidad y te paso mi guía manchega con mis contactos de confianza."
         }
       ]
     },
@@ -507,7 +507,7 @@
       ],
       "whatToSeeTitle": "Qué ver en Socuéllamos",
       "whatToSee": "A Socuéllamos la llaman la patria del vino, y tiene trece bodegas con denominación de origen de La Mancha. Lo más visitado es el Museo Torre del Vino, montado en una antigua estación de ferrocarril, con una torre mirador desde la que se ve el pueblo entero. A primeros de septiembre llega el Patio del Vino, junto con la vendimia. Y a las afueras está el Balneario de la Hijosa, de aguas sulfatadas.",
-      "tip": "Si venís por el vino, dejad el museo para la mañana y las bodegas para después de comer. Y si os quedáis 5 noches o más reservando directamente, os regalo una experiencia manchega a elegir: una cata entra perfecta en este plan.",
+      "tip": "Si venís por el vino, dejad el museo para la mañana y las bodegas para después de comer. Y os paso mi lista de bodegas de confianza: una cata entra perfecta en este plan.",
       "faqs": [
         {
           "question": "¿A cuánto está la casa de Socuéllamos?",
@@ -537,7 +537,7 @@
     "poolTitle": "La piscina",
     "pool": "Es de agua salina, que no pica en los ojos ni reseca la piel, y es privada, de uso exclusivo de quien tiene la casa. Está en el jardín, a la vista desde el porche, así que puedes estar con los niños en el agua sin levantarte de la mesa. La temporada de baño va del 1 de mayo al 15 de octubre.",
     "bbqTitle": "La barbacoa y el horno de leña",
-    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña se usa bajo petición y con suplemento: avisadnos al reservar, porque lo preparamos con las vasijas de barro y todo lo necesario. Si queréis, también os dejamos el carbón para la barbacoa, con suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
+    "bbq": "La barbacoa está bajo el porche, no a la intemperie, y al lado tiene el horno de leña. Eso cambia mucho las cosas: se puede encender con viento o con lluvia, y la mesa está al lado, cubierta. La barbacoa es de carbón. El horno de leña se puede usar bajo petición y con suplemento, que incluye la leña y las cazuelas de barro: avisadnos al reservar. También tenéis carbón para la barbacoa, con suplemento. Hay utensilios y sitio de sobra para preparar. Si queréis venir a hacer una comida larga, este es el sitio.",
     "bullets": [
       "Parcela cerrada de 290 m²: espacio exterior privado con mesas de piedra donde los niños corren sin peligro y los grupos disfrutan de sobremesas al aire libre.",
       "Piscina de agua salina y de uso exclusivo: perfecta para refrescarse en verano en total intimidad, sin picor de ojos ni irritaciones en la piel.",
@@ -673,9 +673,9 @@
     "perks": {
       "flexible": "Entrada y salida flexibles",
       "pets": "Mascotas bienvenidas bajo petición (20 € por mascota y estancia, máximo 2)",
-      "experience": "Experiencia manchega gratis desde 5 noches"
+      "experience": "Mi guía manchega, con contactos de confianza"
     },
-    "note": "El precio es el mismo que en los portales y, reservando conmigo, sumas horarios flexibles, trato directo y una experiencia de regalo desde 5 noches.",
+    "note": "El precio es el mismo que en los portales y, reservando conmigo, sumas horarios flexibles, trato directo y mi guía manchega.",
     "cta": "Elegir mis fechas",
     "whatsappMessage": "Hola Silvia, quería consultar fechas y precio en Casa Rural Eufemia.",
     "compare": {
@@ -689,9 +689,9 @@
           "direct": "Flexibles, según disponibilidad"
         },
         {
-          "label": "Experiencia manchega",
-          "portals": "No incluida",
-          "direct": "Gratis desde 5 noches, a elegir"
+          "label": "Guía manchega",
+          "portals": "Información básica de la zona",
+          "direct": "Mi guía, con contactos de confianza"
         },
         {
           "label": "Con quién hablas",
@@ -714,7 +714,7 @@
     "bullets": [
       "176 kilómetros desde Madrid y poco más de dos horas en coche, sin pasar por montaña.",
       "Barbacoa y nuestro horno tradicional bajo porche, para asar a la leña en el patio, que en un piso de Madrid no se puede. El horno es siempre bajo petición y con suplemento.",
-      "También se puede venir en tren: hay directos entre Madrid-Atocha y Alcázar de San Juan en hora y media, unas diez veces al día. Si venís así, escríbeme y organizamos el último tramo.",
+      "También se puede venir en tren: hay directos entre Madrid-Atocha y Alcázar de San Juan en hora y media, unas diez veces al día. Si venís así, escribidme y os cuento cómo hacer el último tramo desde la estación.",
       "Los molinos de Campo de Criptana quedan a 13 kilómetros, menos de diez minutos.",
       "Tomelloso, con sus cuevas y sus bodegas, a un cuarto de hora.",
       "Las Lagunas de Ruidera, para pasar el día en el agua, son la excursión clásica desde la casa."
@@ -745,7 +745,7 @@
       },
       {
         "question": "¿Cuántas noches merece la pena desde Madrid?",
-        "answer": "Con dos noches se disfruta, pero desde tres el viaje se nota mucho menos y da tiempo a ver los molinos, Tomelloso y Ruidera sin prisa. Desde cinco noches incluyo una experiencia manchega gratis."
+        "answer": "Con dos noches se disfruta, pero desde tres el viaje se nota mucho menos y da tiempo a ver los molinos, Tomelloso y Ruidera sin prisa. Y os paso mi guía manchega para aprovechar cada día."
       },
       {
         "question": "¿Sirve para un grupo de amigos de Madrid?",
@@ -784,15 +784,15 @@
   },
   "experiences": {
     "breadcrumb": "Experiencias",
-    "seoTitle": "Experiencias en La Mancha desde 5 noches",
+    "seoTitle": "Mi guía manchega: qué hacer cerca de la casa",
     "cta": "Escríbeme por WhatsApp",
-    "whatsappMessage": "¡Hola Silvia! Me interesan las experiencias de la casa. ¿Me cuentas?",
-    "h1": "Experiencias en La Mancha",
-    "lead": "Una experiencia a partir de 5 noches, por reserva directa.",
+    "whatsappMessage": "¡Hola Silvia! Me interesa tu guía manchega. ¿Me cuentas?",
+    "h1": "Mi guía manchega",
+    "lead": "Os paso mi lista de sitios de confianza, con sus contactos. La reserva y el pago los hacéis directamente con ellos.",
     "options": [
       {
         "name": "Gastronómica",
-        "text": "Queso manchego, cocina de la zona y cata de vinos."
+        "text": "Queserías, cocina de la zona y bodegas con cata."
       },
       {
         "name": "Agrícola",
@@ -808,11 +808,11 @@
       },
       {
         "name": "Visita a cueva",
-        "text": "Las cuevas de Tomelloso, por dentro y con visita guiada."
+        "text": "Las cuevas de Tomelloso por dentro, con la visita guiada de las propias cuevas."
       }
     ],
-    "seoDescription": "Una experiencia en La Mancha a partir de 5 noches por reserva directa: gastronómica, agrícola, cultural, deportiva o visita a cueva en Tomelloso.",
-    "seoKeywords": "cuevas de Tomelloso, visita a cueva en Tomelloso, experiencias en La Mancha, casa rural con experiencias"
+    "seoDescription": "Mi guía de La Mancha para huéspedes: queserías, bodegas, vendimia, molinos, rutas en bici y cuevas de Tomelloso, con contactos de confianza.",
+    "seoKeywords": "cuevas de Tomelloso, visita a cueva en Tomelloso, experiencias en La Mancha, qué hacer en La Mancha"
   },
   "nearbySights": {
     "breadcrumb": "Qué ver cerca",
@@ -840,7 +840,7 @@
         "distance": "un cuarto de hora",
         "body": [
           "Descubre la cultura del vino manchego bajando a las antiguas cuevas excavadas bajo tierra, una experiencia que fascina tanto a adultos como a niños.",
-          "Debajo de las casas hay más de dos mil cuevas excavadas a mano, a unos doce metros, donde se hacía y se guardaba el vino. Dieciséis se pueden visitar y de reservarlas me encargo yo.",
+          "Debajo de las casas hay más de dos mil cuevas excavadas a mano, a unos doce metros, donde se hacía y se guardaba el vino. Dieciséis se pueden visitar y os paso el contacto para reservar.",
           "Arriba, en la calle, quedan las tinajas pintadas y las chimeneas de las antiguas destilerías. Y están las bodegas, algunas con galerías de barricas bajo tierra, y la cooperativa Virgen de las Viñas, que es una de las más grandes de España."
         ]
       },
@@ -939,15 +939,15 @@
   "lamancha": {
     "eyebrow": "Experiencias manchegas",
     "title": "Mucho más que una escapada: descubre La Mancha de mi mano",
-    "lead": "No te entrego unas llaves y desaparezco. Te cuento qué merece la pena según la época y cuántas noches os quedéis, y lo organizo yo contigo.",
+    "lead": "No te entrego unas llaves y desaparezco. Te cuento qué merece la pena según la época y cuántas noches os quedéis, y te paso mis contactos de confianza.",
     "items": [
-      "Experiencias gastronómicas, culturales, agrícolas y deportivas",
+      "Planes gastronómicos, culturales, agrícolas y deportivos",
       "Cuevas-bodega de Tomelloso y bodegas de la zona",
       "Los molinos de Campo de Criptana y los sitios que te recomiendo",
       "Actividades a medida de la duración de vuestra estancia"
     ],
-    "stay": "Reservando directamente 5 noches o más, una experiencia de regalo, a elegir.",
-    "ctaExperiences": "Ver las experiencias",
+    "stay": "A quien se aloja en casa le paso mi guía manchega, con mis contactos de confianza.",
+    "ctaExperiences": "Ver mi guía manchega",
     "ctaNearby": "Qué ver cerca"
   },
   "centro": {
@@ -1094,7 +1094,7 @@
       }
     ],
     "ctaTitle": "¿Eres quien organiza el próximo reencuentro?",
-    "ctaText": "Escríbeme por WhatsApp o rellena el formulario de contacto, dime desde qué ciudades venís y qué fechas tenéis en mente. Te confirmo disponibilidad al momento, te doy el precio cerrado sin comisiones de portales y te ayudo a organizar los detalles para que solo tengáis que disfrutar.",
+    "ctaText": "Escríbeme por WhatsApp o rellena el formulario de contacto, dime desde qué ciudades venís y qué fechas tenéis en mente. Te confirmo disponibilidad al momento, te doy el precio cerrado sin comisiones de portales y te cuento todo lo que necesitéis saber para que solo tengáis que disfrutar.",
     "ctaButton": "Consultar fechas para nuestro grupo con Silvia",
     "ctaMessage": "Hola Silvia, organizo un reencuentro de ___ personas. Venimos desde ___ y nos gustaría consultar disponibilidad para las fechas..."
   },
@@ -1138,7 +1138,7 @@
       },
       {
         "name": "Pantano de Peñarroya",
-        "text": "Con visita guiada. Si os interesa, llamo para reservaros."
+        "text": "Con visita guiada. Si os interesa, os paso el contacto para reservar."
       },
       {
         "name": "Lagunas de Ruidera",
@@ -1266,7 +1266,7 @@
       },
       {
         "name": "Vendimia",
-        "text": "En septiembre se vendimia en toda la comarca. Si os quedáis 5 noches o más, una de las experiencias que podéis elegir es la agrícola."
+        "text": "En septiembre se vendimia en toda la comarca. Preguntadme y os digo dónde se puede ver de cerca."
       }
     ],
     "whyTitle": "Por qué dormir en Casa Rural Eufemia si venís a un evento",
