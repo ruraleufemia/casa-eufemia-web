@@ -38,7 +38,7 @@ const FaqSection = () => {
           },
           {
             question: "Are the wood-fired oven and charcoal included?",
-            answer: "No. The wood-fired oven is available on request, with an extra charge: let us know when you book, because we get it ready with the clay pots and everything you need. If you like, we can also leave charcoal ready for the barbecue, with an extra charge. Bed linen, towels and pellets for the stove are included.",
+            answer: "No. The wood-fired oven can be used on request, with an extra charge that includes the firewood and the clay pots: let us know when you book. Charcoal for the barbecue is also available, with an extra charge. Bed linen, towels and pellets for the stove are included.",
           },
           {
             question: "Is Casa Rural Eufemia pet friendly?",
@@ -85,7 +85,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Están incluidos el horno de leña y el carbón?",
-            answer: "No. El horno de leña se usa bajo petición y con suplemento: avisadnos al reservar, porque lo preparamos con las vasijas de barro y todo lo necesario. Si queréis, también os dejamos el carbón para la barbacoa, con suplemento. Lo que sí está incluido: sábanas, toallas y los pellets de la estufa.",
+            answer: "No. El horno de leña se puede usar bajo petición y con suplemento, que incluye la leña y las cazuelas de barro: avisadnos al reservar. También tenéis carbón para la barbacoa, con suplemento. Lo que sí está incluido: sábanas, toallas y los pellets de la estufa.",
           },
           {
             question: "¿Casa Rural Eufemia admite mascotas?",
@@ -93,7 +93,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Qué se puede visitar cerca de Arenales de San Gregorio?",
-            answer: "A menos de 20 minutos en coche tenéis planes ideales para todas las edades: los famosos molinos de viento de Campo de Criptana y las bodegas y cuevas subterráneas de Tomelloso. Y algo más lejos, las cascadas y rutas de naturaleza de las Lagunas de Ruidera. Como anfitriona, os ayudo a organizar vuestra ruta según los días que vengáis.",
+            answer: "A menos de 20 minutos en coche tenéis planes ideales para todas las edades: los famosos molinos de viento de Campo de Criptana y las bodegas y cuevas subterráneas de Tomelloso. Y algo más lejos, las cascadas y rutas de naturaleza de las Lagunas de Ruidera. Como anfitriona, os cuento qué merece la pena según los días que vengáis.",
           },
           {
             question: "¿Hay tiendas en el pueblo?",
@@ -101,7 +101,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
-            answer: "Escríbeme por WhatsApp o desde el formulario de contacto con tus fechas y cuántos sois, y te digo al momento si está libre y el precio final. Al reservar directo con Silvia, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y, desde 5 noches, tienes una experiencia manchega de regalo a elegir.",
+            answer: "Escríbeme por WhatsApp o desde el formulario de contacto con tus fechas y cuántos sois, y te digo al momento si está libre y el precio final. Al reservar directo con Silvia, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y te paso mi guía manchega con mis contactos de confianza.",
           },
         ],
       };

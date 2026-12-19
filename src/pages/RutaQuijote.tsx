@@ -44,7 +44,7 @@ const COPY = {
       {
         name: "Día 2 · El Toboso y las cuevas de Tomelloso",
         stops: ["El Toboso, el pueblo de Dulcinea", "Comida en casa: barbacoa y piscina", "Tarde en Tomelloso: una cueva por dentro"],
-        text: "Por la mañana, El Toboso, a 30 km. Volved a comer a casa y descansad en la piscina. Por la tarde, a un cuarto de hora, bajad a una de las cuevas excavadas bajo las casas de Tomelloso, donde se hacía el vino. De reservar la visita me encargo yo.",
+        text: "Por la mañana, El Toboso, a 30 km. Volved a comer a casa y descansad en la piscina. Por la tarde, a un cuarto de hora, bajad a una de las cuevas excavadas bajo las casas de Tomelloso, donde se hacía el vino. Os paso el contacto para reservar la visita.",
       },
       {
         name: "Día 3 · Donde empezó el Quijote",
@@ -56,10 +56,10 @@ const COPY = {
     includes: [
       "La casa entera para tu grupo, hasta 8 personas: 3 dormitorios y 2 baños, todo en una planta",
       "Piscina privada de agua salina en temporada, barbacoa y horno de leña bajo petición, con suplemento",
-      "Te ayudo a reservar las visitas, como las cuevas de Tomelloso",
+      "Mis contactos de confianza para las visitas, como las cuevas de Tomelloso",
       "Mis recomendaciones de dónde comer en cada pueblo",
       "Entrada antes o salida más tarde si hay disponibilidad",
-      "Una experiencia manchega gratis desde 5 noches",
+      "Mi guía manchega, con mis sitios de confianza",
     ],
     priceTitle: "Precio",
     priceText: "Depende de las fechas y de las noches. Dime tus fechas y te digo el precio al momento, sin comisiones de portales.",
@@ -95,7 +95,7 @@ const COPY = {
       {
         name: "Day 2 · El Toboso and the Tomelloso caves",
         stops: ["El Toboso, Dulcinea's village", "Lunch at the house: barbecue and pool", "Afternoon in Tomelloso: inside a wine cave"],
-        text: "In the morning, El Toboso, 30 km away. Come back for lunch and a rest by the pool. In the afternoon, a quarter of an hour away, go down into one of the caves dug under the houses of Tomelloso, where the wine was made. I will book the visit for you.",
+        text: "In the morning, El Toboso, 30 km away. Come back for lunch and a rest by the pool. In the afternoon, a quarter of an hour away, go down into one of the caves dug under the houses of Tomelloso, where the wine was made. I will give you the contact to book the visit.",
       },
       {
         name: "Day 3 · Where Don Quixote began",
@@ -107,10 +107,10 @@ const COPY = {
     includes: [
       "The whole house for your group, up to 8 people: 3 bedrooms and 2 bathrooms, all on one floor",
       "Private saltwater pool in season, barbecue and a wood-fired oven on request, with an extra charge",
-      "Help booking visits, such as the Tomelloso caves",
+      "My trusted contacts for visits, such as the Tomelloso caves",
       "My tips on where to eat in each town",
       "Early check-in or late check-out when available",
-      "A free La Mancha experience for stays of 5 nights or more",
+      "My La Mancha guide, with my trusted places",
     ],
     priceTitle: "Price",
     priceText: "It depends on the dates and number of nights. Tell me your dates and I will give you the price straight away, with no booking-site commission.",

@@ -34,14 +34,14 @@ const HornoYPiscinaBanda = () => {
         eyebrow: "In the courtyard",
         title: "A saltwater pool and a wood-fired oven",
         pool: "Private saltwater pool, which does not sting the eyes or dry the skin (1 May to 15 October).",
-        oven: "Traditional wood-fired oven, always on request and with an extra charge: ask for it when you book and we get it ready with the clay pots.",
+        oven: "Traditional wood-fired oven, always on request and with an extra charge: ask for it when you book. The charge includes the firewood and the clay pots.",
         link: "See the pool, the barbecue and the oven",
       }
     : {
         eyebrow: "En el patio",
         title: "Piscina de agua salina y horno de leña",
         pool: "Piscina privada de agua salina, que no pica en los ojos ni reseca la piel (del 1 de mayo al 15 de octubre).",
-        oven: "Horno de leña tradicional, siempre bajo petición y con suplemento: pídelo al reservar y te lo dejamos preparado con las cazuelas de barro.",
+        oven: "Horno de leña tradicional, siempre bajo petición y con suplemento: pídelo al reservar. El suplemento incluye la leña y las cazuelas de barro.",
         link: "Ver la piscina, la barbacoa y el horno",
       };
 

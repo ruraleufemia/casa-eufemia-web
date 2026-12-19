@@ -98,7 +98,7 @@
     "imageCaption": "Silvia and Maya welcome you",
     "tagline": "Where memories are made",
     "wholeHouse": "You rent the whole house, never single rooms. Minimum 2 nights.",
-    "giftExperience": "Book direct for 5 nights or more: a free experience (food, culture, wine cave…)",
+    "giftExperience": "My La Mancha guide: caves, wineries, windmills and routes, with my trusted contacts",
     "guarantees": ["Deal directly with Silvia", "No commission", "Flexible check-in times", "Pets welcome"]
   },
   "about": {
@@ -123,7 +123,7 @@
     "architectureP1": "Casa Eufemia combines traditional La Mancha architecture with modern amenities. Its adobe walls maintain a pleasant temperature throughout the year.",
     "architectureP2": "The house is distributed on a single floor, on a 290 m² plot, with large bright spaces including a living-dining room, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
     "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the Mediterranean climate.",
-    "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I help you plan windmills, caves, wine and Don Quixote."
+    "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I tell you what is worth seeing: windmills, caves, wine and Don Quixote."
   },
   "amenities": {
     "title": "Amenities",
@@ -239,14 +239,14 @@
         "Free parking at the door"
       ],
       "extraTitle": "Extra",
-      "extra": "The wood-fired oven is available on request, with an extra charge: let us know when you book, because we get it ready with the clay pots and everything you need. If you like, we can also leave charcoal ready for the barbecue, with an extra charge."
+      "extra": "The wood-fired oven can be used on request, with an extra charge that includes the firewood and the clay pots: let us know when you book. Charcoal for the barbecue is also available, with an extra charge."
     },
     "perks": [
       "Final price with no commission or booking-site surcharges.",
       "A strategic location halfway between Madrid, Andalusia and the Valencia region, so groups coming from different cities can meet easily.",
       "Flexible check-in and check-out times, subject to availability, to make the most of your weekend.",
       "Free cot with prior notice. Pets welcome on request (20 € per pet per stay, maximum 2).",
-      "A La Mancha experience of your choice, on me, for stays of 5 nights or more."
+      "My La Mancha guide, with my trusted contacts for caves, wineries and routes."
     ],
     "directBookingNote": "Better conditions for direct bookings",
     "whatsappCta": "Ask on WhatsApp",
@@ -259,7 +259,7 @@
     "exactCall": "Call +34 638 01 44 58",
     "exactMessage": "Hello Silvia! I would like to book Casa Rural Eufemia. We are __ people and we are interested in these dates: ",
     "exactCta": "Ask about dates on WhatsApp",
-    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability and, from 5 nights, a free La Mancha experience."
+    "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability and direct contact with me from the first message."
   },
   "notFound": {
     "title": "404",
@@ -360,8 +360,8 @@
     },
     "cooperativaVinas": {
       "title": "Tomelloso wine caves and the La Mancha wine route",
-      "excerpt": "Caves dug beneath the houses, wineries and La Mancha wine a quarter of an hour from Casa Rural Eufemia. I book the cave visit for you.",
-      "content": "## Going down into a Tomelloso cave\n\nTomelloso is a quarter of an hour from my house. Beneath its streets are more than two thousand hand-dug caves, about twelve metres deep, where wine was made and stored. Up above, hardly anyone knows they are there.\n\n## I take care of the booking\n\nTell me when you are coming and how many you are, and I will arrange it. Book some days ahead: some caves take no more than twelve people, and which ones you can see depends on the time of year.\n\n## The wine route\n\nTomelloso is wine country: wineries you can visit, such as the Virgen de las Viñas cooperative, one of the largest in Spain, the stone field huts known as bombos, and the Cart Museum.\n\nSocuéllamos, 25 km from the house, has the Torre del Vino Museum. In early September it holds the Patio del Vino, alongside the grape harvest.\n\n## A La Mancha experience as a gift\n\nBook 5 nights or more directly with me and you get a La Mancha experience of your choice.\n\n## And then, the pool\n\nMine is a family house, rented whole, for up to 8 people, with a private saltwater pool and barbecue. You deal directly with me. Pets are always welcome, on request.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
+      "excerpt": "Caves dug beneath the houses, wineries and La Mancha wine a quarter of an hour from Casa Rural Eufemia. I tell you how to book the cave visit.",
+      "content": "## Going down into a Tomelloso cave\n\nTomelloso is a quarter of an hour from my house. Beneath its streets are more than two thousand hand-dug caves, about twelve metres deep, where wine was made and stored. Up above, hardly anyone knows they are there.\n\n## How to book the visit\n\nTell me when you are coming and I will give you the contact for the caves open on those dates. You book directly with them, some days ahead: some caves take no more than twelve people, and which ones you can see depends on the time of year.\n\n## The wine route\n\nTomelloso is wine country: wineries you can visit, such as the Virgen de las Viñas cooperative, one of the largest in Spain, the stone field huts known as bombos, and the Cart Museum.\n\nSocuéllamos, 25 km from the house, has the Torre del Vino Museum. In early September it holds the Patio del Vino, alongside the grape harvest.\n\n## My La Mancha guide\n\nEveryone who stays at the house gets my list of caves, wineries and routes, with my trusted contacts.\n\n## And then, the pool\n\nMine is a family house, rented whole, for up to 8 people, with a private saltwater pool and barbecue. You deal directly with me. Pets are always welcome, on request.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
     },
     "toboso": {
       "title": "El Toboso and Dulcinea's House from a country house",
@@ -416,7 +416,7 @@
       ],
       "whatToSeeTitle": "What to see in Campo de Criptana",
       "whatToSee": "The windmills on the ridge and their sunset are the main draw, but the whitewashed Albaicín quarter is worth a walk, and El Toboso is very close. From the house you can also reach Tomelloso, with its wine caves and wineries, and the Lagunas de Ruidera.",
-      "tip": "Go up to the windmills at sunset and come back for dinner in the courtyard, with the barbecue lit. And if you stay 5 nights or more booking directly, we give you a La Mancha experience of your choice.",
+      "tip": "Go up to the windmills at sunset and come back for dinner in the courtyard, with the barbecue lit. And if you want more ideas, I will give you my La Mancha guide with my trusted places.",
       "faqs": [
         {
           "question": "How far is the house from Campo de Criptana?",
@@ -459,7 +459,7 @@
       ],
       "whatToSeeTitle": "What to see in Tomelloso",
       "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
-      "tip": "Book the winery visit ahead, especially during the harvest, and keep the afternoon free for the pool. If you stay 5 nights or more booking directly, I will give you a La Mancha experience of your choice.",
+      "tip": "Book the winery visit ahead, especially during the harvest, and keep the afternoon free for the pool. And I will give you my La Mancha guide, with trusted wineries and caves.",
       "faqs": [
         {
           "question": "How far is the house from Tomelloso?",
@@ -479,7 +479,7 @@
         },
         {
           "question": "What does booking directly include?",
-          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and, from 5 nights, a La Mancha experience as a gift."
+          "answer": "Booking directly with me means you talk to me, get more flexible check-in and check-out when available and my La Mancha guide with my trusted contacts."
         }
       ]
     },
@@ -502,7 +502,7 @@
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
-      "tip": "If you are coming for the wine, keep the museum for the morning and the wineries for the afternoon. And if you stay 5 nights or more booking directly, I will give you a La Mancha experience of your choice: a tasting fits this trip perfectly.",
+      "tip": "If you are coming for the wine, keep the museum for the morning and the wineries for the afternoon. And I will give you my list of trusted wineries: a tasting fits this trip perfectly.",
       "faqs": [
         {
           "question": "How far is the house from Socuéllamos?",
@@ -532,7 +532,7 @@
     "poolTitle": "The pool",
     "pool": "It is a saltwater pool, which does not sting the eyes or dry the skin, and it is private, used only by whoever has the house. It sits in the garden, in view from the porch, so you can have the children in the water without leaving the table. The swimming season runs from 1 May to 15 October.",
     "bbqTitle": "The barbecue and the wood oven",
-    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood-fired oven is available on request, with an extra charge: let us know when you book, because we get it ready with the clay pots and everything you need. If you like, we can also leave charcoal ready for the barbecue, with an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
+    "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood-fired oven can be used on request, with an extra charge that includes the firewood and the clay pots: let us know when you book. Charcoal for the barbecue is also available, with an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
     "bullets": [
       "Enclosed 290 m² plot: private outdoor space with stone tables where children can run about safely and groups enjoy long meals outdoors.",
       "Private saltwater pool: perfect for cooling off in summer in total privacy, looked after to avoid skin irritation.",
@@ -668,9 +668,9 @@
     "perks": {
       "flexible": "Flexible check-in and check-out",
       "pets": "Pets welcome on request (20 € per pet per stay, maximum 2)",
-      "experience": "A free La Mancha experience from 5 nights"
+      "experience": "My La Mancha guide, with trusted contacts"
     },
-    "note": "The price is the same as on booking sites and, when you book with me, you also get flexible times, direct contact and a free experience from 5 nights.",
+    "note": "The price is the same as on booking sites and, when you book with me, you also get flexible times, direct contact and my La Mancha guide.",
     "cta": "Choose my dates",
     "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia.",
     "compare": {
@@ -684,9 +684,9 @@
           "direct": "Flexible, subject to availability"
         },
         {
-          "label": "La Mancha experience",
-          "portals": "Not included",
-          "direct": "Free from 5 nights, your pick"
+          "label": "La Mancha guide",
+          "portals": "Basic local information",
+          "direct": "My guide, with trusted contacts"
         },
         {
           "label": "Who you talk to",
@@ -709,7 +709,7 @@
     "bullets": [
       "176 kilometres from Madrid and just over two hours by car, with no mountain driving.",
       "A barbecue and a wood-fired oven under a covered porch, for the roast you can't do in a Madrid flat. The oven is always on request, with an extra charge.",
-      "You can also come by train: there are direct services between Madrid-Atocha and Alcázar de San Juan in about an hour and a half, around ten times a day. Message me and we'll sort out the last stretch.",
+      "You can also come by train: there are direct services between Madrid-Atocha and Alcázar de San Juan in about an hour and a half, around ten times a day. Message me and I'll tell you how to do the last stretch from the station.",
       "The Campo de Criptana windmills are 13 kilometres away, under ten minutes.",
       "Tomelloso, with its wine caves and bodegas, is a quarter of an hour away.",
       "The Lagunas de Ruidera, for a full day by the water, are the classic day trip from the house."
@@ -736,7 +736,7 @@
       },
       {
         "question": "How many nights are worth it from Madrid?",
-        "answer": "Two nights work well, but from three the journey matters far less and you have time for the windmills, Tomelloso and Ruidera without rushing. From five nights I include a free La Mancha experience."
+        "answer": "Two nights work well, but from three the journey matters far less and you have time for the windmills, Tomelloso and Ruidera without rushing. And I will give you my La Mancha guide to make the most of each day."
       }
     ],
     "planTitle": "A Thursday-to-Sunday plan",
@@ -763,15 +763,15 @@
   },
   "experiences": {
     "breadcrumb": "Experiences",
-    "seoTitle": "La Mancha experiences for stays of 5 nights",
+    "seoTitle": "My La Mancha guide: things to do near the house",
     "cta": "Message me on WhatsApp",
-    "whatsappMessage": "Hi Silvia! I'm interested in the experiences at the house. Could you tell me more?",
-    "h1": "Experiences in La Mancha",
-    "lead": "One experience for stays of 5 nights or more, when you book direct.",
+    "whatsappMessage": "Hi Silvia! I'm interested in your La Mancha guide. Could you tell me more?",
+    "h1": "My La Mancha guide",
+    "lead": "I give you my list of trusted places, with their contacts. You book and pay directly with them.",
     "options": [
       {
         "name": "Food",
-        "text": "Manchego cheese, local cooking and wine tasting."
+        "text": "Cheese makers, local food and wineries with tastings."
       },
       {
         "name": "Farming",
@@ -787,11 +787,11 @@
       },
       {
         "name": "Cave visit",
-        "text": "The Tomelloso wine caves, inside, with a guided visit."
+        "text": "The Tomelloso wine caves from the inside, with the caves' own guided visit."
       }
     ],
-    "seoDescription": "One La Mancha experience for stays of 5 nights or more booked direct: food, farming, culture, active or a wine cave visit in Tomelloso.",
-    "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, La Mancha experiences, country house with experiences"
+    "seoDescription": "My La Mancha guide for guests: cheese makers, wineries, grape harvest, windmills, bike routes and Tomelloso wine caves, with trusted contacts.",
+    "seoKeywords": "caves of Tomelloso, Tomelloso wine cave visit, La Mancha experiences, things to do in La Mancha"
   },
   "nearbySights": {
     "breadcrumb": "What to see nearby",
@@ -819,7 +819,7 @@
         "distance": "a quarter of an hour",
         "body": [
           "Discover La Mancha's wine culture by going down into the old caves dug underground, an experience that fascinates adults and children alike.",
-          "Beneath the houses there are more than two thousand caves cut by hand, some twelve metres down, where the wine was made and kept. Sixteen of them can be visited and I handle the booking.",
+          "Beneath the houses there are more than two thousand caves cut by hand, some twelve metres down, where the wine was made and kept. Sixteen of them can be visited and I give you the contact to book.",
           "Up at street level the painted wine jars and the chimneys of the old distilleries are still there. And there are the wineries, some with galleries of barrels underground, and the Virgen de las Viñas cooperative, one of the largest in Spain."
         ]
       },
@@ -918,15 +918,15 @@
   "lamancha": {
     "eyebrow": "La Mancha experiences",
     "title": "Much more than a getaway: discover La Mancha with me",
-    "lead": "I don't hand you the keys and disappear. I tell you what is worth doing depending on the season and how many nights you stay, and I organise it with you.",
+    "lead": "I don't hand you the keys and disappear. I tell you what is worth doing depending on the season and how many nights you stay, and I give you my trusted contacts.",
     "items": [
-      "Food, cultural, farming and active experiences",
+      "Food, culture, farming and active plans",
       "Tomelloso wine caves and local wineries",
       "The windmills of Campo de Criptana and the places I recommend",
       "Activities tailored to the length of your stay"
     ],
-    "stay": "Book direct for 5 nights or more and one experience is on me, your pick.",
-    "ctaExperiences": "See the experiences",
+    "stay": "Everyone who stays gets my La Mancha guide, with my trusted contacts.",
+    "ctaExperiences": "See my La Mancha guide",
     "ctaNearby": "What to see nearby"
   },
   "centro": {
@@ -1073,7 +1073,7 @@
       }
     ],
     "ctaTitle": "Are you organising the next reunion?",
-    "ctaText": "Write to me on WhatsApp or fill in the contact form: tell me which cities you're coming from and which dates you have in mind. I'll confirm availability straight away, give you a fixed price with no booking-site commission and help you with the details so all you have to do is enjoy it.",
+    "ctaText": "Write to me on WhatsApp or fill in the contact form: tell me which cities you're coming from and which dates you have in mind. I'll confirm availability straight away, give you a fixed price with no booking-site commission and tell you everything you need to know so all you have to do is enjoy it.",
     "ctaButton": "Check dates for our group with Silvia",
     "ctaMessage": "Hi Silvia, I'm organising a reunion for ___ people. We're coming from ___ and would like to check availability for these dates..."
   },
@@ -1117,7 +1117,7 @@
       },
       {
         "name": "Peñarroya reservoir",
-        "text": "With a guided visit. If you are interested, I can call and book it for you."
+        "text": "With a guided visit. If you are interested, I will give you the contact to book."
       },
       {
         "name": "Ruidera Lakes",
@@ -1245,7 +1245,7 @@
       },
       {
         "name": "Grape harvest",
-        "text": "In September the whole area harvests its grapes. Stay 5 nights or more and you can choose the farming experience."
+        "text": "In September the whole area harvests its grapes. Ask me and I will tell you where to see it up close."
       }
     ],
     "whyTitle": "Why stay at Casa Rural Eufemia for an event",
