@@ -8,6 +8,10 @@ export interface NearbyTown {
   key: string;
   image: string;
   imageAlt: string;
+  /** Texto alternativo en inglés, si la página lo tiene. */
+  imageAltEn?: string;
+  /** Versión pequeña de la foto (800 px), para móviles. */
+  imageSmall?: string;
   /** Guía del blog relacionada, para enlazar entre ellas. */
   guideSlug: string;
   minutes: string;
@@ -40,6 +44,17 @@ export const nearbyTowns: NearbyTown[] = [
     imageAlt: "Piscina privada de agua salina de Casa Rural Eufemia, a 25 km de Socuéllamos",
     guideSlug: "cooperativa-virgen-de-las-vinas",
     minutes: "25 km",
+  },
+  {
+    slug: "casa-rural-cerca-de-lagunas-de-ruidera",
+    slugEn: "rural-house-near-lagunas-de-ruidera",
+    key: "ruidera",
+    image: "/fotos/lagunas-de-ruidera-mirador-casa-rural-eufemia.webp",
+    imageSmall: "/fotos/lagunas-de-ruidera-mirador-casa-rural-eufemia-800.webp",
+    imageAlt: "Mirador sobre las Lagunas de Ruidera, a 50 minutos de Casa Rural Eufemia",
+    imageAltEn: "Viewpoint over the Lagunas de Ruidera, 50 minutes from Casa Rural Eufemia",
+    guideSlug: "lagunas-de-ruidera",
+    minutes: "50",
   },
 ];
 

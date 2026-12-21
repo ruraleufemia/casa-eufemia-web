@@ -26,14 +26,14 @@ const Footer = () => {
     ? {
         eyebrow: "Arenales de San Gregorio · Ciudad Real",
         description: "A whole house for 8 guests in Ciudad Real, with a private saltwater pool, barbecue and a wood-fired oven on request. Your pet is welcome too.",
-        locationText: "A peaceful getaway near Tomelloso, Campo de Criptana and the Lagunas de Ruidera.",
+        locationText: "Don Quixote Route · Arenales de San Gregorio",
         explore: "Explore the house",
         availability: "Check rates and availability",
       }
     : {
         eyebrow: "Arenales de San Gregorio · Ciudad Real",
         description: "Alojamiento completo para 8 huéspedes en Ciudad Real, con piscina exclusiva de agua salina, barbacoa y horno de leña bajo petición. Tu mascota también es bienvenida.",
-        locationText: "Una escapada tranquila cerca de Tomelloso, Campo de Criptana y las Lagunas de Ruidera.",
+        locationText: "Ruta del Quijote · Arenales de San Gregorio",
         explore: "Explora la casa",
         availability: "Consultar tarifas y disponibilidad",
       };
@@ -265,7 +265,6 @@ const Footer = () => {
           <Link to={ruta("/aviso-legal")} className="underline-offset-4 transition-colors hover:text-background/90 hover:underline">
             {lang === "en" ? "Legal notice and privacy" : "Aviso legal y privacidad"}
           </Link>
-          <p>{t("footer.tagline")}</p>
           {/* El otro idioma, también aquí abajo: mucha gente baja al pie a
               buscar precisamente esto, y a Google le da un enlace más por
               el que llegar a la otra versión. */}

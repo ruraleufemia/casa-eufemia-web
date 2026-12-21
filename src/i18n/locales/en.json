@@ -99,7 +99,12 @@
     "tagline": "Where memories are made",
     "wholeHouse": "You rent the whole house, never single rooms. Minimum 2 nights.",
     "giftExperience": "My La Mancha guide: caves, wineries, windmills and routes, with my trusted contacts",
-    "guarantees": ["Deal directly with Silvia", "No commission", "Flexible check-in times", "Pets welcome"]
+    "guarantees": [
+      "Deal directly with Silvia",
+      "No commission",
+      "Flexible check-in times",
+      "Pets welcome"
+    ]
   },
   "about": {
     "title": "Welcome",
@@ -290,17 +295,23 @@
     "tomelloso": {
       "title": "What to see in Tomelloso",
       "description": "Use your stay to discover the wine tradition, gastronomy and cultural plans of Tomelloso and its surroundings.",
-      "imageAlt": "Entrance to the Virgen de las Viñas winery in Tomelloso"
+      "imageAlt": "Entrance to the Virgen de las Viñas winery in Tomelloso",
+      "guideLink": "Guide to Tomelloso and its wineries",
+      "nearbyLink": "Stay near Tomelloso"
     },
     "quijote": {
       "title": "Don Quixote Route and Campo de Criptana",
       "description": "Windmills, La Mancha landscapes and Cervantes references make the area a good base for a route at your own pace.",
-      "imageAlt": "Campo de Criptana windmills at sunset"
+      "imageAlt": "Campo de Criptana windmills at sunset",
+      "guideLink": "Guide to the Campo de Criptana windmills",
+      "nearbyLink": "Stay near Campo de Criptana"
     },
     "ruidera": {
       "title": "Nature near the Lagunas de Ruidera",
       "description": "Spend the day exploring the natural park and come back to rest in your private courtyard.",
-      "imageAlt": "Landscape of the Lagunas de Ruidera"
+      "imageAlt": "Landscape of the Lagunas de Ruidera",
+      "guideLink": "Guide to the Lagunas de Ruidera",
+      "nearbyLink": "Stay near the Lagunas de Ruidera"
     },
     "groups": {
       "title": "A meeting point for families and groups",
@@ -355,8 +366,8 @@
     },
     "lagunasRuidera": {
       "title": "A day at the Lagunas de Ruidera from a house with a pool",
-      "excerpt": "A day trip to the Lagunas de Ruidera, 70 km from Casa Rural Eufemia: a whole house for 8 with private saltwater pool and barbecue in La Mancha.",
-      "content": "## A day trip from Arenales de San Gregorio\n\nThe Lagunas de Ruidera are 70 km from my house. They are not next door, and they deserve a whole day. It is a trip I always recommend to the families and groups who stay with me.\n\n## What are the Lagunas de Ruidera\n\nFifteen stepped lakes spilling into one another over waterfalls, between the provinces of Ciudad Real and Albacete. A Natural Park since 1979, covering 3,772 hectares, and part of the La Mancha Húmeda Biosphere Reserve.\n\n## What to do: swimming, kayak, paddle surf and cycling\n\nIn summer you can **swim** in the designated areas, go **kayaking** or **paddle surfing**, explore the park by **bike** or walk its trails and viewpoints. In summer, arrive early to find parking.\n\nOn the northern edge of the park stands Peñarroya Castle, from the 12th century, which you can combine with the lakes on the same day.\n\n## The Lagunas de Ruidera with your dog\n\nDogs are allowed in the park. They must be kept under control at all times and cannot swim in the bathing areas.\n\n## And back to a house all to yourselves\n\nA family house, entirely yours, for up to 8 people, with 3 bedrooms, 2 bathrooms, a private saltwater pool, a barbecue and no steps. And you deal directly with me, before and during your stay.\n\nPets are always welcome, on request: tell me what pets they are and how many. The supplement is 20 € per stay.\n\n## More to see near the house\n\nThe windmills of Campo de Criptana are 13 km away. In Tomelloso, a quarter of an hour away, you have the wine caves and the wine route. Dulcinea's House in El Toboso is 30 km away, and the Cueva de Medrano in Argamasilla de Alba 35 km.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
+      "excerpt": "A day trip to the Lagunas de Ruidera, 68 km (about 50 minutes by car) from Casa Rural Eufemia: a whole house for 8 with private saltwater pool and barbecue in La Mancha.",
+      "content": "## A day trip from Arenales de San Gregorio\n\nThe Lagunas de Ruidera are 68 km from my house, about 50 minutes by car. They are not next door, and they deserve a whole day. It is a trip I always recommend to the families and groups who stay with me.\n\n## What are the Lagunas de Ruidera\n\nFifteen stepped lakes spilling into one another over waterfalls, between the provinces of Ciudad Real and Albacete. A Natural Park since 1979, covering 3,772 hectares, and part of the La Mancha Húmeda Biosphere Reserve.\n\n## What to do: swimming, kayak, paddle surf and cycling\n\nIn summer you can **swim** in the designated areas, go **kayaking** or **paddle surfing**, explore the park by **bike** or walk its trails and viewpoints. In summer, arrive early to find parking.\n\nOn the northern edge of the park stands Peñarroya Castle, from the 12th century, which you can combine with the lakes on the same day.\n\n## The Lagunas de Ruidera with your dog\n\nDogs are allowed in the park. They must be kept under control at all times and cannot swim in the bathing areas.\n\n## And back to a house all to yourselves\n\nA family house, entirely yours, for up to 8 people, with 3 bedrooms, 2 bathrooms, a private saltwater pool, a barbecue and no steps. And you deal directly with me, before and during your stay.\n\nPets are always welcome, on request: tell me what pets they are and how many. The supplement is 20 € per stay.\n\n## More to see near the house\n\nThe windmills of Campo de Criptana are 13 km away. In Tomelloso, a quarter of an hour away, you have the wine caves and the wine route. Dulcinea's House in El Toboso is 30 km away, and the Cueva de Medrano in Argamasilla de Alba 35 km.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
     },
     "cooperativaVinas": {
       "title": "Tomelloso wine caves and the La Mancha wine route",
@@ -392,7 +403,7 @@
     }
   },
   "nearby": {
-    "readGuide": "Read the full guide",
+    "readGuide": "Read the guide: {{title}}",
     "tipTitle": "Silvia's tip",
     "checkAvailability": "Check availability",
     "seeHouse": "See the house",
@@ -442,32 +453,32 @@
     },
     "tomelloso": {
       "breadcrumb": "Country house near Tomelloso",
-      "seoTitle": "Country house near Tomelloso with private pool",
-      "seoDescription": "Whole house for 8 with a private saltwater pool a quarter of an hour from Tomelloso: wineries, caves and La Mancha food. Book direct, no commission.",
+      "seoTitle": "Rural house near Tomelloso: wine caves, Cart Museum and a pool",
+      "seoDescription": "A whole house for 8 with a private saltwater pool 15-20 minutes from Tomelloso: caves under the houses, the Cart Museum and good restaurants. Direct booking.",
       "seoKeywords": "country house near Tomelloso, accommodation Tomelloso, wine tourism Tomelloso, rural house wineries La Mancha, rural house private pool Ciudad Real, rural house for 8 people",
-      "h1": "Country house near Tomelloso, for a wine and table escape",
+      "h1": "Rural house near Tomelloso, for its caves, its Cart Museum and its food",
       "lead": "15-20 minutes from Tomelloso. Whole house for 8 guests, with a private saltwater pool and barbecue, in Arenales de San Gregorio.",
-      "intro": "Arenales de San Gregorio is a 15-20 minute drive from Tomelloso, so you can spend the day among wineries and caves and come back to a whole house: quiet, with a private saltwater pool and parking at the door. If you come as a group, all eight of you fit comfortably, with two bathrooms.",
+      "intro": "Arenales de San Gregorio is 15-20 minutes by car from Tomelloso, so you can spend the day going down into its caves, seeing the Cart Museum, eating in town and coming back to a whole, quiet house with a private saltwater pool and parking at the door. If you come as a group, all eight of you fit comfortably, with two bathrooms.",
       "whyTitle": "Why it will suit you",
       "bullets": [
-        "The whole house for one group, on one floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 guests.",
+        "A house just for you, all on one floor: 3 bedrooms, 2 bathrooms, up to 8 guests and an enclosed 290 m² plot.",
         "Private saltwater pool, garden and a La Mancha courtyard with stone tables.",
         "Barbecue and wood oven (on request, extra charge) under the porch, where the long lunches always end up.",
-        "A properly equipped kitchen, in case you come back loaded from the winery.",
+        "A properly equipped kitchen, in case you come back with cheese, olive oil or pistachios from Tomelloso.",
         "Free parking at the door and a quiet village to sleep in.",
-        "Pets welcome on request (20 € per pet per stay, maximum 2)."
+        "Your dog can come too: on request, maximum 2, 20 € per pet per stay."
       ],
-      "whatToSeeTitle": "What to see in Tomelloso",
-      "whatToSee": "Tomelloso is wine country: wineries you can visit, the cellars dug beneath the houses and the stone bombos out in the fields. Add the Carriage Museum and La Mancha cooking and the weekend sorts itself out. From the house you can also reach Campo de Criptana and the Lagunas de Ruidera.",
-      "tip": "Book the winery visit ahead, especially during the harvest, and keep the afternoon free for the pool. And I will give you my La Mancha guide, with trusted wineries and caves.",
+      "whatToSeeTitle": "What to see and where to eat in Tomelloso",
+      "whatToSee": "What makes Tomelloso unique are the caves dug under the houses, where wine was kept, and the stone 'bombos' huts out in the fields. The Cart Museum, with its carts and farming tools, tells how this land was worked. And then there is the food: Tomelloso has good restaurants and a tapas route with cheese, olive oil and pistachios; my favourites are below.",
+      "tip": "Keep the afternoon for the pool and go into Tomelloso for dinner: I'll give you my trusted restaurants and, if you want to see a cave, my contacts.",
       "faqs": [
         {
           "question": "How far is the house from Tomelloso?",
           "answer": "Between 15 and 20 minutes by car, on an easy road."
         },
         {
-          "question": "Is it a good base for wine tourism?",
-          "answer": "Yes. There are wineries in Tomelloso and the villages around it, and the house is quiet when you get back, with a pool and barbecue to round off the day."
+          "question": "What can I see in Tomelloso?",
+          "answer": "The caves dug under the houses, the stone huts in the fields and the Cart Museum, with carts and farming tools. And to eat, its restaurants and the tapas route."
         },
         {
           "question": "How many people does it sleep?",
@@ -493,12 +504,12 @@
       "intro": "Socuéllamos is 25 km from the house, a quarter of an hour or so across flat country. It makes a good half-day: the wine museum in the morning, a winery after lunch, and back here for the pool.",
       "whyTitle": "Why stay here if you are coming for the wine",
       "bullets": [
-        "The whole house for one group, on a single floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 people.",
+        "A whole house for a single group: a 290 m² plot, 3 bedrooms and 2 bathrooms, for up to 8 people, with no stairs.",
         "A private saltwater pool, which does not sting the eyes or dry the skin.",
         "Barbecue and wood-fired oven (on request, extra charge) under a porch, for long afternoons at the table.",
         "Heating and a pellet stove, so you can also come in autumn and winter, when the wineries are quieter.",
         "Free parking right at the door: the house opens onto two streets.",
-        "Pets welcome on request (20 € per pet per stay, maximum 2)."
+        "Bringing a pet? On request, up to 2, with a 20 € supplement per pet per stay."
       ],
       "whatToSeeTitle": "What to see in Socuéllamos",
       "whatToSee": "Socuéllamos is known as the homeland of wine, and has thirteen wineries under the La Mancha denomination of origin. The most visited sight is the Torre del Vino museum, set in a former railway station, with a viewing tower looking out over the whole town. In early September comes the Patio del Vino, along with the harvest festival. And just outside town lies the Hijosa spa, with its sulphated waters.",
@@ -513,13 +524,85 @@
           "answer": "Yes. It is set in a former railway station and has a viewing tower looking out over the whole town. The Socuéllamos tourist office is inside the museum itself, so it is worth asking them for opening times before you go."
         },
         {
-          "question": "Is it a good base for wine tourism?",
-          "answer": "Yes. From here you have the wineries of Socuéllamos, the caves and cellars of Tomelloso a quarter of an hour away, and the Virgen de las Viñas cooperative. And the quiet house with the pool to come back to."
+          "question": "What is the Patio del Vino?",
+          "answer": "Socuéllamos' wine festival, in early September, together with the grape harvest. If you want to come then, ask me about dates well ahead."
+        },
+        {
+          "question": "What is the Balneario de la Hijosa?",
+          "answer": "A spa with sulphate waters on the outskirts of Socuéllamos. It fits nicely into a quiet day, between the pool at the house and the wine museum."
         }
       ]
     },
     "eatTitle": "Where to eat in {town}",
-    "eatMore": "See my recommendations in detail"
+    "eatMore": "See my recommendations in detail",
+    "ruidera": {
+      "breadcrumb": "Rural house near the Lagunas de Ruidera",
+      "seoTitle": "Rural house 68 km from the Lagunas de Ruidera, saltwater pool",
+      "seoDescription": "A whole house for 8 in La Mancha, 68 km from the Lagunas de Ruidera. Saltwater pool and direct booking with no commission.",
+      "seoKeywords": "rural house near Lagunas de Ruidera, where to stay near Ruidera, accommodation Lagunas de Ruidera, rural house with pool Ciudad Real, holiday home for 8 La Mancha, Peñarroya castle",
+      "h1": "A rural house for visiting the Lagunas de Ruidera: your base in La Mancha",
+      "lead": "68 km from the lakes, about 50 minutes by car. A whole house for up to 8 people, with a saltwater pool and an enclosed courtyard, in Arenales de San Gregorio.",
+      "intro": "The Lagunas de Ruidera are 68 km from Casa Rural Eufemia, about 50 minutes by car from Arenales de San Gregorio. It is a full day out: leave in the morning, swim in the designated areas or walk to the viewpoints, and in the evening come back to a whole house of your own, with a saltwater pool and an enclosed courtyard, sharing no walls with anyone.",
+      "whyTitle": "Why stay here rather than by the lakes",
+      "whyParagraphs": [
+        "Here you have a whole house for your group, up to 8 people, all on one floor. It is yours from start to finish: an enclosed courtyard, free parking at the door and, from May to mid-October, a private saltwater pool. You can ask for the barbecue and the wood-fired oven (with a supplement) and bring your pet if you ask beforehand.",
+        "The house is also right on the Don Quixote Route. From here, Ruidera is just one of the plans: the Campo de Criptana windmills are 13 km away, Tomelloso 25 km and El Toboso 30 km."
+      ],
+      "bullets": [],
+      "whatToSeeTitle": "What to do at the Lagunas de Ruidera",
+      "whatToSee": "Ruidera is a chain of fifteen lakes that spill into one another through waterfalls, between Ciudad Real and Albacete. It has been a Natural Park since 1979, covers 3,772 hectares and is part of the La Mancha Húmeda Biosphere Reserve.",
+      "activities": [
+        "Swim in the designated bathing areas.",
+        "Kayak and paddle surf on the lakes.",
+        "Cycle along the park's routes.",
+        "Walk up to the viewpoints."
+      ],
+      "activitiesNote": "Set off early: it is 50 minutes by car from the house and, in summer, it is best to arrive early to find parking.",
+      "extraSections": [
+        {
+          "title": "Peñarroya Castle, with a free guided tour",
+          "text": "In Argamasilla de Alba, at the gates of the Natural Park, stands the 12th-century castle of Peñarroya. The guided tour is free, booking ahead on +34 926 50 12 63, and it is run by Fundación Cadisla, a non-profit foundation for people with intellectual disabilities or mental illness. The Foundation also runs the bar at the Castle Interpretation Centre, and the money raised goes to its projects. A stop that combines well with the lakes on the same day and, on top of that, supports a good cause.",
+          "linkText": "Fundación Cadisla website",
+          "linkHref": "https://www.fundacioncadisla.com/"
+        }
+      ],
+      "tipsTitle": "Tips for your day trip",
+      "tips": [
+        "In summer, arrive early: parking gets harder as the heat rises.",
+        "Dogs are welcome, always under control, but they cannot swim in the designated bathing areas.",
+        "Plan for the whole day: 50 minutes there and another 50 back."
+      ],
+      "faqs": [
+        {
+          "question": "How far is Ruidera from Casa Rural Eufemia?",
+          "answer": "68 km, about 50 minutes by car from Arenales de San Gregorio. It is a full day out."
+        },
+        {
+          "question": "Can I visit Peñarroya Castle?",
+          "answer": "Yes. There is a free guided tour, booking ahead on +34 926 50 12 63, run by Fundación Cadisla."
+        },
+        {
+          "question": "Can I go to Ruidera with my dog?",
+          "answer": "Yes, always under control. Dogs cannot swim in the designated bathing areas."
+        },
+        {
+          "question": "Where can I swim in the lakes?",
+          "answer": "In the designated bathing areas. You can also kayak, paddle surf, cycle or walk up to the viewpoints."
+        },
+        {
+          "question": "How many people can stay at the house?",
+          "answer": "Up to 8, in a whole house for a single group."
+        },
+        {
+          "question": "Do I need to get up early in summer?",
+          "answer": "It is best to arrive early to find parking."
+        }
+      ],
+      "bookTitle": "Book your stay near the Lagunas de Ruidera",
+      "book": "A whole house for up to 8 people, with a saltwater pool and an enclosed courtyard, in Arenales de San Gregorio (Ciudad Real). Book directly with us, with no commission."
+    },
+    "bookPhone": "Bookings (Silvia)",
+    "alsoNearby": "Also nearby"
   },
   "poolBbq": {
     "breadcrumb": "Country house with pool and barbecue",
@@ -752,7 +835,7 @@
       },
       {
         "day": "Saturday",
-        "text": "Tomelloso, a quarter of an hour away: the caves and a tapas route with wine, cheese, olive oil and pistachios. If you prefer water, the Lagunas de Ruidera, 70 km away, deserve a whole day."
+        "text": "Tomelloso, a quarter of an hour away: the caves and a tapas route with wine, cheese, olive oil and pistachios. If you prefer water, the Lagunas de Ruidera, 68 km away, deserve a whole day."
       },
       {
         "day": "Sunday",
@@ -836,7 +919,7 @@
       {
         "id": "ruidera",
         "name": "Lagunas de Ruidera",
-        "distance": "70 km",
+        "distance": "68 km",
         "body": [
           "Ideal for a whole day among waterfalls, flat walking trails, canoe hire and swimming spots in the middle of nature.",
           "Fifteen stepped lakes that spill into one another over tufa waterfalls, out in the middle of the plain where you least expect to find water. It has been a Natural Park since 1979, covers 3,772 hectares across Ciudad Real and Albacete, and forms part of the UNESCO Mancha Húmeda biosphere reserve.",
@@ -864,7 +947,7 @@
     "faqs": [
       {
         "question": "Can I stay near the Lagunas de Ruidera?",
-        "answer": "Yes. The house is 70 km from the lakes, in Arenales de San Gregorio. It is the whole house for eight people, with a private saltwater pool and a barbecue, and from here you can also reach Campo de Criptana, Tomelloso, El Toboso and Argamasilla de Alba."
+        "answer": "Yes. The house is 68 km from the lakes, in Arenales de San Gregorio. It is the whole house for eight people, with a private saltwater pool and a barbecue, and from here you can also reach Campo de Criptana, Tomelloso, El Toboso and Argamasilla de Alba."
       },
       {
         "question": "How long does it take to Campo de Criptana?",
@@ -1121,7 +1204,7 @@
       },
       {
         "name": "Ruidera Lakes",
-        "text": "70 km away: they will take your breath away."
+        "text": "68 km away: they will take your breath away."
       }
     ],
     "eat": [],

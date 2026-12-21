@@ -295,17 +295,23 @@
     "tomelloso": {
       "title": "Qué ver en Tomelloso",
       "description": "Aprovecha la estancia para conocer la tradición vinícola, la gastronomía y los planes culturales de Tomelloso y su entorno.",
-      "imageAlt": "Entrada de la bodega Virgen de las Viñas en Tomelloso"
+      "imageAlt": "Entrada de la bodega Virgen de las Viñas en Tomelloso",
+      "guideLink": "Guía de Tomelloso y sus bodegas",
+      "nearbyLink": "Dormir cerca de Tomelloso"
     },
     "quijote": {
       "title": "Ruta del Quijote y Campo de Criptana",
       "description": "Los molinos, los paisajes manchegos y las referencias cervantinas convierten la zona en una buena base para una ruta a tu ritmo.",
-      "imageAlt": "Molinos de viento de Campo de Criptana al atardecer"
+      "imageAlt": "Molinos de viento de Campo de Criptana al atardecer",
+      "guideLink": "Guía de los molinos de Campo de Criptana",
+      "nearbyLink": "Dormir cerca de Campo de Criptana"
     },
     "ruidera": {
       "title": "Naturaleza cerca de las Lagunas de Ruidera",
       "description": "Pasa el día explorando el parque natural y vuelve a descansar a tu patio privado.",
-      "imageAlt": "Paisaje de las Lagunas de Ruidera"
+      "imageAlt": "Paisaje de las Lagunas de Ruidera",
+      "guideLink": "Guía de las Lagunas de Ruidera",
+      "nearbyLink": "Dormir cerca de las Lagunas de Ruidera"
     },
     "groups": {
       "title": "Punto de encuentro para familias y grupos",
@@ -360,8 +366,8 @@
     },
     "lagunasRuidera": {
       "title": "Lagunas de Ruidera en un día desde una casa con piscina",
-      "excerpt": "Excursión a las Lagunas de Ruidera, a 70 km de Casa Rural Eufemia: casa entera para 8 con piscina privada de agua salina y barbacoa en La Mancha.",
-      "content": "## Una excursión de un día desde Arenales de San Gregorio\n\nLas Lagunas de Ruidera están a 70 km de mi casa. No están al lado, y merece la pena dedicarles el día entero. Es una excursión que siempre recomiendo a las familias y grupos que se alojan conmigo.\n\n## Qué son las Lagunas de Ruidera\n\nQuince lagunas escalonadas que vierten unas en otras por cascadas, entre Ciudad Real y Albacete. Son Parque Natural desde 1979, con 3.772 hectáreas, y forman parte de la Reserva de la Biosfera de La Mancha Húmeda.\n\n## Qué hacer: baño, kayak, paddle surf y bicicleta\n\nEn verano podéis **bañaros** en las zonas habilitadas, salir en **kayak** o en **paddle surf**, recorrer el parque en **bicicleta** o caminar por sus rutas y miradores. En verano conviene llegar pronto para aparcar.\n\nEn el borde norte del parque está el castillo de Peñarroya, del siglo XII, que se puede juntar con las lagunas en el mismo día.\n\n## Lagunas de Ruidera con perro\n\nAl parque se puede ir con perro. Tiene que ir siempre controlado y no puede bañarse en las zonas de baño.\n\n## Y al volver, la casa para vosotros\n\nUna casa familiar y entera para 8 personas, con 3 dormitorios, 2 baños, piscina privada de agua salina, barbacoa y sin escalones. Y el trato es directo conmigo, antes y durante la estancia.\n\nLos animales son siempre bienvenidos, bajo petición: cuéntame qué mascotas son y cuántas. El suplemento es de 20 € por estancia.\n\n## Más cosas cerca de la casa\n\nLos molinos de Campo de Criptana están a 13 km. En Tomelloso, a un cuarto de hora, tenéis las cuevas y la ruta del vino. La Casa de Dulcinea, en El Toboso, está a 30 km, y la Cueva de Medrano, en Argamasilla de Alba, a 35 km.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
+      "excerpt": "Excursión a las Lagunas de Ruidera, a 68 km (unos 50 minutos en coche) de Casa Rural Eufemia: casa entera para 8 con piscina privada de agua salina y barbacoa en La Mancha.",
+      "content": "## Una excursión de un día desde Arenales de San Gregorio\n\nLas Lagunas de Ruidera están a 68 km de mi casa, unos 50 minutos en coche. No están al lado, y merece la pena dedicarles el día entero. Es una excursión que siempre recomiendo a las familias y grupos que se alojan conmigo.\n\n## Qué son las Lagunas de Ruidera\n\nQuince lagunas escalonadas que vierten unas en otras por cascadas, entre Ciudad Real y Albacete. Son Parque Natural desde 1979, con 3.772 hectáreas, y forman parte de la Reserva de la Biosfera de La Mancha Húmeda.\n\n## Qué hacer: baño, kayak, paddle surf y bicicleta\n\nEn verano podéis **bañaros** en las zonas habilitadas, salir en **kayak** o en **paddle surf**, recorrer el parque en **bicicleta** o caminar por sus rutas y miradores. En verano conviene llegar pronto para aparcar.\n\nEn el borde norte del parque está el castillo de Peñarroya, del siglo XII, que se puede juntar con las lagunas en el mismo día.\n\n## Lagunas de Ruidera con perro\n\nAl parque se puede ir con perro. Tiene que ir siempre controlado y no puede bañarse en las zonas de baño.\n\n## Y al volver, la casa para vosotros\n\nUna casa familiar y entera para 8 personas, con 3 dormitorios, 2 baños, piscina privada de agua salina, barbacoa y sin escalones. Y el trato es directo conmigo, antes y durante la estancia.\n\nLos animales son siempre bienvenidos, bajo petición: cuéntame qué mascotas son y cuántas. El suplemento es de 20 € por estancia.\n\n## Más cosas cerca de la casa\n\nLos molinos de Campo de Criptana están a 13 km. En Tomelloso, a un cuarto de hora, tenéis las cuevas y la ruta del vino. La Casa de Dulcinea, en El Toboso, está a 30 km, y la Cueva de Medrano, en Argamasilla de Alba, a 35 km.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
     },
     "cooperativaVinas": {
       "title": "Cuevas de Tomelloso y ruta del vino en La Mancha",
@@ -397,7 +403,7 @@
     }
   },
   "nearby": {
-    "readGuide": "Leer la guía completa",
+    "readGuide": "Leer la guía: {{title}}",
     "tipTitle": "El consejo de Silvia",
     "checkAvailability": "Consultar disponibilidad",
     "seeHouse": "Ver la casa",
@@ -447,32 +453,32 @@
     },
     "tomelloso": {
       "breadcrumb": "Casa rural cerca de Tomelloso",
-      "seoTitle": "Casa rural cerca de Tomelloso con piscina de agua salina",
-      "seoDescription": "Casa entera para 8 con piscina privada de agua salina a un cuarto de hora de Tomelloso: bodegas, cuevas y cocina manchega. Reserva directa, sin comisiones.",
-      "seoKeywords": "casa rural cerca de Tomelloso, alojamiento Tomelloso, enoturismo Tomelloso, casa rural bodegas La Mancha, casa rural con piscina Ciudad Real, casa rural para 8 personas",
-      "h1": "Casa rural cerca de Tomelloso, para una escapada de vino y mesa",
+      "seoTitle": "Casa rural cerca de Tomelloso: cuevas, Museo del Carro y piscina",
+      "seoDescription": "Casa entera para 8 con piscina privada de agua salina a 15-20 minutos de Tomelloso: cuevas bajo las casas, Museo del Carro y buenos restaurantes. Reserva directa.",
+      "seoKeywords": "casa rural cerca de Tomelloso, alojamiento Tomelloso, cuevas de Tomelloso, Museo del Carro Tomelloso, dónde comer en Tomelloso, casa rural con piscina Ciudad Real, casa rural para 8 personas",
+      "h1": "Casa rural cerca de Tomelloso, para sus cuevas, su Museo del Carro y su mesa",
       "lead": "A 15-20 minutos de Tomelloso. Casa entera para 8 personas, con piscina privada de agua salina y barbacoa, en Arenales de San Gregorio.",
-      "intro": "Arenales de San Gregorio está a 15-20 minutos en coche de Tomelloso, así que puedes pasar el día de bodegas y cuevas y volver a una casa entera, tranquila, con piscina privada de agua salina y sitio para aparcar. Si venís en grupo, cabéis los ocho sin apreturas y con dos baños.",
+      "intro": "Arenales de San Gregorio está a 15-20 minutos en coche de Tomelloso, así que puedes pasar el día bajando a sus cuevas, ver el Museo del Carro, comer en el pueblo y volver a una casa entera, tranquila, con piscina privada de agua salina y sitio para aparcar. Si venís en grupo, cabéis los ocho sin apreturas y con dos baños.",
       "whyTitle": "Por qué os va a encajar",
       "bullets": [
-        "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Una casa solo para vosotros, toda en una planta: 3 dormitorios, 2 baños, hasta 8 personas y una parcela cerrada de 290 m².",
         "Piscina privada de agua salina, jardín y patio manchego con mesas de piedra.",
         "Para asar a la leña en el patio: barbacoa y horno tradicional (bajo petición, con suplemento) bajo porche, que es donde se acaban haciendo las sobremesas.",
-        "Cocina equipada de verdad, por si volvéis cargados de la bodega.",
+        "Cocina equipada de verdad, por si volvéis con queso, aceite o pistachos de Tomelloso.",
         "Aparcamiento gratuito en la puerta y pueblo tranquilo para dormir.",
-        "Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia)."
+        "Vuestro perro también puede venir: bajo petición, máximo 2 y 20 € por mascota y estancia."
       ],
-      "whatToSeeTitle": "Qué ver en Tomelloso",
-      "whatToSee": "Tomelloso es tierra de vino: bodegas visitables, las cuevas excavadas bajo las casas y los bombos del campo. Añade el Museo del Carro y la gastronomía manchega, y tienes el fin de semana resuelto. Desde casa también llegas a Campo de Criptana y a las Lagunas de Ruidera.",
-      "tip": "Reserva la visita a la bodega con antelación, sobre todo en vendimia, y deja la tarde libre para volver a la piscina. Y os paso mi guía manchega, con bodegas y cuevas de confianza.",
+      "whatToSeeTitle": "Qué ver y dónde comer en Tomelloso",
+      "whatToSee": "Lo más propio de Tomelloso son las cuevas excavadas bajo las casas, donde se guardaba el vino, y los bombos de piedra del campo. El Museo del Carro, con sus carros y aperos de labranza, cuenta cómo se trabajaba esta tierra. Y luego está la mesa: Tomelloso tiene buenos restaurantes y una ruta de tapas con queso, aceite y pistachos; abajo te dejo los míos.",
+      "tip": "Deja la tarde para la piscina y baja a Tomelloso a cenar: te paso mis restaurantes de confianza, y si queréis ver una cueva, mis contactos.",
       "faqs": [
         {
           "question": "¿A cuánto está la casa de Tomelloso?",
           "answer": "Entre 15 y 20 minutos en coche, por carretera y sin complicación."
         },
         {
-          "question": "¿Es buena base para hacer enoturismo?",
-          "answer": "Sí. Tienes bodegas en Tomelloso y en los pueblos de alrededor, y al volver la casa está tranquila, con piscina y barbacoa para rematar el día."
+          "question": "¿Qué se puede ver en Tomelloso?",
+          "answer": "Las cuevas excavadas bajo las casas, los bombos del campo y el Museo del Carro, con carros y aperos de labranza. Y para comer, sus restaurantes y la ruta de tapas."
         },
         {
           "question": "¿Cuántas personas caben?",
@@ -498,12 +504,12 @@
       "intro": "Socuéllamos está a 25 km de la casa, un cuarto de hora largo de carretera llana. Da para un buen plan de medio día: el museo del vino por la mañana y una bodega después de comer, y de vuelta aquí para la piscina.",
       "whyTitle": "Por qué dormir aquí si venís por el vino",
       "bullets": [
-        "Casa completa para un solo grupo, en una planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
+        "Casa entera para un solo grupo: parcela de 290 m², 3 dormitorios y 2 baños, para hasta 8 personas, sin escaleras.",
         "Piscina privada de agua salina, que no pica en los ojos ni reseca la piel.",
         "Barbacoa y horno tradicional (bajo petición, con suplemento) bajo porche, para las sobremesas largas.",
         "Calefacción y estufa de pellets, para venir también en otoño e invierno, cuando las bodegas se visitan con calma.",
         "Aparcamiento gratis en la misma puerta: la casa da a dos calles.",
-        "Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia)."
+        "¿Venís con mascota? Bajo petición, hasta 2, con un suplemento de 20 € por mascota y estancia."
       ],
       "whatToSeeTitle": "Qué ver en Socuéllamos",
       "whatToSee": "A Socuéllamos la llaman la patria del vino, y tiene trece bodegas con denominación de origen de La Mancha. Lo más visitado es el Museo Torre del Vino, montado en una antigua estación de ferrocarril, con una torre mirador desde la que se ve el pueblo entero. A primeros de septiembre llega el Patio del Vino, junto con la vendimia. Y a las afueras está el Balneario de la Hijosa, de aguas sulfatadas.",
@@ -518,13 +524,85 @@
           "answer": "Sí. Está en una antigua estación de ferrocarril y tiene una torre mirador con vistas a todo el pueblo. La oficina de turismo de Socuéllamos está en el propio museo, así que conviene preguntarles los horarios antes de ir."
         },
         {
-          "question": "¿Es buena base para hacer enoturismo?",
-          "answer": "Sí. Desde aquí tenéis las bodegas de Socuéllamos, las cuevas y las bodegas de Tomelloso a un cuarto de hora, y la cooperativa Virgen de las Viñas. Y al volver, la casa tranquila con la piscina."
+          "question": "¿Qué es el Patio del Vino?",
+          "answer": "La fiesta del vino de Socuéllamos, a primeros de septiembre, junto con la vendimia. Si queréis venir esos días, preguntadme fechas con tiempo."
+        },
+        {
+          "question": "¿Qué es el Balneario de la Hijosa?",
+          "answer": "Un balneario de aguas sulfatadas a las afueras de Socuéllamos. Encaja bien con un día tranquilo, entre la piscina de casa y el museo del vino."
         }
       ]
     },
     "eatTitle": "Dónde comer en {town}",
-    "eatMore": "Ver mis recomendaciones con detalle"
+    "eatMore": "Ver mis recomendaciones con detalle",
+    "ruidera": {
+      "breadcrumb": "Casa rural cerca de Lagunas de Ruidera",
+      "seoTitle": "Casa rural a 68 km de las Lagunas de Ruidera, con piscina salina",
+      "seoDescription": "Casa entera para 8 en La Mancha, a 68 km de las Lagunas de Ruidera. Piscina de agua salina y reserva directa sin comisiones.",
+      "seoKeywords": "casa rural cerca de Lagunas de Ruidera, dónde dormir cerca de Ruidera, alojamiento Lagunas de Ruidera, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha, castillo de Peñarroya",
+      "h1": "Casa rural para visitar las Lagunas de Ruidera: tu base en La Mancha",
+      "lead": "A 68 km de las lagunas, unos 50 minutos en coche. Casa entera para hasta 8 personas, con piscina de agua salina y patio cerrado, en Arenales de San Gregorio.",
+      "intro": "Las Lagunas de Ruidera están a 68 km de Casa Rural Eufemia, unos 50 minutos en coche desde Arenales de San Gregorio. Es una excursión de día completo: sales por la mañana, te bañas en las zonas habilitadas o paseas por los miradores, y por la tarde vuelves a tu casa entera, con piscina de agua salina y patio cerrado, sin compartir pared con nadie.",
+      "whyTitle": "Por qué dormir aquí y no junto a las lagunas",
+      "whyParagraphs": [
+        "Aquí tienes una casa completa para tu grupo, de hasta 8 personas, en una sola planta. Es tuya de principio a fin: patio cerrado, aparcamiento gratis en la puerta y, de mayo a mediados de octubre, piscina privada de agua salina. Puedes pedir barbacoa y horno de leña (con suplemento) y venir con tu mascota si lo consultas antes.",
+        "Además, la casa está en plena Ruta del Quijote. Desde aquí, Ruidera es solo uno de los planes: los molinos de Campo de Criptana quedan a 13 km, Tomelloso a 25 y El Toboso a 30."
+      ],
+      "bullets": [],
+      "whatToSeeTitle": "Qué hacer en las Lagunas de Ruidera",
+      "whatToSee": "Ruidera son quince lagunas escalonadas que vierten unas en otras por cascadas, entre Ciudad Real y Albacete. Es Parque Natural desde 1979, tiene 3.772 hectáreas y forma parte de la Reserva de la Biosfera de La Mancha Húmeda.",
+      "activities": [
+        "Bañarte en las zonas habilitadas.",
+        "Kayak y paddle surf en las lagunas.",
+        "Bicicleta por las rutas del parque.",
+        "Caminar hasta los miradores."
+      ],
+      "activitiesNote": "Sal temprano: son 50 minutos de coche desde la casa y, en verano, conviene llegar pronto para aparcar.",
+      "extraSections": [
+        {
+          "title": "El castillo de Peñarroya, con visita guiada gratuita",
+          "text": "En Argamasilla de Alba, a las puertas del Parque Natural, se alza el castillo de Peñarroya, del siglo XII. La visita guiada es gratuita, con reserva previa en el 926 50 12 63, y la organiza la Fundación Cadisla, una fundación sin ánimo de lucro para personas con discapacidad intelectual o enfermedad mental. La Fundación gestiona también el bar del Centro de Interpretación del Castillo, y lo que se recauda va a sus proyectos. Una parada que combina bien con las lagunas el mismo día y que, además, ayuda a una buena causa.",
+          "linkText": "Web de la Fundación Cadisla",
+          "linkHref": "https://www.fundacioncadisla.com/"
+        }
+      ],
+      "tipsTitle": "Consejos para tu excursión",
+      "tips": [
+        "En verano, llega pronto: aparcar se complica cuando sube el calor.",
+        "Con perro, sin problema: se admiten, siempre controlados, pero no pueden bañarse en las zonas habilitadas.",
+        "Cuenta con el día entero: 50 minutos de ida y otros 50 de vuelta."
+      ],
+      "faqs": [
+        {
+          "question": "¿A cuánto está Ruidera de Casa Rural Eufemia?",
+          "answer": "A 68 km, unos 50 minutos en coche desde Arenales de San Gregorio. Es una excursión de día completo."
+        },
+        {
+          "question": "¿Se puede visitar el castillo de Peñarroya?",
+          "answer": "Sí. Hay visita guiada gratuita, con reserva previa en el 926 50 12 63, organizada por la Fundación Cadisla."
+        },
+        {
+          "question": "¿Se puede ir a Ruidera con perro?",
+          "answer": "Sí, siempre controlado. No pueden bañarse en las zonas habilitadas para el baño."
+        },
+        {
+          "question": "¿Dónde puedo bañarme en las lagunas?",
+          "answer": "En las zonas habilitadas. También puedes hacer kayak, paddle surf, bicicleta o caminar hasta los miradores."
+        },
+        {
+          "question": "¿Cuántas personas caben en la casa?",
+          "answer": "Hasta 8, en una casa entera para un solo grupo."
+        },
+        {
+          "question": "¿Hay que madrugar en verano?",
+          "answer": "Conviene llegar pronto para aparcar."
+        }
+      ],
+      "bookTitle": "Reserva tu estancia cerca de las Lagunas de Ruidera",
+      "book": "Casa entera para hasta 8 personas, con piscina de agua salina y patio cerrado, en Arenales de San Gregorio (Ciudad Real). Reserva directa con nosotros, sin comisiones."
+    },
+    "bookPhone": "Reserva (Silvia)",
+    "alsoNearby": "También cerca"
   },
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
@@ -773,7 +851,7 @@
       },
       {
         "day": "Sábado",
-        "text": "Tomelloso, a un cuarto de hora: las cuevas y la ruta de tapas con vino, queso, aceite y pistachos. Si preferís agua, las Lagunas de Ruidera, a 70 km, piden el día entero."
+        "text": "Tomelloso, a un cuarto de hora: las cuevas y la ruta de tapas con vino, queso, aceite y pistachos. Si preferís agua, las Lagunas de Ruidera, a 68 km, piden el día entero."
       },
       {
         "day": "Domingo",
@@ -857,7 +935,7 @@
       {
         "id": "ruidera",
         "name": "Lagunas de Ruidera",
-        "distance": "70 km",
+        "distance": "68 km",
         "body": [
           "Ideal para pasar el día entre cascadas, rutas llanas de senderismo, alquiler de piraguas y zonas de baño en plena naturaleza.",
           "Quince lagunas escalonadas que se vacían unas en otras por cascadas de toba, en mitad de la llanura y donde menos se espera encontrar agua. Es Parque Natural desde 1979, tiene 3.772 hectáreas entre Ciudad Real y Albacete y forma parte de la Reserva de la Biosfera de La Mancha Húmeda de la UNESCO.",
@@ -885,7 +963,7 @@
     "faqs": [
       {
         "question": "¿Se puede dormir cerca de las Lagunas de Ruidera?",
-        "answer": "Sí. La casa está a 70 km de las lagunas, en Arenales de San Gregorio. Es la casa entera para ocho personas, con piscina privada de agua salina y barbacoa, y desde aquí también se llega a Campo de Criptana, Tomelloso, El Toboso y Argamasilla de Alba."
+        "answer": "Sí. La casa está a 68 km de las lagunas, en Arenales de San Gregorio. Es la casa entera para ocho personas, con piscina privada de agua salina y barbacoa, y desde aquí también se llega a Campo de Criptana, Tomelloso, El Toboso y Argamasilla de Alba."
       },
       {
         "question": "¿Cuánto se tarda a Campo de Criptana?",
@@ -1142,7 +1220,7 @@
       },
       {
         "name": "Lagunas de Ruidera",
-        "text": "A 70 km: os dejarán con la boca abierta."
+        "text": "A 68 km: os dejarán con la boca abierta."
       }
     ],
     "eat": [],
