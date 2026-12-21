@@ -1,11 +1,5 @@
 import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 
 const FaqSection = () => {
   const { i18n } = useTranslation();
@@ -148,23 +142,21 @@ const FaqSection = () => {
           </p>
         </div>
 
-        <Accordion
-          type="multiple"
-          // Abiertas de entrada: la leña (lo que más se pregunta) y las mascotas.
-          defaultValue={["faq-5", "faq-6"]}
-          className="rounded-2xl border border-border bg-card px-5 shadow-sm sm:px-8"
-        >
-          {questions.map(({ question, answer }, index) => (
-            <AccordionItem key={question} value={`faq-${index}`} className="last:border-b-0">
-              <AccordionTrigger className="gap-6 py-6 text-left font-display text-lg font-medium leading-snug text-foreground hover:no-underline sm:text-xl">
+        {/* Todas las respuestas a la vista, sin desplegable: así se leen sin
+            hacer clic y Google las encuentra en el HTML de la página (el
+            desplegable solo metía en el código las que estaban abiertas). */}
+        <dl className="divide-y divide-border rounded-2xl border border-border bg-card px-5 shadow-sm sm:px-8">
+          {questions.map(({ question, answer }) => (
+            <div key={question} className="py-6">
+              <dt className="font-display text-lg font-medium leading-snug text-foreground sm:text-xl">
                 {question}
-              </AccordionTrigger>
-              <AccordionContent className="max-w-3xl pb-6 text-base font-light leading-relaxed text-muted-foreground">
+              </dt>
+              <dd className="mt-3 max-w-3xl text-base font-light leading-relaxed text-muted-foreground">
                 {answer}
-              </AccordionContent>
-            </AccordionItem>
+              </dd>
+            </div>
           ))}
-        </Accordion>
+        </dl>
       </div>
     </section>
   );

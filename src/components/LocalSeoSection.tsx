@@ -13,7 +13,9 @@ const LocalSeoSection = () => {
     image: string;
     imageAlt: string;
     href: string;
+    guideLink: string;
     nearbyHref?: string;
+    nearbyLink?: string;
   }[] = [
     {
       title: t("localSeo.tomelloso.title"),
@@ -21,7 +23,9 @@ const LocalSeoSection = () => {
       image: "/fotos/cueva-tinajas-tomelloso.webp",
       imageAlt: t("localSeo.tomelloso.imageAlt"),
       href: "/blog/cooperativa-virgen-de-las-vinas",
+      guideLink: t("localSeo.tomelloso.guideLink"),
       nearbyHref: "/casa-rural-cerca-de-tomelloso",
+      nearbyLink: t("localSeo.tomelloso.nearbyLink"),
     },
     {
       title: t("localSeo.quijote.title"),
@@ -29,7 +33,9 @@ const LocalSeoSection = () => {
       image: "/fotos/molinos-campo-de-criptana.webp",
       imageAlt: t("localSeo.quijote.imageAlt"),
       href: "/blog/campo-de-criptana-molinos-de-viento",
+      guideLink: t("localSeo.quijote.guideLink"),
       nearbyHref: "/casa-rural-cerca-de-campo-de-criptana",
+      nearbyLink: t("localSeo.quijote.nearbyLink"),
     },
     {
       title: t("localSeo.ruidera.title"),
@@ -37,6 +43,9 @@ const LocalSeoSection = () => {
       image: "/fotos/lagunas-de-ruidera.webp",
       imageAlt: t("localSeo.ruidera.imageAlt"),
       href: "/blog/lagunas-de-ruidera",
+      guideLink: t("localSeo.ruidera.guideLink"),
+      nearbyHref: "/casa-rural-cerca-de-lagunas-de-ruidera",
+      nearbyLink: t("localSeo.ruidera.nearbyLink"),
     },
   ];
 
@@ -85,7 +94,7 @@ const LocalSeoSection = () => {
                     to={ruta(guide.href)}
                     className="inline-flex items-center gap-2 text-sm text-primary hover:underline underline-offset-4"
                   >
-                    {t("localSeo.readGuide")}
+                    {guide.guideLink}
                     <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
                   </Link>
                   {guide.nearbyHref && (
@@ -93,7 +102,7 @@ const LocalSeoSection = () => {
                       to={ruta(guide.nearbyHref)}
                       className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary hover:underline underline-offset-4"
                     >
-                      {t("localSeo.stayNearby")}
+                      {guide.nearbyLink}
                       <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
                     </Link>
                   )}
