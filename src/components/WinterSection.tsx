@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
-const FOTOS = ["horno-lena-encendido", "juegos-de-mesa-familia-casa-rural", "criptana-atardecer-silvia"];
+const FOTOS = ["horno-lena-encendido", "juegos-de-mesa-familia-casa-rural", "criptana-rayos"];
 
 /** Portada de invierno: qué se hace en la casa cuando no hay piscina. Sin prometer chimenea ni servicios. */
 const WinterSection = () => {
