@@ -260,9 +260,10 @@
     "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
     "ctaDates": "Consultar fechas",
     "exactTitle": "Reserva tus fechas",
-    "exactText": "Dime qué fechas te interesan y cuántos sois, y te contesto yo misma con el precio exacto y si la casa está libre.",
+    "exactText": "Reserva online eligiendo tus fechas, o escríbeme por WhatsApp y te contesto yo misma.",
     "exactCall": "Llamar al 638 01 44 58",
     "exactMessage": "¡Hola Silvia! Me gustaría reservar Casa Rural Eufemia. Somos __ personas y nos interesan estas fechas: ",
+    "onlineCta": "Reservar online",
     "exactCta": "Consultar fechas por WhatsApp",
     "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad y trato directo conmigo desde el primer mensaje."
   },

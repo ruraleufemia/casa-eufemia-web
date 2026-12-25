@@ -260,9 +260,10 @@
     "address": "Calle Juan José Jiménez 4, 13619 Arenales de San Gregorio, Ciudad Real",
     "ctaDates": "Check dates",
     "exactTitle": "Book your dates",
-    "exactText": "Tell me the dates you have in mind and how many you are, and I will reply myself with the exact price and whether the house is free.",
+    "exactText": "Book online by choosing your dates, or message me on WhatsApp and I will reply myself.",
     "exactCall": "Call +34 638 01 44 58",
     "exactMessage": "Hello Silvia! I would like to book Casa Rural Eufemia. We are __ people and we are interested in these dates: ",
+    "onlineCta": "Book online",
     "exactCta": "Ask about dates on WhatsApp",
     "exactDirect": "If you book directly with me you get flexible check-in and check-out depending on availability and direct contact with me from the first message."
   },

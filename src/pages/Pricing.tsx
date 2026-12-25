@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { useTranslation } from "react-i18next";
 import { usePageSeo } from "@/hooks/usePageSeo";
-import { PHONE, WhatsAppIcon, whatsappLink } from "@/components/WhatsAppButton";
+import { HOLIDU_URL, PHONE, WhatsAppIcon, whatsappLink } from "@/components/WhatsAppButton";
 import RatesSection from "@/components/RatesSection";
 import DirectBooking from "@/components/DirectBooking";
 
@@ -50,9 +50,7 @@ const Pricing = () => {
           </div>
         </section>
 
-        {/* Antes aquí iba el calendario de disponibilidad y un botón a Holidu.
-            Silvia los quitó (18/12/2026): un calendario vacío da mala imagen y va
-            a cambiar de plataforma. Se reserva escribiéndole; el ancla
+        {/* Dos caminos para reservar: WhatsApp o el motor de Holidu. El ancla
             #disponibilidad se mantiene porque muchos botones de la web llevan aquí. */}
         <section id="disponibilidad" className="scroll-mt-24 px-4 pb-14" aria-labelledby="reservar-title">
           <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-8 text-center shadow-sm md:p-10">
@@ -71,6 +69,14 @@ const Pricing = () => {
               >
                 <WhatsAppIcon className="h-5 w-5" />
                 {t('pricing.exactCta')}
+              </a>
+              <a
+                className="inline-flex items-center justify-center rounded-full bg-secondary px-6 py-3.5 text-sm font-medium text-secondary-foreground shadow-sm transition-colors hover:bg-secondary/90"
+                href={HOLIDU_URL}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                {t('pricing.onlineCta')}
               </a>
               <a
                 className="inline-flex items-center justify-center rounded-full border border-border px-6 py-3.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
