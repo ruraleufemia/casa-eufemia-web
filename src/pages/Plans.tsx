@@ -154,7 +154,7 @@ const Plans = () => {
             <h2 className="mb-3 font-display text-2xl font-light text-foreground sm:text-3xl">{copy.ctaTitle}</h2>
             <p className="mb-6 font-light text-muted-foreground">{copy.ctaText}</p>
             <Link
-              to={`${ruta("/pricing")}#disponibilidad`}
+              to={`${ruta("/pricing")}#reservar`}
               className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
             >
               {t("hero.ctaAvailability")}

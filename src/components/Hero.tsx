@@ -3,12 +3,12 @@ import { Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
-const FOTO = "/fotos/piscina-privada-casa-rural-eufemia.webp";
-const FOTO_800 = "/fotos/piscina-privada-casa-rural-eufemia-800.webp";
+const FOTO = "/fotos/mesa-aperitivo-manchego.webp";
+const FOTO_800 = "/fotos/mesa-aperitivo-manchego-800.webp";
 
 /**
- * Portada: la piscina a toda pantalla, que es lo que busca una familia
- * en verano y lo que nos diferencia de las otras casas del pueblo.
+ * Portada de invierno (octubre a abril): la mesa puesta en el comedor.
+ * En mayo vuelve la piscina (piscina-privada-casa-rural-eufemia).
  *
  * Dos comportamientos con un solo trozo de HTML:
  *  - En móvil la foto va entera arriba (4:3, para que la piscina se vea
@@ -62,7 +62,7 @@ const Hero = () => {
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
           <Link
-            to={`${ruta("/pricing")}#disponibilidad`}
+            to={`${ruta("/pricing")}#reservar`}
             className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
           >
             {t("hero.ctaAvailability")}

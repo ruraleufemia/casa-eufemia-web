@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import { useTranslation } from "react-i18next";
 import { usePageSeo } from "@/hooks/usePageSeo";
-import { HOLIDU_URL, PHONE, WhatsAppIcon, whatsappLink } from "@/components/WhatsAppButton";
+import ReserveOptions from "@/components/ReserveOptions";
 import RatesSection from "@/components/RatesSection";
 import DirectBooking from "@/components/DirectBooking";
 
@@ -42,7 +42,7 @@ const Pricing = () => {
             </ul>
 
             <a
-              href="#disponibilidad"
+              href="#reservar"
               className="inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
             >
               {t('pricing.ctaDates')}
@@ -50,46 +50,7 @@ const Pricing = () => {
           </div>
         </section>
 
-        {/* Dos caminos para reservar: WhatsApp o el motor de Holidu. El ancla
-            #disponibilidad se mantiene porque muchos botones de la web llevan aquí. */}
-        <section id="disponibilidad" className="scroll-mt-24 px-4 pb-14" aria-labelledby="reservar-title">
-          <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-8 text-center shadow-sm md:p-10">
-            <h2 id="reservar-title" className="font-display text-2xl font-light text-foreground sm:text-3xl">
-              {t('pricing.exactTitle')}
-            </h2>
-            <p className="mx-auto mt-3 max-w-2xl font-light leading-relaxed text-muted-foreground">
-              {t('pricing.exactText')}
-            </p>
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-              <a
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-[#20BA5A]"
-                href={whatsappLink(t('pricing.exactMessage'))}
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                <WhatsAppIcon className="h-5 w-5" />
-                {t('pricing.exactCta')}
-              </a>
-              <a
-                className="inline-flex items-center justify-center rounded-full bg-secondary px-6 py-3.5 text-sm font-medium text-secondary-foreground shadow-sm transition-colors hover:bg-secondary/90"
-                href={HOLIDU_URL}
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                {t('pricing.onlineCta')}
-              </a>
-              <a
-                className="inline-flex items-center justify-center rounded-full border border-border px-6 py-3.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
-                href={`tel:${PHONE}`}
-              >
-                {t('pricing.exactCall')}
-              </a>
-            </div>
-            <p className="mx-auto mt-5 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
-              {t('pricing.exactDirect')}
-            </p>
-          </div>
-        </section>
+        <div id="disponibilidad" className="scroll-mt-24"><ReserveOptions /></div>
         <section className="px-4 pb-14">
           <div className="mx-auto max-w-3xl rounded-2xl border border-primary/25 bg-card p-6 shadow-sm sm:p-8">
             <h2 className="mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{t('pricing.included.title')}</h2>

@@ -91,13 +91,13 @@
   "hero": {
     "scrollDown": "Scroll down",
     "title": "Rural holiday home for groups and families in La Mancha: private saltwater pool, barbecue and wood-fired oven on request",
-    "lead": "The whole house for 8 guests, all on one floor with an enclosed courtyard, just over two hours from Madrid and next to Campo de Criptana. The ideal meeting point, with no booking-site commission.",
-    "ctaAvailability": "Check dates",
+    "lead": "The whole house for up to 8 people, all on one floor, with an enclosed patio. Just over two hours from Madrid, near Campo de Criptana.",
+    "ctaAvailability": "Book",
     "ctaGallery": "See the house",
-    "imageAlt": "Private saltwater pool at Casa Rural Eufemia, with the garden and whitewashed walls, in Arenales de San Gregorio (Ciudad Real)",
+    "imageAlt": "Table laid with wine and local snacks in the dining room of Casa Rural Eufemia",
     "imageCaption": "Silvia and Maya welcome you",
     "tagline": "Where memories are made",
-    "wholeHouse": "You rent the whole house, never single rooms. Minimum 2 nights.",
+    "wholeHouse": "The whole house only. Minimum 2 nights (3 on long weekends and Easter, 4 in July and August).",
     "giftExperience": "My La Mancha guide: caves, wineries, windmills and routes, with my trusted contacts",
     "guarantees": [
       "Deal directly with Silvia",
@@ -368,7 +368,7 @@
     "lagunasRuidera": {
       "title": "A day at the Lagunas de Ruidera from a house with a pool",
       "excerpt": "A day trip to the Lagunas de Ruidera, 68 km (about 50 minutes by car) from Casa Rural Eufemia: a whole house for 8 with private saltwater pool and barbecue in La Mancha.",
-      "content": "## A day trip from Arenales de San Gregorio\n\nThe Lagunas de Ruidera are 68 km from my house, about 50 minutes by car. They are not next door, and they deserve a whole day. It is a trip I always recommend to the families and groups who stay with me.\n\n## What are the Lagunas de Ruidera\n\nFifteen stepped lakes spilling into one another over waterfalls, between the provinces of Ciudad Real and Albacete. A Natural Park since 1979, covering 3,772 hectares, and part of the La Mancha Húmeda Biosphere Reserve.\n\n## What to do: swimming, kayak, paddle surf and cycling\n\nIn summer you can **swim** in the designated areas, go **kayaking** or **paddle surfing**, explore the park by **bike** or walk its trails and viewpoints. In summer, arrive early to find parking.\n\nOn the northern edge of the park stands Peñarroya Castle, from the 12th century, which you can combine with the lakes on the same day.\n\n## The Lagunas de Ruidera with your dog\n\nDogs are allowed in the park. They must be kept under control at all times and cannot swim in the bathing areas.\n\n## And back to a house all to yourselves\n\nA family house, entirely yours, for up to 8 people, with 3 bedrooms, 2 bathrooms, a private saltwater pool, a barbecue and no steps. And you deal directly with me, before and during your stay.\n\nPets are always welcome, on request: tell me what pets they are and how many. The supplement is 20 € per stay.\n\n## More to see near the house\n\nThe windmills of Campo de Criptana are 13 km away. In Tomelloso, a quarter of an hour away, you have the wine caves and the wine route. Dulcinea's House in El Toboso is 30 km away, and the Cueva de Medrano in Argamasilla de Alba 35 km.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
+      "content": "## A day trip from Arenales de San Gregorio\n\nThe Lagunas de Ruidera are 68 km from my house, about 50 minutes by car. They are not next door, and they deserve a whole day. It is a trip I always recommend to the families and groups who stay with me.\n\n## What are the Lagunas de Ruidera\n\nFifteen stepped lakes spilling into one another over waterfalls, between the provinces of Ciudad Real and Albacete. A Natural Park since 1979, covering 3,772 hectares, and part of the La Mancha Húmeda Biosphere Reserve.\n\n## What to do: swimming, kayak, paddle surf and cycling\n\nIn summer you can **swim** in the designated areas, go **kayaking** or **paddle surfing**, explore the park by **bike** or walk its trails and viewpoints. In summer, arrive early to find parking.\n\nOn the northern edge of the park stands Peñarroya Castle, from the 12th century, which you can combine with the lakes on the same day.\n\n## The Lagunas de Ruidera with your dog\n\nDogs are allowed in the park. They must be kept under control at all times and cannot swim in the bathing areas.\n\n## And back to a house all to yourselves\n\nA family house, entirely yours, for up to 8 people, with 3 bedrooms, 2 bathrooms, a private saltwater pool, a barbecue and no steps. And you deal directly with me, before and during your stay.\n\nPets are always welcome, on request: tell me what pets they are and how many. The supplement is 20 € per pet per stay.\n\n## More to see near the house\n\nThe windmills of Campo de Criptana are 13 km away. In Tomelloso, a quarter of an hour away, you have the wine caves and the wine route. Dulcinea's House in El Toboso is 30 km away, and the Cueva de Medrano in Argamasilla de Alba 35 km.\n\n**Ask about dates: +34 638 014 458 · Bookings (Silvia)**\n\n[Message me on WhatsApp](https://wa.me/34638014458)"
     },
     "cooperativaVinas": {
       "title": "Tomelloso wine caves and the La Mancha wine route",
@@ -748,14 +748,14 @@
   "direct": {
     "eyebrow": "Book direct",
     "priceFrom": "Same price, more perks",
-    "priceUnit": "The whole house. Pick your dates to see the price; for long stays, message me and I will make you an offer.",
+    "priceUnit": "The whole house. Book online or with me; for long stays, message me and I will make you an offer.",
     "perks": {
       "flexible": "Flexible check-in and check-out",
       "pets": "Pets welcome on request (20 € per pet per stay, maximum 2)",
       "experience": "My La Mancha guide, with trusted contacts"
     },
     "note": "The price is the same as on booking sites and, when you book with me, you also get flexible times, direct contact and my La Mancha guide.",
-    "cta": "Choose my dates",
+    "cta": "Book",
     "whatsappMessage": "Hi Silvia, I'd like to ask about dates and prices at Casa Rural Eufemia.",
     "compare": {
       "title": "What changes",
@@ -1157,7 +1157,7 @@
       }
     ],
     "ctaTitle": "Are you organising the next reunion?",
-    "ctaText": "Write to me on WhatsApp or fill in the contact form: tell me which cities you're coming from and which dates you have in mind. I'll confirm availability straight away, give you a fixed price with no booking-site commission and tell you everything you need to know so all you have to do is enjoy it.",
+    "ctaText": "Write to me on WhatsApp and tell me which cities you're coming from and which dates you have in mind. I'll confirm availability straight away, give you a fixed price with no booking-site commission and tell you everything you need to know so all you have to do is enjoy it.",
     "ctaButton": "Check dates for our group with Silvia",
     "ctaMessage": "Hi Silvia, I'm organising a reunion for ___ people. We're coming from ___ and would like to check availability for these dates..."
   },
@@ -1361,5 +1361,33 @@
   "share": {
     "label": "Send it to your group",
     "message": "Look at this rural house for our trip: Casa Rural Eufemia, in La Mancha (Spain). A whole house for 8, with a private saltwater pool, barbecue and wood-fired oven on request. What do you think? 👉"
+  },
+  "book": {
+    "title": "Book",
+    "subtitle": "Choose how you want to book.",
+    "onlineTitle": "Book online",
+    "onlineText": "Choose your dates, see the price and book on the Holidu platform.",
+    "onlineCta": "See dates and price",
+    "directTitle": "Book with me",
+    "directText": "Message me on WhatsApp. I will confirm dates and price and explain how to pay by Bizum or bank transfer.",
+    "directCta": "Message me on WhatsApp"
+  },
+  "winter": {
+    "title": "Winter in La Mancha, near Madrid",
+    "lead": "The whole house for your family or friends, with heating, just over two hours from Madrid.",
+    "items": [
+      {
+        "title": "Wood-fired oven meals",
+        "text": "On request, for a supplement that includes the firewood and clay pots."
+      },
+      {
+        "title": "Long lunches and board games",
+        "text": "Heating and cooling in the dining room and one bedroom, plus a pellet stove in the hallway."
+      },
+      {
+        "title": "Windmills, caves and wineries",
+        "text": "Campo de Criptana is 13 km away and Tomelloso a quarter of an hour. Visits are not included."
+      }
+    ]
   }
 }

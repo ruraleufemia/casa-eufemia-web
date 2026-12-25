@@ -48,7 +48,7 @@ const FaqSection = () => {
           },
           {
             question: "How can I check availability and prices?",
-            answer: "You can check availability and prices on the pricing page, via WhatsApp or by sending a booking request through the website contact form.",
+            answer: "You can check availability and prices on the pricing page, via WhatsApp or by sending a booking request through the website online booking.",
           },
         ],
       }
@@ -95,7 +95,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",
-            answer: "Escríbeme por WhatsApp o desde el formulario de contacto con tus fechas y cuántos sois, y te digo al momento si está libre y el precio final. Al reservar directo con Silvia, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y te paso mi guía manchega con mis contactos de confianza.",
+            answer: "Puedes reservar online eligiendo tus fechas, o escribirme por WhatsApp con las fechas y cuántos sois y te confirmo si está libre y el precio. Al reservar directo con Silvia, tienes horarios flexibles de entrada y salida (según disponibilidad, ideal si llegáis desde distintas ciudades) y te paso mi guía manchega con mis contactos de confianza.",
           },
         ],
       };
@@ -142,21 +142,15 @@ const FaqSection = () => {
           </p>
         </div>
 
-        {/* Todas las respuestas a la vista, sin desplegable: así se leen sin
-            hacer clic y Google las encuentra en el HTML de la página (el
-            desplegable solo metía en el código las que estaban abiertas). */}
-        <dl className="divide-y divide-border rounded-2xl border border-border bg-card px-5 shadow-sm sm:px-8">
+        {/* Plegadas para acortar la página; con <details> la respuesta sigue en el HTML. */}
+        <div className="divide-y divide-border rounded-2xl border border-border bg-card px-5 shadow-sm sm:px-8">
           {questions.map(({ question, answer }) => (
-            <div key={question} className="py-6">
-              <dt className="font-display text-lg font-medium leading-snug text-foreground sm:text-xl">
-                {question}
-              </dt>
-              <dd className="mt-3 max-w-3xl text-base font-light leading-relaxed text-muted-foreground">
-                {answer}
-              </dd>
-            </div>
+            <details key={question} className="py-4">
+              <summary className="cursor-pointer font-display text-base font-medium leading-snug text-foreground sm:text-lg">{question}</summary>
+              <p className="mt-3 max-w-3xl text-base font-light leading-relaxed text-muted-foreground">{answer}</p>
+            </details>
           ))}
-        </dl>
+        </div>
       </div>
     </section>
   );
