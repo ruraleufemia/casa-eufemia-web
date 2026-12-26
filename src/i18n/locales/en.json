@@ -1389,5 +1389,34 @@
         "text": "Campo de Criptana is 13 km away and Tomelloso a quarter of an hour. Visits are not included."
       }
     ]
+  },
+  "summary": {
+    "title": "At a glance",
+    "items": [
+      "The whole house is yours, up to 8 guests",
+      "3 bedrooms, 2 bathrooms, all on one floor",
+      "Private pool (May to October) and enclosed patio",
+      "Just over 2 hours from Madrid",
+      "Minimum 2 nights · book with me or online"
+    ],
+    "price": "Weekend from €500",
+    "priceNote": "2 nights, whole house. The price depends on the dates."
+  },
+  "plans3": {
+    "title": "What's your plan?",
+    "items": [
+      {
+        "title": "Family",
+        "text": "All on one floor, free cot and enclosed patio."
+      },
+      {
+        "title": "Friends",
+        "text": "Halfway for groups coming from different cities."
+      },
+      {
+        "title": "With your dog",
+        "text": "On request, €20 per pet per stay, maximum 2."
+      }
+    ]
   }
 }

@@ -1405,5 +1405,34 @@
         "text": "Campo de Criptana a 13 km y Tomelloso a un cuarto de hora. Las visitas van aparte."
       }
     ]
+  },
+  "summary": {
+    "title": "En resumen",
+    "items": [
+      "Casa entera para vosotros, hasta 8 personas",
+      "3 dormitorios, 2 baños y todo en una planta",
+      "Piscina privada (mayo a octubre) y patio cerrado",
+      "A poco más de 2 horas de Madrid",
+      "Mínimo 2 noches · reserva directa conmigo u online"
+    ],
+    "price": "Fin de semana desde 500 €",
+    "priceNote": "2 noches, casa entera. El precio cambia según las fechas."
+  },
+  "plans3": {
+    "title": "¿Qué plan tienes?",
+    "items": [
+      {
+        "title": "En familia",
+        "text": "Una sola planta, cuna gratis y patio cerrado."
+      },
+      {
+        "title": "Con amigos",
+        "text": "A mitad de camino para juntaros desde distintas ciudades."
+      },
+      {
+        "title": "Con perro",
+        "text": "Bajo petición, 20 € por mascota y estancia, máximo 2."
+      }
+    ]
   }
 }
