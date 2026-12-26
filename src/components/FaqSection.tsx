@@ -24,7 +24,7 @@ const FaqSection = () => {
           },
           {
             question: "Are there any steps?",
-            answer: "The house is all on one floor. The front door has one step, but the back door is level with the ground and the indoor shower has no kerb. It works well with a walking frame; it is not suitable for wheelchairs because the doorways are narrow.",
+            answer: "The house is all on one floor. The front door has one step, but the back door is level with the ground and the indoor shower has no kerb. It works well with a walking frame and suits guests with reduced mobility. Important for wheelchair users: you can get into the house, but several interior doorways are too narrow to move from room to room in a wheelchair.",
           },
           {
             question: "Is there a garden, barbecue and wood oven?",
@@ -71,7 +71,7 @@ const FaqSection = () => {
           },
           {
             question: "¿La casa tiene escalones?",
-            answer: "Toda la vivienda y el acceso al patio están en una sola planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo. Esto la hace comodísima y muy segura para moverse con carritos de bebé y niños pequeños, y para personas mayores: es apta para andador, aunque no para silla de ruedas, porque las puertas son estrechas.",
+            answer: "Toda la vivienda y el acceso al patio están en una sola planta. La puerta principal tiene un escalón, pero por la de atrás se entra a ras de suelo. Esto la hace comodísima y muy segura para moverse con carritos de bebé y niños pequeños, y para personas mayores: con andador se puede mover bien por la casa y es adecuada para personas con movilidad reducida. Importante si venís en silla de ruedas: se puede entrar, pero varias puertas interiores no tienen anchura suficiente para pasar con la silla de una habitación a otra.",
           },
           {
             question: "¿Hay jardín, barbacoa y horno de leña?",
