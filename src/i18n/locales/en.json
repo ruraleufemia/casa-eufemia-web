@@ -91,7 +91,7 @@
   "hero": {
     "scrollDown": "Scroll down",
     "title": "A whole rural house near Madrid, for 8 guests",
-    "lead": "In La Mancha, near Campo de Criptana: private pool, enclosed patio and wood-fired oven on request.",
+    "lead": "In La Mancha, near Campo de Criptana, just over 2 hours from Madrid.",
     "ctaAvailability": "Book",
     "ctaGallery": "See the house",
     "imageAlt": "Table laid with wine and local snacks in the dining room of Casa Rural Eufemia",
@@ -1373,8 +1373,8 @@
     "directCta": "Message me on WhatsApp"
   },
   "winter": {
-    "title": "Winter in La Mancha, near Madrid",
-    "lead": "The whole house for your family or friends, with heating, just over two hours from Madrid.",
+    "title": "Winter in La Mancha",
+    "lead": "Heating and plans for long evenings.",
     "items": [
       {
         "title": "Wood-fired oven meals",
@@ -1393,11 +1393,9 @@
   "summary": {
     "title": "At a glance",
     "items": [
-      "The whole house is yours, up to 8 guests",
-      "3 bedrooms, 2 bathrooms, all on one floor",
+      "3 bedrooms and 2 bathrooms, all on one floor",
       "Private pool (May to October) and enclosed patio",
-      "Just over 2 hours from Madrid",
-      "Minimum 2 nights · book with me or online"
+      "The whole house only, never by the room"
     ],
     "price": "Weekend from €500",
     "priceNote": "2 nights, whole house. The price depends on the dates."
@@ -1407,7 +1405,7 @@
     "items": [
       {
         "title": "Family",
-        "text": "All on one floor, free cot and enclosed patio."
+        "text": "Free cot and a playground in the village."
       },
       {
         "title": "Friends",

@@ -91,7 +91,7 @@
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
     "title": "Casa rural entera cerca de Madrid, para 8 personas",
-    "lead": "En La Mancha, junto a Campo de Criptana: piscina privada, patio cerrado y horno de leña bajo petición.",
+    "lead": "En La Mancha, junto a Campo de Criptana, a poco más de 2 horas de Madrid.",
     "ctaAvailability": "Reservar",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Mesa puesta con vino y aperitivo manchego en el comedor de Casa Rural Eufemia",
@@ -1389,8 +1389,8 @@
     "directCta": "Escribir por WhatsApp"
   },
   "winter": {
-    "title": "Invierno en La Mancha, cerca de Madrid",
-    "lead": "La casa entera para vuestra familia o grupo de amigos, con calefacción y a poco más de dos horas de Madrid.",
+    "title": "Invierno en La Mancha",
+    "lead": "Calefacción y planes para las tardes largas.",
     "items": [
       {
         "title": "Comida al horno de leña",
@@ -1409,11 +1409,9 @@
   "summary": {
     "title": "En resumen",
     "items": [
-      "Casa entera para vosotros, hasta 8 personas",
-      "3 dormitorios, 2 baños y todo en una planta",
-      "Piscina privada (mayo a octubre) y patio cerrado",
-      "A poco más de 2 horas de Madrid",
-      "Mínimo 2 noches · reserva directa conmigo u online"
+      "3 dormitorios y 2 baños, todo en una planta",
+      "Piscina privada (de mayo a octubre) y patio cerrado",
+      "Se alquila entera, nunca por habitaciones"
     ],
     "price": "Fin de semana desde 500 €",
     "priceNote": "2 noches, casa entera. El precio cambia según las fechas."
@@ -1423,7 +1421,7 @@
     "items": [
       {
         "title": "En familia",
-        "text": "Una sola planta, cuna gratis y patio cerrado."
+        "text": "Cuna gratis y parque infantil en el pueblo."
       },
       {
         "title": "Con amigos",
