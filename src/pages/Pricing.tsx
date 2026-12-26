@@ -6,7 +6,6 @@ import { useTranslation } from "react-i18next";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import ReserveOptions from "@/components/ReserveOptions";
 import RatesSection from "@/components/RatesSection";
-import DirectBooking from "@/components/DirectBooking";
 
 const Pricing = () => {
   const { t } = useTranslation();
@@ -24,29 +23,14 @@ const Pricing = () => {
         <Navbar />
 
         {/* Hero + CTA Section */}
-        <section className="pt-32 pb-14 px-4">
+        <section className="pt-32 pb-0 px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-light mb-6 text-foreground">
               {t('pricing.title')}
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground font-light max-w-2xl mx-auto mb-8">
-              {t('pricing.subtitle')}
+              {t('summary.price')}. {t('summary.priceNote')}
             </p>
-            <ul className="mx-auto mb-8 max-w-2xl space-y-3 text-left">
-              {(t('pricing.perks', { returnObjects: true }) as string[]).map((perk) => (
-                <li key={perk} className="flex font-light leading-relaxed text-foreground">
-                  <Check className="mr-3 mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} aria-hidden="true" />
-                  <span>{perk}</span>
-                </li>
-              ))}
-            </ul>
-
-            <a
-              href="#reservar"
-              className="inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
-            >
-              {t('pricing.ctaDates')}
-            </a>
           </div>
         </section>
 
@@ -67,7 +51,6 @@ const Pricing = () => {
             </p>
           </div>
         </section>
-        <DirectBooking showCta={false} />
         <RatesSection />
         {/* Location Section */}
         <section className="pb-20 px-4">

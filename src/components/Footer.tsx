@@ -93,7 +93,7 @@ const Footer = () => {
 
   return (
     <>
-    {!["/", "/en"].includes(pathname) && <HornoYPiscinaBanda />}
+    {!["/", "/en", "/pricing", "/en/pricing"].includes(pathname) && <HornoYPiscinaBanda />}
     <footer className="overflow-hidden bg-primary text-background">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">

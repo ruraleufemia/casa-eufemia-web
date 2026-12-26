@@ -90,7 +90,7 @@
   },
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
-    "title": "Casa rural entera cerca de Madrid, para 8 personas",
+    "title": "Casa rural cerca de Madrid con piscina, para 8 personas",
     "lead": "En La Mancha, junto a Campo de Criptana, a poco más de 2 horas de Madrid.",
     "ctaAvailability": "Reservar",
     "ctaGallery": "Ver la casa",
@@ -228,7 +228,7 @@
     "theHouse": "La casa"
   },
   "pricing": {
-    "title": "Tarifas de alquiler íntegro y ventajas por reservar directo",
+    "title": "Precios y reserva",
     "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico y sumas beneficios exclusivos:",
     "included": {
       "title": "Qué está incluido",
@@ -383,8 +383,8 @@
   },
   "seo": {
     "home": {
-      "title": "Casa Rural Eufemia: casa rural cerca de Madrid con piscina, para 8",
-      "description": "Casa rural entera cerca de Madrid (176 km) para 8 personas, en una sola planta, con piscina de agua salina y patio cerrado en La Mancha. Reserva directa sin comisiones.",
+      "title": "Casa rural cerca de Madrid con piscina y barbacoa | Casa Eufemia",
+      "description": "Casa rural entera cerca de Madrid para grupos y familias con niños: hasta 8 personas, piscina privada y barbacoa. Fin de semana desde 500 €.",
       "keywords": "casa rural cerca de Madrid, casa rural en Ciudad Real, casa rural en Arenales de San Gregorio, casa rural cerca de Tomelloso, casa rural para 8 personas, casa rural con piscina privada en Ciudad Real, casa rural con piscina de agua salina, alojamiento rural en La Mancha, casa rural en La Mancha, casa rural para familias, casa rural para grupos, casa rural con jardín y barbacoa"
     },
     "gallery": {
@@ -607,7 +607,7 @@
   },
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
-    "seoTitle": "Casa rural con piscina, barbacoa y horno de leña cerca de Madrid",
+    "seoTitle": "Casa rural cerca de Madrid con piscina y barbacoa | Casa entera",
     "seoDescription": "Casa entera para 8 cerca de Madrid (poco más de 2 h) con piscina privada de agua salina, barbacoa y horno de leña bajo petición. Reserva directa con Silvia, sin comisiones de portales.",
     "seoKeywords": "casa rural con piscina cerca de Madrid, casa rural con barbacoa cerca de Madrid, casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid, casa rural con piscina de agua salina",
     "h1": "Vivienda manchega en una planta con piscina de agua salina, barbacoa y horno tradicional bajo petición",
@@ -783,8 +783,8 @@
   },
   "madrid": {
     "breadcrumb": "Casa rural cerca de Madrid",
-    "seoTitle": "Casa rural cerca de Madrid con piscina privada y horno de leña",
-    "seoDescription": "Casa rural entera cerca de Madrid, a 176 km (poco más de 2 h en coche): piscina privada de agua salina, barbacoa y horno de leña bajo petición. Hasta 8 personas, todo en una planta.",
+    "seoTitle": "Casa rural cerca de Madrid para grupos y con niños, con piscina",
+    "seoDescription": "¿Qué hacer un fin de semana cerca de Madrid? Casa rural entera para 8, con piscina privada y barbacoa, a 176 km (poco más de 2 h). Desde 500 € el fin de semana.",
     "seoKeywords": "casa rural cerca de Madrid, casa rural cerca de Madrid con piscina privada, casa rural entera cerca de Madrid, casa rural para 8 personas cerca de Madrid, casa rural cerca de Madrid con niños, casa rural para grupos de amigos cerca de Madrid, casa rural con horno de leña cerca de Madrid, casa rural cerca de Madrid que admite perros, escapada rural desde Madrid, casa rural a dos horas de Madrid, fin de semana rural cerca de Madrid, casa rural La Mancha cerca de Madrid",
     "h1": "Casa rural cerca de Madrid: la casa entera, con piscina privada, a poco más de dos horas",
     "lead": "Si vives en Madrid y buscáis una casa rural cerca, donde los niños puedan corretear sin molestar a nadie, esta está a 176 kilómetros. Se sale después de comer y se llega con luz.",
@@ -1393,8 +1393,8 @@
     "lead": "Calefacción y planes para las tardes largas.",
     "items": [
       {
-        "title": "Comida al horno de leña",
-        "text": "Bajo petición y con suplemento, que incluye la leña y las cazuelas de barro."
+        "title": "Vuestro asado en el horno de leña",
+        "text": "Cocináis vosotros. Bajo petición y con suplemento, que incluye la leña y las cazuelas de barro."
       },
       {
         "title": "Sobremesa y juegos de mesa",
@@ -1417,18 +1417,18 @@
     "priceNote": "2 noches, casa entera. El precio cambia según las fechas."
   },
   "plans3": {
-    "title": "¿Qué plan tienes?",
+    "title": "¿Qué hacemos este fin de semana?",
     "items": [
       {
-        "title": "En familia",
+        "title": "Casa rural con niños",
         "text": "Cuna gratis y parque infantil en el pueblo."
       },
       {
-        "title": "Con amigos",
+        "title": "Casa rural para grupos de amigos",
         "text": "A mitad de camino para juntaros desde distintas ciudades."
       },
       {
-        "title": "Con perro",
+        "title": "Casa rural con perro",
         "text": "Bajo petición, 20 € por mascota y estancia, máximo 2."
       }
     ]
