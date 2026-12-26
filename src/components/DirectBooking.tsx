@@ -74,7 +74,7 @@ const DirectBooking = ({ showCta = true }: { showCta?: boolean }) => {
             <div className="flex flex-col gap-3 lg:items-stretch">
               <Link
                 className="inline-flex items-center justify-center rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/85"
-                to={`${ruta("/pricing")}#disponibilidad`}
+                to={`${ruta("/pricing")}#reservar`}
               >
                 {t("direct.cta")}
               </Link>

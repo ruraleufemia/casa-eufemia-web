@@ -111,7 +111,7 @@ const Navbar = () => {
               {/* Lleva a la parte de "Reservar" de la página de precios (WhatsApp y
                   formulario). Ya no enlaza a Holidu: Silvia va a cambiar de plataforma. */}
               <Link
-                to={`${ruta("/pricing")}#disponibilidad`}
+                to={`${ruta("/pricing")}#reservar`}
                 className="rounded-md bg-secondary px-5 py-2.5 text-sm font-medium uppercase tracking-widest text-secondary-foreground transition-colors hover:bg-secondary/90"
               >
                 {lang === "en" ? "Book" : "Reservar"}

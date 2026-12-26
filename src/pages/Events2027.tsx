@@ -211,7 +211,7 @@ const Events2027 = () => {
                   <WhatsAppIcon className="mr-2 h-5 w-5" />
                   {t("whatsapp.long")}
                 </a>
-                <Link to={`${ruta("/pricing")}#disponibilidad`} className="mb-3 mr-3">
+                <Link to={`${ruta("/pricing")}#reservar`} className="mb-3 mr-3">
                   <Button className="font-light">{t("nearby.checkAvailability")}</Button>
                 </Link>
                 <Link to={ruta("/gallery")} className="mb-3">

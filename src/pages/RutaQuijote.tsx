@@ -213,7 +213,7 @@ const RutaQuijote = () => {
             <p className="mt-2 font-light text-muted-foreground">{c.priceText}</p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row">
               <Link
-                to={`${ruta("/pricing")}#disponibilidad`}
+                to={`${ruta("/pricing")}#reservar`}
                 className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
               >
                 {c.ctaDates}

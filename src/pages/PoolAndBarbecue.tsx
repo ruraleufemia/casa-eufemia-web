@@ -194,7 +194,7 @@ const PoolAndBarbecue = () => {
               </aside>
 
               <div className="mt-10 flex flex-wrap gap-3">
-                <Link to={`${ruta("/pricing")}#disponibilidad`}>
+                <Link to={`${ruta("/pricing")}#reservar`}>
                   <Button className="font-light">{t("nearby.checkAvailability")}</Button>
                 </Link>
                 <Link to={ruta("/gallery")}>
