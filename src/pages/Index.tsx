@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import GoogleRatingBar from "@/components/GoogleRatingBar";
+import PlansCards from "@/components/PlansCards";
 import WinterSection from "@/components/WinterSection";
 import HouseFacts from "@/components/HouseFacts";
 import EufemiaStory from "@/components/EufemiaStory";
@@ -34,6 +35,7 @@ const Index = () => {
           <Hero />
           <HouseFacts />
           <GalleryPreview />
+          <PlansCards />
           <WinterSection />
           <EufemiaStory />
           <ReviewsSection />

@@ -5,10 +5,13 @@ import { useTranslation } from "react-i18next";
 import { altFor, galleryImages } from "@/data/galleryImages";
 import { useLocalePath } from "@/hooks/useLocalePath";
 
+// Fotos que no salen en ningún otro bloque de la portada, para no repetir.
+const PORTADA = ["patio-arbol-mesa-piedra", "patio-rosales", "dormitorio-matrimonio", "dormitorio-dos-camas", "cocina-equipada", "bano-ducha-ras-de-suelo"];
+
 const GalleryPreview = () => {
   const { t, i18n } = useTranslation();
   const ruta = useLocalePath();
-  const images = galleryImages.slice(0, 6);
+  const images = PORTADA.map((nombre) => galleryImages.find((i) => i.src.includes(`/${nombre}.`))!);
 
   return (
     <section className="py-20 bg-muted/30">

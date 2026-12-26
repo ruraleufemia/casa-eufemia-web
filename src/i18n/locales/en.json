@@ -90,8 +90,8 @@
   },
   "hero": {
     "scrollDown": "Scroll down",
-    "title": "A whole rural house near Madrid, for 8 guests",
-    "lead": "In La Mancha, near Campo de Criptana: private pool, enclosed patio and wood-fired oven on request.",
+    "title": "Rural house near Madrid with pool, for 8 guests",
+    "lead": "In La Mancha, near Campo de Criptana, just over 2 hours from Madrid.",
     "ctaAvailability": "Book",
     "ctaGallery": "See the house",
     "imageAlt": "Table laid with wine and local snacks in the dining room of Casa Rural Eufemia",
@@ -228,7 +228,7 @@
     "theHouse": "The house"
   },
   "pricing": {
-    "title": "Whole-house rates and the benefits of booking direct",
+    "title": "Prices and booking",
     "subtitle": "You rent the whole property exclusively for your family or group of up to 8. Booking directly on our website or by WhatsApp keeps the cost per person very low and adds exclusive benefits:",
     "included": {
       "title": "What's included",
@@ -1373,12 +1373,12 @@
     "directCta": "Message me on WhatsApp"
   },
   "winter": {
-    "title": "Winter in La Mancha, near Madrid",
-    "lead": "The whole house for your family or friends, with heating, just over two hours from Madrid.",
+    "title": "Winter in La Mancha",
+    "lead": "Heating and plans for long evenings.",
     "items": [
       {
-        "title": "Wood-fired oven meals",
-        "text": "On request, for a supplement that includes the firewood and clay pots."
+        "title": "Your own roast in the wood oven",
+        "text": "You do the cooking. On request, for a supplement that includes the firewood and clay pots."
       },
       {
         "title": "Long lunches and board games",
@@ -1387,6 +1387,33 @@
       {
         "title": "Windmills, caves and wineries",
         "text": "Campo de Criptana is 13 km away and Tomelloso a quarter of an hour. Visits are not included."
+      }
+    ]
+  },
+  "summary": {
+    "title": "At a glance",
+    "items": [
+      "3 bedrooms and 2 bathrooms, all on one floor",
+      "Private pool (May to October) and enclosed patio",
+      "The whole house only, never by the room"
+    ],
+    "price": "Weekend from €500",
+    "priceNote": "2 nights, whole house. The price depends on the dates."
+  },
+  "plans3": {
+    "title": "What are we doing this weekend?",
+    "items": [
+      {
+        "title": "With children",
+        "text": "Free cot and a playground in the village."
+      },
+      {
+        "title": "For groups of friends",
+        "text": "Halfway for groups coming from different cities."
+      },
+      {
+        "title": "With your dog",
+        "text": "On request, €20 per pet per stay, maximum 2."
       }
     ]
   }

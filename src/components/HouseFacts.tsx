@@ -1,30 +1,27 @@
+import { Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-/**
- * Franja de datos justo debajo de la portada.
- *
- * Completa el titular sin repetirlo: capacidad, piscina y barbacoa ya están
- * en el H1, así que aquí van los datos prácticos.
- */
-const DATOS = ["bedrooms", "bathrooms", "surface", "stepFree", "parking", "pets"] as const;
-
+/** Resumen de un vistazo bajo la portada, con el precio de partida de un fin de semana. */
 const HouseFacts = () => {
   const { t } = useTranslation();
+  const lineas = t("summary.items", { returnObjects: true }) as string[];
 
   return (
-    <section aria-label={t("facts.heading")} className="border-t border-primary-foreground/15 bg-primary">
-      <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-x-4 gap-y-6 px-5 py-8 sm:grid-cols-3 sm:px-8 lg:grid-cols-6 lg:px-12">
-        {DATOS.map((dato) => (
-          <li key={dato} className="text-center sm:text-left">
-            <p className="font-display text-xl font-light leading-tight text-secondary sm:text-2xl lg:text-xl 2xl:text-2xl">
-              {t(`facts.${dato}.value`)}
-            </p>
-            <p className="mt-1 text-sm font-light leading-snug text-primary-foreground/85">
-              {t(`facts.${dato}.label`)}
-            </p>
-          </li>
-        ))}
-      </ul>
+    <section aria-label={t("summary.title")} className="border-t border-primary-foreground/15 bg-primary px-5 py-8 sm:px-8">
+      <div className="mx-auto flex max-w-5xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <ul className="space-y-2 text-primary-foreground">
+          {lineas.map((linea) => (
+            <li key={linea} className="flex items-start gap-2 font-light leading-snug">
+              <Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-secondary" strokeWidth={2} />
+              <span>{linea}</span>
+            </li>
+          ))}
+        </ul>
+        <div className="rounded-2xl border border-secondary/50 px-6 py-5 text-center">
+          <p className="font-display text-3xl font-light text-secondary">{t("summary.price")}</p>
+          <p className="mt-1 text-sm font-light text-primary-foreground/85">{t("summary.priceNote")}</p>
+        </div>
+      </div>
     </section>
   );
 };

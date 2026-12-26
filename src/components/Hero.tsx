@@ -28,7 +28,7 @@ const Hero = () => {
         width={1200}
         height={800}
         alt={t("hero.imageAlt")}
-        className="aspect-[4/3] w-full object-cover sm:aspect-[16/9] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full"
+        className="aspect-[16/10] w-full object-cover object-bottom sm:aspect-[16/9] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full"
         loading="eager"
         decoding="async"
         fetchpriority="high"
