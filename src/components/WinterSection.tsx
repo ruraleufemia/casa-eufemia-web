@@ -1,13 +1,10 @@
-import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { useLocalePath } from "@/hooks/useLocalePath";
 
 const FOTOS = ["horno-lena-encendido", "juegos-de-mesa-familia-casa-rural", "criptana-rayos"];
 
 /** Portada de invierno: qué se hace en la casa cuando no hay piscina. Sin prometer chimenea ni servicios. */
 const WinterSection = () => {
   const { t } = useTranslation();
-  const ruta = useLocalePath();
   const items = t("winter.items", { returnObjects: true }) as { title: string; text: string }[];
 
   return (
@@ -26,9 +23,6 @@ const WinterSection = () => {
             </div>
           ))}
         </div>
-        <Link to={`${ruta("/pricing")}#reservar`} className="mt-8 inline-flex rounded-md bg-secondary px-8 py-4 text-sm font-medium text-secondary-foreground hover:bg-secondary/90">
-          {t("hero.ctaAvailability")}
-        </Link>
       </div>
     </section>
   );

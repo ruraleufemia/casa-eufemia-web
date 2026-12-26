@@ -163,7 +163,7 @@ const ReviewsSection = () => {
           </div>
         ) : hasLiveReviews ? (
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {reviews.map((review, index) => (
+            {reviews.slice(0, 3).map((review, index) => (
               <Card key={`${review.author}-${index}`} className="flex h-full border-border bg-card shadow-sm">
                 <CardContent className="flex h-full flex-col p-7">
                   <Quote className="mb-5 h-7 w-7 text-primary/70" aria-hidden="true" />
@@ -197,8 +197,8 @@ const ReviewsSection = () => {
             ))}
           </div>
         ) : (
-          <div className="grid gap-6 md:grid-cols-2">
-            {RESENAS_DE_HUESPEDES.map((review) => (
+          <div className="grid gap-6 md:grid-cols-3">
+            {RESENAS_DE_HUESPEDES.slice(0, 3).map((review) => (
               <Card key={review.author} className="flex h-full border-border bg-card shadow-sm">
                 <CardContent className="flex h-full flex-col p-7">
                   <Quote className="mb-5 h-7 w-7 text-primary/70" aria-hidden="true" />

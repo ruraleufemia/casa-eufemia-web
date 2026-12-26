@@ -1,7 +1,4 @@
-import { Link } from "react-router-dom";
-import { Check } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { useLocalePath } from "@/hooks/useLocalePath";
 
 const FOTO = "/fotos/mesa-aperitivo-manchego.webp";
 const FOTO_800 = "/fotos/mesa-aperitivo-manchego-800.webp";
@@ -21,7 +18,6 @@ const FOTO_800 = "/fotos/mesa-aperitivo-manchego-800.webp";
  */
 const Hero = () => {
   const { t } = useTranslation();
-  const ruta = useLocalePath();
 
   return (
     <section className="relative isolate overflow-hidden lg:flex lg:min-h-[76vh] lg:items-end">
@@ -54,35 +50,6 @@ const Hero = () => {
         <p className="mt-5 max-w-[56ch] text-base font-light leading-relaxed text-primary-foreground/90 sm:text-lg">
           {t("hero.lead")}
         </p>
-        <p className="mt-5 text-sm font-light text-primary-foreground/90 sm:text-base">{t("hero.wholeHouse")}</p>
-        <p className="mt-1 text-sm font-light sm:text-base">
-          <Link to={ruta("/experiencias-manchegas")} className="text-secondary underline underline-offset-4 hover:text-secondary/85">
-            {t("hero.giftExperience")}
-          </Link>
-        </p>
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-          <Link
-            to={`${ruta("/pricing")}#reservar`}
-            className="inline-flex items-center justify-center rounded-md bg-secondary px-7 py-3.5 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/90"
-          >
-            {t("hero.ctaAvailability")}
-          </Link>
-          <Link
-            to={ruta("/gallery")}
-            className="inline-flex items-center justify-center rounded-md border border-primary-foreground/40 px-7 py-3.5 text-sm font-light text-primary-foreground transition-colors hover:bg-primary-foreground/10"
-          >
-            {t("hero.ctaGallery")}
-          </Link>
-        </div>
-        {/* Garantías pequeñas bajo los botones: solo lo que de verdad ofrece Silvia. */}
-        <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2 text-sm font-light text-primary-foreground/90 sm:flex sm:flex-wrap sm:gap-x-6">
-          {(t("hero.guarantees", { returnObjects: true }) as string[]).map((item) => (
-            <li key={item} className="flex items-start gap-1.5">
-              <Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-secondary" strokeWidth={2} />
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

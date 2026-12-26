@@ -90,8 +90,8 @@
   },
   "hero": {
     "scrollDown": "Desplazar hacia abajo",
-    "title": "Alojamiento rural para grupos y familias en La Mancha: piscina privada de agua salina, barbacoa y horno de leña bajo petición",
-    "lead": "La casa entera para hasta 8 personas, en una sola planta, con patio cerrado. A poco más de dos horas de Madrid, junto a Campo de Criptana.",
+    "title": "Casa rural entera cerca de Madrid, para 8 personas",
+    "lead": "En La Mancha, junto a Campo de Criptana: piscina privada, patio cerrado y horno de leña bajo petición.",
     "ctaAvailability": "Reservar",
     "ctaGallery": "Ver la casa",
     "imageAlt": "Mesa puesta con vino y aperitivo manchego en el comedor de Casa Rural Eufemia",
@@ -998,8 +998,8 @@
     ]
   },
   "whatsapp": {
-    "long": "Consulta y reserva con Silvia",
-    "short": "Consulta y reserva con Silvia",
+    "long": "¿Dudas? Escríbeme",
+    "short": "¿Dudas? Escríbeme",
     "message": "Hola Silvia, somos un grupo/familia de ___ personas y nos gustaría consultar disponibilidad para las fechas...",
     "messageMadrid": "Hola Silvia, somos una familia de Madrid y queríamos consultar disponibilidad en Casa Rural Eufemia."
   },
@@ -1380,7 +1380,7 @@
   },
   "book": {
     "title": "Reservar",
-    "subtitle": "Elige cómo quieres reservar.",
+    "subtitle": "Mínimo 2 noches (3 en puentes y Semana Santa, 4 en julio y agosto).",
     "onlineTitle": "Reservar online",
     "onlineText": "Elige tus fechas, mira el precio y reserva en la plataforma de Holidu.",
     "onlineCta": "Ver fechas y precio",
