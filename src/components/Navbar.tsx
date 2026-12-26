@@ -77,7 +77,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between h-20 md:h-24">
             <Link
               to={ruta("/")}
-              className={`whitespace-nowrap text-xl sm:text-2xl md:text-3xl font-display font-light tracking-wide transition-all duration-300 ${
+              className={`whitespace-nowrap text-base sm:text-2xl md:text-3xl font-display font-light tracking-wide transition-all duration-300 ${
                 "text-primary-foreground"
               } hover:opacity-80`}
             >
@@ -108,8 +108,7 @@ const Navbar = () => {
                   </Link>
                 );
               })}
-              {/* Lleva a la parte de "Reservar" de la página de precios (WhatsApp y
-                  formulario). Ya no enlaza a Holidu: Silvia va a cambiar de plataforma. */}
+              {/* Lleva a la parte de "Reservar" de la página de precios. */}
               <Link
                 to={`${ruta("/pricing")}#reservar`}
                 className="rounded-md bg-secondary px-5 py-2.5 text-sm font-medium uppercase tracking-widest text-secondary-foreground transition-colors hover:bg-secondary/90"
@@ -121,6 +120,12 @@ const Navbar = () => {
 
             {/* Mobile: Language Switcher + Menu Button */}
             <div className="flex xl:hidden items-center gap-2">
+              <Link
+                to={`${ruta("/pricing")}#reservar`}
+                className="rounded-md bg-secondary px-3 py-2 text-xs font-medium uppercase tracking-wider text-secondary-foreground"
+              >
+                {lang === "en" ? "Book" : "Reservar"}
+              </Link>
               <LanguageSwitcher isTransparent />
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}

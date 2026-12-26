@@ -93,7 +93,7 @@ const Footer = () => {
 
   return (
     <>
-    <HornoYPiscinaBanda />
+    {!["/", "/en"].includes(pathname) && <HornoYPiscinaBanda />}
     <footer className="overflow-hidden bg-primary text-background">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
@@ -120,13 +120,6 @@ const Footer = () => {
               {copy.locationText}
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link
-                to={ruta("/pricing")}
-                className="inline-flex items-center gap-2 rounded-full border border-secondary px-5 py-3 text-sm font-medium text-background transition-colors hover:border-background/50 hover:bg-background/10"
-              >
-                <CalendarCheck2 className="h-4 w-4" />
-                {copy.availability}
-              </Link>
               <ShareWhatsApp className="rounded-full border-background/40 px-5 text-background" />
             </div>
           </div>

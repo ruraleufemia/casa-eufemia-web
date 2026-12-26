@@ -22,7 +22,7 @@ const GalleryPreview = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6 mb-10">
           {images.map((image, index) => (
             <div
               key={image.src}
@@ -36,7 +36,7 @@ const GalleryPreview = () => {
                   alt={altFor(image, i18n.language)}
                   loading="lazy"
                   decoding="async"
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                  sizes="(min-width: 1024px) 33vw, 50vw"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
               </div>

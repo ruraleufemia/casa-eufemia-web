@@ -90,8 +90,8 @@
   },
   "hero": {
     "scrollDown": "Scroll down",
-    "title": "Rural holiday home for groups and families in La Mancha: private saltwater pool, barbecue and wood-fired oven on request",
-    "lead": "The whole house for up to 8 people, all on one floor, with an enclosed patio. Just over two hours from Madrid, near Campo de Criptana.",
+    "title": "A whole rural house near Madrid, for 8 guests",
+    "lead": "In La Mancha, near Campo de Criptana: private pool, enclosed patio and wood-fired oven on request.",
     "ctaAvailability": "Book",
     "ctaGallery": "See the house",
     "imageAlt": "Table laid with wine and local snacks in the dining room of Casa Rural Eufemia",
@@ -982,8 +982,8 @@
     ]
   },
   "whatsapp": {
-    "long": "Ask and book with Silvia",
-    "short": "Ask and book with Silvia",
+    "long": "Questions? Message me",
+    "short": "Questions? Message me",
     "message": "Hi Silvia, we are a group/family of ___ people and we would like to check availability for these dates...",
     "messageMadrid": "Hi Silvia, we're a family coming from Madrid and would like to check availability at Casa Rural Eufemia."
   },
@@ -1364,7 +1364,7 @@
   },
   "book": {
     "title": "Book",
-    "subtitle": "Choose how you want to book.",
+    "subtitle": "Minimum 2 nights (3 on long weekends and Easter, 4 in July and August).",
     "onlineTitle": "Book online",
     "onlineText": "Choose your dates, see the price and book on the Holidu platform.",
     "onlineCta": "See dates and price",
