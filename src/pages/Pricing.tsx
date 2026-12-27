@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { BedDouble, Check } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
@@ -49,6 +49,20 @@ const Pricing = () => {
             <p className="mt-5 text-sm font-light leading-relaxed text-muted-foreground">
               <strong className="font-medium text-foreground">{t('pricing.included.extraTitle')}:</strong> {t('pricing.included.extra')}
             </p>
+          </div>
+        </section>
+        <section className="px-4 pb-14" aria-labelledby="camas-title">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8">
+            <h2 id="camas-title" className="mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{t('pricing.beds.title')}</h2>
+            <ul className="space-y-2">
+              {(t('pricing.beds.items', { returnObjects: true }) as string[]).map((item) => (
+                <li key={item} className="flex font-light leading-relaxed text-foreground">
+                  <BedDouble className="mr-3 mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-sm font-light leading-relaxed text-muted-foreground">{t('pricing.beds.note')}</p>
           </div>
         </section>
         <RatesSection />

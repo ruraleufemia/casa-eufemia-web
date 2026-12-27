@@ -26,8 +26,8 @@ interface EventItem {
   where: string;
   confirmed: boolean;
   text: string;
-  sourceLabel: string;
-  sourceUrl: string;
+  sourceLabel?: string;
+  sourceUrl?: string;
 }
 
 interface EventsCopy {
@@ -157,17 +157,19 @@ const Events2027 = () => {
                       <span>{event.where}</span>
                     </p>
                     <p className="mt-3 font-light leading-relaxed text-muted-foreground">{event.text}</p>
-                    <p className="mt-3 text-xs text-muted-foreground">
-                      {copy.source}:{" "}
-                      <a
-                        href={event.sourceUrl}
-                        target="_blank"
-                        rel="noopener noreferrer nofollow"
-                        className="underline underline-offset-2 hover:text-primary"
-                      >
-                        {event.sourceLabel}
-                      </a>
-                    </p>
+                    {event.sourceUrl && (
+                      <p className="mt-3 text-xs text-muted-foreground">
+                        {copy.source}:{" "}
+                        <a
+                          href={event.sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer nofollow"
+                          className="underline underline-offset-2 hover:text-primary"
+                        >
+                          {event.sourceLabel}
+                        </a>
+                      </p>
+                    )}
                   </li>
                 ))}
               </ol>
