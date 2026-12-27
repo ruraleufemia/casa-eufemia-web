@@ -5,6 +5,7 @@ import SEO from "@/components/SEO";
 import { useTranslation } from "react-i18next";
 import { usePageSeo } from "@/hooks/usePageSeo";
 import ReserveOptions from "@/components/ReserveOptions";
+import HoliduModule from "@/components/HoliduModule";
 import RatesSection from "@/components/RatesSection";
 
 const Pricing = () => {
@@ -35,6 +36,7 @@ const Pricing = () => {
         </section>
 
         <div id="disponibilidad" className="scroll-mt-24"><ReserveOptions /></div>
+        <HoliduModule />
         <section className="px-4 pb-14">
           <div className="mx-auto max-w-3xl rounded-2xl border border-primary/25 bg-card p-6 shadow-sm sm:p-8">
             <h2 className="mb-4 font-display text-2xl font-light text-foreground sm:text-3xl">{t('pricing.included.title')}</h2>
