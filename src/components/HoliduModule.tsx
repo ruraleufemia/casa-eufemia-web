@@ -10,7 +10,7 @@ const EMBED_ORIGIN = new URL(EMBED_URL).origin;
 const HoliduModule = () => {
   const { t } = useTranslation();
   const frame = useRef<HTMLIFrameElement>(null);
-  const [height, setHeight] = useState(600);
+  const [height, setHeight] = useState(740);
 
   useEffect(() => {
     // El módulo avisa de su altura para que no salga una barra de desplazamiento dentro.
