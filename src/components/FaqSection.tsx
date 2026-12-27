@@ -16,7 +16,7 @@ const FaqSection = () => {
           },
           {
             question: "How many people can stay at the rural house?",
-            answer: "The house can accommodate up to 8 people. It has three bedrooms and two bathrooms. The price is the same for 6 as for 8, because the whole house is rented: with 6 you have more room, and it is set up for 8.",
+            answer: "The house can accommodate up to 8 people. It has three bedrooms and two bathrooms: a double bed and a sofa bed in the first; two 105 cm beds and a 90 cm extra bed in the second; a double bed in the third; plus an extra bed in the dining room. The price is the same for 6 as for 8, because the whole house is rented: with 6 you have more room, and it is set up for 8.",
           },
           {
             question: "Does the rural house have a private pool?",
@@ -63,7 +63,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Para cuántas personas es la casa rural?",
-            answer: "La vivienda se alquila siempre íntegra (nunca por habitaciones) y tiene capacidad para hasta 8 personas repartidas en 3 dormitorios amplios y 2 baños. Es perfecta para reuniones de amigos, encuentros familiares o dos familias con niños que buscan intimidad y espacio. Si venís con bebés, disponemos de cuna gratuita avisando antes de vuestra llegada.",
+            answer: "La vivienda se alquila siempre íntegra (nunca por habitaciones) y tiene capacidad para hasta 8 personas repartidas en 3 dormitorios y 2 baños. En el primero hay cama de matrimonio y sofá cama; en el segundo, dos camas de 1,05 m y una supletoria de 90 cm; en el tercero, cama de matrimonio; y hay otra supletoria en el comedor. Es perfecta para reuniones de amigos, encuentros familiares o dos familias con niños que buscan intimidad y espacio. Si venís con bebés, disponemos de cuna gratuita avisando antes de vuestra llegada.",
           },
           {
             question: "¿La casa rural tiene piscina privada?",

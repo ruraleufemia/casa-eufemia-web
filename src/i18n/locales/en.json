@@ -230,6 +230,16 @@
   "pricing": {
     "title": "Prices and booking",
     "subtitle": "You rent the whole property exclusively for your family or group of up to 8. Booking directly on our website or by WhatsApp keeps the cost per person very low and adds exclusive benefits:",
+    "beds": {
+      "title": "Sleeping arrangements",
+      "items": [
+        "Bedroom 1: double bed and sofa bed",
+        "Bedroom 2: two 105 cm beds and a 90 cm extra bed",
+        "Bedroom 3: double bed",
+        "Plus an extra bed in the dining room"
+      ],
+      "note": "The house sleeps a maximum of 8 guests."
+    },
     "included": {
       "title": "What's included",
       "items": [
@@ -1310,6 +1320,13 @@
         "text": "The festival turns 50. Golden Age theatre in the Corral de Comedias and all over town. I will add the dates as soon as they are published.",
         "sourceLabel": "Festival de Almagro",
         "sourceUrl": "https://www.festivaldealmagro.com/wp-content/uploads/2026/07/28_28-07-2026_NP-Balance-y-conclusiones-de-Almagro49.pdf"
+      },
+      {
+        "name": "Titán de La Mancha 2027 (mountain bike)",
+        "when": "18 September 2027 (expected date)",
+        "where": "Alcázar de San Juan",
+        "confirmed": false,
+        "text": "One of the liveliest mountain bike races in La Mancha. If you come to ride it as a group, you get the whole house to rest in and parking at the door."
       },
       {
         "name": "10K Ciudad de Tomelloso",

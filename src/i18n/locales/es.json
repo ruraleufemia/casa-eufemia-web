@@ -126,7 +126,7 @@
     "inTheHeart": "En el corazón de La Mancha",
     "architectureTitle": "Arquitectura y Disposición",
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
-    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor, cocina equipada, tres dormitorios dobles y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
+    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor, cocina equipada, tres dormitorios y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
     "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
     "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os cuento qué merece la pena de molinos, cuevas, vino y Quijote."
   },
@@ -230,6 +230,16 @@
   "pricing": {
     "title": "Precios y reserva",
     "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico y sumas beneficios exclusivos:",
+    "beds": {
+      "title": "Cómo son las camas",
+      "items": [
+        "Dormitorio 1: cama de matrimonio y sofá cama",
+        "Dormitorio 2: dos camas de 1,05 m y una supletoria de 90 cm",
+        "Dormitorio 3: cama de matrimonio",
+        "Además, una cama supletoria en el comedor"
+      ],
+      "note": "La casa es para un máximo de 8 personas."
+    },
     "included": {
       "title": "Qué está incluido",
       "items": [
@@ -1326,6 +1336,13 @@
         "text": "El festival cumple 50 años y está declarado acontecimiento de excepcional interés público. Teatro del Siglo de Oro en el Corral de Comedias y en toda la villa. En cuanto se publiquen las fechas, las pondré aquí.",
         "sourceLabel": "Festival de Almagro",
         "sourceUrl": "https://www.festivaldealmagro.com/wp-content/uploads/2026/07/28_28-07-2026_NP-Balance-y-conclusiones-de-Almagro49.pdf"
+      },
+      {
+        "name": "Titán de La Mancha 2027 (BTT)",
+        "when": "18 de septiembre de 2027 (fecha prevista)",
+        "where": "Alcázar de San Juan",
+        "confirmed": false,
+        "text": "Una de las pruebas de bicicleta de montaña con más ambiente de La Mancha. Si venís en grupo a correrla, tenéis casa entera para descansar y aparcamiento en la puerta."
       },
       {
         "name": "10K Ciudad de Tomelloso",
