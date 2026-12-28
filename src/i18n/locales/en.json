@@ -730,7 +730,7 @@
     },
     "surface": {
       "value": "290 m²",
-      "label": "private plot with enclosed courtyard, garden and private saltwater pool"
+      "label": "private plot (130 m² built) with enclosed courtyard, garden and private saltwater pool"
     },
     "pool": {
       "value": "Pool",
@@ -1387,8 +1387,8 @@
     "onlineTitle": "Book online",
     "onlineText": "Choose your dates, see the price and book on the Holidu platform.",
     "onlineCta": "See dates and price",
-    "directTitle": "Book with me",
-    "directText": "Message me on WhatsApp. I will confirm dates and price and explain how to pay by Bizum or bank transfer. Book with me and we can talk about a later check-out.",
+    "directTitle": "Book directly with Silvia",
+    "directText": "Tell me your dates and how many you are on WhatsApp. I will confirm dates and price and explain how to pay by Bizum or bank transfer. Book with me and we can talk about a later check-out.",
     "directCta": "Message me on WhatsApp"
   },
   "winter": {
@@ -1413,11 +1413,11 @@
     "title": "At a glance",
     "items": [
       "3 bedrooms and 2 bathrooms, all on one floor",
-      "Private pool (May to October) and enclosed patio",
+      "Private pool (1 May to 15 October) and enclosed patio",
       "The whole house only, never by the room"
     ],
     "price": "Weekend from €500",
-    "priceNote": "2 nights, whole house. The price depends on the dates."
+    "priceNote": "2 nights, whole house. For 8 people, from €31.25 per person per night. The price depends on the dates."
   },
   "plans3": {
     "title": "What are we doing this weekend?",

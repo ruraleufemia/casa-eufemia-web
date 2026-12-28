@@ -35,9 +35,9 @@ const Index = () => {
           <Hero />
           <HouseFacts />
           <GalleryPreview />
+          <EufemiaStory />
           <PlansCards />
           <WinterSection />
-          <EufemiaStory />
           <ReviewsSection />
           <FaqSection />
           {/* <OffersSignup /> se activa cuando la lista de Brevo esté conectada */}

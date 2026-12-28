@@ -730,7 +730,7 @@
     },
     "surface": {
       "value": "290 m²",
-      "label": "parcela privada con patio cerrado, jardín y piscina exclusiva"
+      "label": "parcela privada (130 m² construidos) con patio cerrado, jardín y piscina exclusiva"
     },
     "pool": {
       "value": "Piscina",
@@ -1403,8 +1403,8 @@
     "onlineTitle": "Reservar online",
     "onlineText": "Elige tus fechas, mira el precio y reserva en la plataforma de Holidu.",
     "onlineCta": "Ver fechas y precio",
-    "directTitle": "Reservar conmigo",
-    "directText": "Escríbeme por WhatsApp. Te confirmo fechas y precio y te explico cómo pagar por Bizum o transferencia. Si reservas conmigo, podemos hablar de salir más tarde.",
+    "directTitle": "Reservar directamente con Silvia",
+    "directText": "Dime por WhatsApp las fechas y cuántos sois. Te confirmo fechas y precio y te explico cómo pagar por Bizum o transferencia. Si reservas conmigo, podemos hablar de salir más tarde.",
     "directCta": "Escribir por WhatsApp"
   },
   "winter": {
@@ -1429,11 +1429,11 @@
     "title": "En resumen",
     "items": [
       "3 dormitorios y 2 baños, todo en una planta",
-      "Piscina privada (de mayo a octubre) y patio cerrado",
+      "Piscina privada (del 1 de mayo al 15 de octubre) y patio cerrado",
       "Se alquila entera, nunca por habitaciones"
     ],
     "price": "Fin de semana desde 500 €",
-    "priceNote": "2 noches, casa entera. El precio cambia según las fechas."
+    "priceNote": "2 noches, casa entera. Si sois 8, desde 31,25 € por persona y noche. El precio cambia según las fechas."
   },
   "plans3": {
     "title": "¿Qué hacemos este fin de semana?",
