@@ -23,6 +23,8 @@ interface EatCopy {
   note: string;
   morePlans: string;
   ctaTitle: string;
+  stay?: string;
+  stayCta?: string;
   ctaText: string;
   otherTownsTitle?: string;
 }
@@ -65,6 +67,12 @@ const EatTown = ({ town }: { town: Town }) => {
             {copy.h1}
           </h1>
           <p className="mt-4 text-base font-light leading-relaxed text-muted-foreground sm:text-lg">{copy.lead}</p>
+          {copy.stay && (
+            <p className="mt-5 rounded-lg border border-secondary bg-secondary/10 p-4 font-light leading-relaxed text-foreground">
+              {copy.stay}{" "}
+              <Link to={`${ruta("/pricing")}#reservar`} className="font-medium text-primary underline underline-offset-4">{copy.stayCta}</Link>
+            </p>
+          )}
 
           <ul className="mt-10 space-y-4">
             {copy.places.map((place) => (
