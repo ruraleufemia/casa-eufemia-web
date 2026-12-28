@@ -1,7 +1,7 @@
 {
   "comer": {
     "breadcrumb": "Dónde comer en Tomelloso",
-    "seoTitle": "Dónde comer en Tomelloso: mis recomendaciones",
+    "seoTitle": "Dónde comer en Tomelloso: 6 sitios que recomiendo",
     "seoDescription": "Dónde comer en Tomelloso: La Antigua, La Parrilla, Marquinetti, Epílogo, el Mercado de Abastos y Tapería EGB. Recomendaciones de Casa Rural Eufemia.",
     "seoKeywords": "dónde comer en Tomelloso, restaurantes en Tomelloso, comer en Tomelloso, tapas en Tomelloso",
     "h1": "Dónde comer en Tomelloso: mis recomendaciones",
@@ -36,7 +36,9 @@
         "text": "Tapas en un ambiente de los años 80, con terraza."
       }
     ],
-    "otherTownsTitle": "Dónde comer en otros pueblos cerca de casa"
+    "otherTownsTitle": "Dónde comer en otros pueblos cerca de casa",
+    "stay": "¿Buscáis también dónde dormir? Mi casa está a un cuarto de hora, se alquila entera y caben 8 personas.",
+    "stayCta": "Ver fechas y precio"
   },
   "comerCriptana": {
     "breadcrumb": "Dónde comer en Campo de Criptana",

@@ -1,7 +1,7 @@
 {
   "comer": {
     "breadcrumb": "Where to eat in Tomelloso",
-    "seoTitle": "Where to eat in Tomelloso: my recommendations",
+    "seoTitle": "Where to eat in Tomelloso: 6 places I recommend",
     "seoDescription": "Where to eat in Tomelloso: La Antigua, La Parrilla, Marquinetti, Epílogo, Food Market and Tapería EGB. Tips from Casa Rural Eufemia.",
     "seoKeywords": "where to eat in Tomelloso, restaurants in Tomelloso, tapas in Tomelloso",
     "h1": "Where to eat in Tomelloso: my recommendations",
@@ -36,7 +36,9 @@
         "text": "Tapas in an 80s-themed setting, with a terrace."
       }
     ],
-    "otherTownsTitle": "Where to eat in other towns near the house"
+    "otherTownsTitle": "Where to eat in other towns near the house",
+    "stay": "Looking for somewhere to stay too? My house is a quarter of an hour away, rented whole, and sleeps 8.",
+    "stayCta": "See dates and prices"
   },
   "comerCriptana": {
     "breadcrumb": "Where to eat in Campo de Criptana",
