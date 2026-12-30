@@ -25,7 +25,7 @@ export const nearbyTowns: NearbyTown[] = [
     image: "/fotos/molinos-campo-de-criptana.webp",
     imageAlt: "Molinos de viento de Campo de Criptana al atardecer",
     guideSlug: "campo-de-criptana-molinos-de-viento",
-    minutes: "10",
+    minutes: "15",
   },
   {
     slug: "casa-rural-cerca-de-tomelloso",

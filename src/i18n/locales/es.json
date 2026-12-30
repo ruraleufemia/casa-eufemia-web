@@ -410,8 +410,8 @@
       "keywords": "turismo Ciudad Real, experiencias rurales, gastronomía La Mancha, que hacer en Ciudad Real, rutas turísticas, actividades rurales España"
     },
     "pricing": {
-      "title": "Precios y disponibilidad | Reserva directa en Casa Rural Eufemia",
-      "description": "Consulta tarifas para 8 personas sin comisiones de portales. Cuna sin coste, mascotas bajo petición y horarios flexibles de entrada y salida. ¡Reserva con Silvia!",
+      "title": "Precios: casa rural entera desde 500 € el fin de semana",
+      "description": "Precio de la casa entera para 8 cerca de Madrid: fin de semana desde 500 €. Mira las fechas libres y reserva directamente con Silvia.",
       "keywords": "precios casa rural, tarifas alquiler, alojamiento Ciudad Real, casa rural económica, reservar casa rural"
     }
   },
@@ -423,12 +423,12 @@
     "faqTitle": "Preguntas frecuentes",
     "campoDeCriptana": {
       "breadcrumb": "Casa rural cerca de Campo de Criptana",
-      "seoTitle": "Casa rural a 13 km de Campo de Criptana con piscina de agua salina",
-      "seoDescription": "Casa entera para 8 con piscina privada de agua salina a 13 km de los molinos de Campo de Criptana, menos de diez minutos. Reserva directa, sin comisiones.",
+      "seoTitle": "Casa rural cerca de Campo de Criptana, entera y con piscina",
+      "seoDescription": "Casa entera para 8 a 13 km de los molinos de Campo de Criptana, con piscina privada y barbacoa. Fin de semana desde 500 €.",
       "seoKeywords": "casa rural cerca de Campo de Criptana, alojamiento Campo de Criptana, casa rural molinos de viento, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha",
       "h1": "Casa rural cerca de Campo de Criptana, con piscina y barbacoa",
-      "lead": "A 13 km de los molinos, menos de diez minutos de Don Quijote. Casa entera para 8 personas, con piscina privada de agua salina, en Arenales de San Gregorio.",
-      "intro": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, menos de diez minutos en coche. Es una buena base si quieres ver los molinos y volver a dormir a una casa entera, con piscina privada de agua salina, barbacoa y sitio para aparcar en la puerta. Sin vecinos de pared, sin pasillos de hotel: la casa es toda para tu grupo.",
+      "lead": "A 13 km de los molinos, a 15 minutos de Don Quijote. Casa entera para 8 personas, con piscina privada de agua salina, en Arenales de San Gregorio.",
+      "intro": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, unos 15 minutos en coche. Es una buena base si quieres ver los molinos y volver a dormir a una casa entera, con piscina privada de agua salina, barbacoa y sitio para aparcar en la puerta. Sin vecinos de pared, sin pasillos de hotel: la casa es toda para tu grupo.",
       "whyTitle": "Por qué alojarte aquí y no en el casco urbano",
       "bullets": [
         "Casa completa para tu grupo, en una sola planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
@@ -444,7 +444,7 @@
       "faqs": [
         {
           "question": "¿A cuánto está la casa de Campo de Criptana?",
-          "answer": "Son 13 km, menos de diez minutos en coche. Se va por carretera, sin complicación, y se puede aparcar cerca de los molinos."
+          "answer": "Son 13 km, unos 15 minutos en coche. Se va por carretera, sin complicación, y se puede aparcar cerca de los molinos."
         },
         {
           "question": "¿Se alquila la casa entera o por habitaciones?",
@@ -466,8 +466,8 @@
     },
     "tomelloso": {
       "breadcrumb": "Casa rural cerca de Tomelloso",
-      "seoTitle": "Casa rural cerca de Tomelloso: cuevas, Museo del Carro y piscina",
-      "seoDescription": "Casa entera para 8 con piscina privada de agua salina a 15-20 minutos de Tomelloso: cuevas bajo las casas, Museo del Carro y buenos restaurantes. Reserva directa.",
+      "seoTitle": "Casa rural cerca de Tomelloso, entera y con piscina",
+      "seoDescription": "Casa entera para 8 a 15-20 minutos de Tomelloso, con piscina privada y barbacoa. Cuevas y buen comer. Finde desde 500 €.",
       "seoKeywords": "casa rural cerca de Tomelloso, alojamiento Tomelloso, cuevas de Tomelloso, Museo del Carro Tomelloso, dónde comer en Tomelloso, casa rural con piscina Ciudad Real, casa rural para 8 personas",
       "h1": "Casa rural cerca de Tomelloso, para sus cuevas, su Museo del Carro y su mesa",
       "lead": "A 15-20 minutos de Tomelloso. Casa entera para 8 personas, con piscina privada de agua salina y barbacoa, en Arenales de San Gregorio.",
@@ -510,7 +510,7 @@
     "socuellamos": {
       "breadcrumb": "Casa rural cerca de Socuéllamos",
       "seoTitle": "Casa rural cerca de Socuéllamos con piscina de agua salina",
-      "seoDescription": "Casa entera para 8 personas con piscina privada de agua salina a 25 km de Socuéllamos y su Museo Torre del Vino. Jardín, barbacoa y mascotas bienvenidas.",
+      "seoDescription": "Casa entera para 8 a 25 km de Socuéllamos, con piscina privada y barbacoa. Mascotas bajo petición. Fin de semana desde 500 €.",
       "seoKeywords": "casa rural cerca de Socuéllamos, dónde dormir cerca de Socuéllamos, alojamiento Socuéllamos, casa rural Torre del Vino, enoturismo Socuéllamos, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha",
       "h1": "Casa rural cerca de Socuéllamos, en la patria del vino",
       "lead": "A 25 km de Socuéllamos y del Museo Torre del Vino. Casa entera para 8 personas, con piscina privada de agua salina, en Arenales de San Gregorio.",
@@ -620,7 +620,7 @@
   "poolBbq": {
     "breadcrumb": "Casa rural con piscina y barbacoa",
     "seoTitle": "Casa rural cerca de Madrid con piscina y barbacoa | Casa entera",
-    "seoDescription": "Casa entera para 8 cerca de Madrid (poco más de 2 h) con piscina privada de agua salina, barbacoa y horno de leña bajo petición. Reserva directa con Silvia, sin comisiones de portales.",
+    "seoDescription": "Casa entera para 8 cerca de Madrid, con piscina privada y barbacoa. Horno de leña bajo petición. Fin de semana desde 500 €.",
     "seoKeywords": "casa rural con piscina cerca de Madrid, casa rural con barbacoa cerca de Madrid, casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid, casa rural con piscina de agua salina",
     "h1": "Vivienda manchega en una planta con piscina de agua salina, barbacoa y horno tradicional bajo petición",
     "lead": "La piscina, de agua salina, es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
@@ -806,7 +806,7 @@
       "176 kilómetros desde Madrid y poco más de dos horas en coche, sin pasar por montaña.",
       "Barbacoa y nuestro horno tradicional bajo porche, para asar a la leña en el patio, que en un piso de Madrid no se puede. El horno es siempre bajo petición y con suplemento.",
       "También se puede venir en tren: hay directos entre Madrid-Atocha y Alcázar de San Juan en hora y media, unas diez veces al día. Si venís así, escribidme y os cuento cómo hacer el último tramo desde la estación.",
-      "Los molinos de Campo de Criptana quedan a 13 kilómetros, menos de diez minutos.",
+      "Los molinos de Campo de Criptana quedan a 13 kilómetros, unos 15 minutos.",
       "Tomelloso, con sus cuevas y sus bodegas, a un cuarto de hora.",
       "Las Lagunas de Ruidera, para pasar el día en el agua, son la excursión clásica desde la casa."
     ],
@@ -918,7 +918,7 @@
       {
         "id": "criptana",
         "name": "Campo de Criptana",
-        "distance": "13 km · menos de diez minutos",
+        "distance": "13 km · unos 15 minutos",
         "body": [
           "Una visita imprescindible para ver los gigantes del Quijote al atardecer, pasear por sus calles blancas y disfrutar de las vistas en grupo.",
           "Diez molinos en lo alto del cerro: tres son los viejos de verdad y siete se levantaron después, cuando el pueblo decidió que no podía quedarse sin ellos. Se ven desde la carretera mucho antes de llegar, y de cerca sorprende el tamaño.",
@@ -980,7 +980,7 @@
       },
       {
         "question": "¿Cuánto se tarda a Campo de Criptana?",
-        "answer": "Trece kilómetros, menos de diez minutos en coche. Es la salida más corta y la que se puede hacer sin planificar nada."
+        "answer": "Trece kilómetros, unos 15 minutos en coche. Es la salida más corta y la que se puede hacer sin planificar nada."
       },
       {
         "question": "¿Da tiempo a verlo todo en un fin de semana?",

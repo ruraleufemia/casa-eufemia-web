@@ -12,7 +12,7 @@ const FaqSection = () => {
         questions: [
           {
             question: "Where is Casa Rural Eufemia?",
-            answer: "Casa Rural Eufemia is in Arenales de San Gregorio, Ciudad Real, in the heart of La Mancha. Campo de Criptana is under ten minutes away by car and Tomelloso about a quarter of an hour, so it is a good base for the Don Quixote Route and the Lagunas de Ruidera.",
+            answer: "Casa Rural Eufemia is in Arenales de San Gregorio, Ciudad Real, in the heart of La Mancha. Campo de Criptana is about 15 minutes away by car and Tomelloso about a quarter of an hour, so it is a good base for the Don Quixote Route and the Lagunas de Ruidera.",
           },
           {
             question: "How many people can stay at the rural house?",
