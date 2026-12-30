@@ -39,7 +39,7 @@ const COPY = {
       {
         name: "Día 1 · Los molinos de Campo de Criptana",
         stops: ["Campo de Criptana: los molinos y el barrio del Albaicín", "Comida en el Restaurante Las Musas, junto a los molinos", "Atardecer entre los molinos"],
-        text: "Es la salida más corta: 13 km, entre 10 y 15 minutos. Por la mañana, los molinos y las calles encaladas del Albaicín, con sus zócalos azul añil. Comida al lado de los molinos y, si es época, quedaos a ver cómo se pone el sol detrás de ellos.",
+        text: "Es la salida más corta: 13 km, unos 15 minutos. Por la mañana, los molinos y las calles encaladas del Albaicín, con sus zócalos azul añil. Comida al lado de los molinos y, si es época, quedaos a ver cómo se pone el sol detrás de ellos.",
       },
       {
         name: "Día 2 · El Toboso y las cuevas de Tomelloso",
@@ -90,7 +90,7 @@ const COPY = {
       {
         name: "Day 1 · The Campo de Criptana windmills",
         stops: ["Campo de Criptana: the windmills and the Albaicín quarter", "Lunch at Restaurante Las Musas, by the windmills", "Sunset among the windmills"],
-        text: "The shortest outing: 13 km, 10 to 15 minutes. In the morning, the windmills and the whitewashed streets of the Albaicín with their indigo-blue skirting. Lunch next to the windmills and, in season, stay to watch the sun go down behind them.",
+        text: "The shortest outing: 13 km, about 15 minutes. In the morning, the windmills and the whitewashed streets of the Albaicín with their indigo-blue skirting. Lunch next to the windmills and, in season, stay to watch the sun go down behind them.",
       },
       {
         name: "Day 2 · El Toboso and the Tomelloso caves",
