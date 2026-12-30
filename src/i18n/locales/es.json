@@ -42,7 +42,7 @@
   },
   "comerCriptana": {
     "breadcrumb": "Dónde comer en Campo de Criptana",
-    "seoTitle": "Dónde comer en Campo de Criptana: mi recomendación",
+    "seoTitle": "Dónde comer en Campo de Criptana",
     "seoDescription": "Dónde comer en Campo de Criptana, junto a los molinos: el Restaurante Las Musas. Recomendación de Casa Rural Eufemia, a 13 km.",
     "seoKeywords": "dónde comer en Campo de Criptana, restaurantes en Campo de Criptana, restaurante molinos Campo de Criptana, Las Musas Campo de Criptana",
     "h1": "Dónde comer en Campo de Criptana: mi recomendación",
@@ -56,11 +56,13 @@
     "note": "¿Preferís no salir? En casa tenéis barbacoa y, bajo petición, nuestro horno tradicional.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir cerca de los molinos?",
-    "ctaText": "Casa entera para 8 personas, con piscina privada de agua salina, a 13 km de Campo de Criptana. Consulta las fechas libres y reserva directamente conmigo."
+    "ctaText": "Casa entera para 8 personas, con piscina privada de agua salina, a 13 km de Campo de Criptana. Consulta las fechas libres y reserva directamente conmigo.",
+    "stay": "¿Buscáis también dónde dormir? Casa Rural Eufemia está a 13 km de Campo de Criptana, se alquila entera y caben 8 personas.",
+    "stayCta": "Ver fechas y precio"
   },
   "comerSocuellamos": {
     "breadcrumb": "Dónde comer en Socuéllamos",
-    "seoTitle": "Dónde comer en Socuéllamos: mis recomendaciones",
+    "seoTitle": "Dónde comer en Socuéllamos",
     "seoDescription": "Dónde comer en Socuéllamos: Bar Restaurante Casa Francisco y El Cocedero de Kiele. Recomendaciones de Casa Rural Eufemia, a 25 km.",
     "seoKeywords": "dónde comer en Socuéllamos, restaurantes en Socuéllamos, comer en Socuéllamos, Cocedero de Kiele, Casa Francisco Socuéllamos",
     "h1": "Dónde comer en Socuéllamos: mis recomendaciones",
@@ -78,7 +80,9 @@
     "note": "¿Vais a ver bodegas? Combinadlo con el Museo Torre del Vino. Y si preferís quedaros, podéis asar a la leña en el patio.",
     "morePlans": "Ver también qué hacer por la zona",
     "ctaTitle": "¿Dónde dormir cerca de Socuéllamos?",
-    "ctaText": "Casa entera para 8 personas, con piscina privada de agua salina, a 25 km de Socuéllamos. Consulta las fechas libres y reserva directamente conmigo."
+    "ctaText": "Casa entera para 8 personas, con piscina privada de agua salina, a 25 km de Socuéllamos. Consulta las fechas libres y reserva directamente conmigo.",
+    "stay": "¿Buscáis también dónde dormir? Casa Rural Eufemia está a 25 km de Socuéllamos, se alquila entera y caben 8 personas.",
+    "stayCta": "Ver fechas y precio"
   },
   "nav": {
     "home": "Inicio",
