@@ -34,7 +34,7 @@ export const nearbyTowns: NearbyTown[] = [
     image: "/fotos/cueva-tinajas-tomelloso.webp",
     imageAlt: "Bodega Virgen de las Viñas en Tomelloso",
     guideSlug: "cooperativa-virgen-de-las-vinas",
-    minutes: "15-20",
+    minutes: "15",
   },
   {
     slug: "casa-rural-cerca-de-socuellamos",
