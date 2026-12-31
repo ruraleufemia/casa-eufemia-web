@@ -34,11 +34,11 @@ const Index = () => {
           <GoogleRatingBar />
           <Hero />
           <HouseFacts />
+          <ReviewsSection />
           <GalleryPreview />
           <EufemiaStory />
           <PlansCards />
           <WinterSection />
-          <ReviewsSection />
           <FaqSection />
           {/* <OffersSignup /> se activa cuando la lista de Brevo esté conectada */}
           <ContactForm />
