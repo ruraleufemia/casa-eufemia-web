@@ -31,7 +31,7 @@ interface NearbyCopy {
   whatToSee: string;
   activities?: string[];
   activitiesNote?: string;
-  extraSections?: { title: string; text: string; linkText?: string; linkHref?: string }[];
+  extraSections?: { title: string; text: string; linkText?: string; linkHref?: string; subLinkText?: string; subLinkHref?: string }[];
   tipsTitle?: string;
   tips?: string[];
   tip?: string;
@@ -222,6 +222,16 @@ const NearbyTown = ({ town }: { town: Town }) => {
                     >
                       {section.linkText}
                       <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                    </a>
+                  )}
+                  {section.subLinkHref && (
+                    <a
+                      href={section.subLinkHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 block w-fit text-sm text-muted-foreground hover:underline underline-offset-4"
+                    >
+                      {section.subLinkText}
                     </a>
                   )}
                 </div>
