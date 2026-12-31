@@ -44,7 +44,7 @@ const FaqSection = () => {
           },
           {
             question: "Are there shops in the village?",
-            answer: "Yes. Arenales de San Gregorio has an old-style village shop that sells a bit of everything (groceries, household goods…) and a tobacconist. Both open Monday to Saturday, mornings only. If you arrive at my rural house on a Friday evening, say from Madrid, the only place open will be the village bar, which serves what you have there and does not sell tobacco. So I recommend doing your shopping on the way, or popping into the shop or the tobacconist on Saturday morning. Nothing else is open in the village for the rest of the weekend. Forgotten something? Message me and, if I can, I'll help you out.",
+            answer: "Yes. Arenales de San Gregorio has an old-style village shop that sells a bit of everything (groceries, household goods…) and a tobacconist. Both open Monday to Saturday, mornings only. If you arrive at my rural house on a Friday evening, say from Madrid, the only place open will be the village bar, which only serves to eat and drink in and does not sell tobacco. So I recommend doing your shopping on the way, or popping into the shop or the tobacconist on Saturday morning. Nothing else is open in the village for the rest of the weekend. Forgotten something? Message me and, if I can, I'll help you out.",
           },
           {
             question: "How can I check availability and prices?",
@@ -59,7 +59,7 @@ const FaqSection = () => {
         questions: [
           {
             question: "¿Dónde está Casa Rural Eufemia?",
-            answer: "Estamos en Arenales de San Gregorio (Ciudad Real), un pueblo muy tranquilo en el corazón de La Mancha. Nuestra ubicación junto a la Autovía de los Viñedos (CM-42) nos convierte en un punto de encuentro estratégico: a poco más de 2 horas de Madrid y a unas 2 horas y media o 3 horas desde Valencia, Alicante, Murcia o Jaén. Además, tenéis aparcamiento gratuito justo en la puerta para quienes venís en varios coches.",
+            answer: "Estamos en Arenales de San Gregorio (Ciudad Real), un pueblo muy tranquilo en el corazón de La Mancha. La casa está junto a la Autovía de los Viñedos (CM-42), así que es un buen punto de encuentro: a poco más de 2 horas de Madrid y a unas 2 horas y media o 3 horas desde Valencia, Alicante, Murcia o Jaén. Además, tenéis aparcamiento gratuito justo en la puerta para quienes venís en varios coches.",
           },
           {
             question: "¿Para cuántas personas es la casa rural?",
@@ -91,7 +91,7 @@ const FaqSection = () => {
           },
           {
             question: "¿Hay tiendas en el pueblo?",
-            answer: "Sí. Arenales de San Gregorio tiene una tienda de las de siempre, donde encontrarás un poco de todo (alimentación, droguería…), y un estanco. Los dos abren de lunes a sábado, solo por la mañana. Si llegas a mi casa rural un viernes por la tarde, por ejemplo desde Madrid, solo encontrarás abierto el bar del pueblo, que sirve lo que se toma allí y no vende tabaco. Por eso te recomiendo hacer la compra de camino, o aprovechar el sábado por la mañana para pasar por la tienda o el estanco. El resto del fin de semana no hay nada más abierto en el pueblo. ¿Se te ha olvidado algo? Escríbeme y, si puedo, te echo una mano.",
+            answer: "Sí. Arenales de San Gregorio tiene una tienda de las de siempre, donde encontrarás un poco de todo (alimentación, droguería…), y un estanco. Los dos abren de lunes a sábado, solo por la mañana. Si llegas a mi casa rural un viernes por la tarde, por ejemplo desde Madrid, solo encontrarás abierto el bar del pueblo, que solo sirve para tomar allí y no vende tabaco. Por eso te recomiendo hacer la compra de camino, o aprovechar el sábado por la mañana para pasar por la tienda o el estanco. El resto del fin de semana no hay nada más abierto en el pueblo. ¿Se te ha olvidado algo? Escríbeme y, si puedo, te echo una mano.",
           },
           {
             question: "¿Cómo puedo consultar disponibilidad y precios?",

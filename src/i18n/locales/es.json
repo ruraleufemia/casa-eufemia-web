@@ -130,10 +130,10 @@
     "comfortableBedrooms": "Cómodas habitaciones",
     "location": "Ubicación única",
     "inTheHeart": "En el corazón de La Mancha",
-    "architectureTitle": "Arquitectura y Disposición",
+    "architectureTitle": "Cómo es la casa",
     "architectureP1": "Casa Eufemia combina la arquitectura tradicional manchega con comodidades modernas. Sus muros de adobe mantienen una temperatura agradable durante todo el año.",
-    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor, cocina equipada, tres dormitorios y un baño completo. El segundo baño está en el patio, junto a la piscina, para la piscina y para la casa.",
-    "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y múltiples rincones para disfrutar del clima mediterráneo.",
+    "architectureP2": "La casa se distribuye en una sola planta, dentro de una parcela de 290 m², con amplios espacios luminosos que incluyen un salón comedor, cocina equipada, tres dormitorios y un baño completo. El segundo baño está en el patio, junto a la piscina, y sirve tanto para la piscina como para la casa.",
+    "architectureP3": "El exterior incluye un extenso jardín con piscina, áreas de descanso sombreadas y muchos rincones para disfrutar del aire libre.",
     "welcomeDirect": "Una casa familiar entera para vosotros, en el centro de La Mancha. Hablaréis directamente conmigo, Silvia: os cuento qué merece la pena de molinos, cuevas, vino y Quijote."
   },
   "amenities": {
@@ -156,7 +156,7 @@
     "outdoor": "Porche con barbacoa y horno tradicional de leña (bajo petición)",
     "outdoorDesc": "Patio con mesas de piedra y mobiliario de jardín",
     "bathroomsTitle": "Dos baños",
-    "bathroomsDesc": "Uno completo dentro de la casa y otro en el patio, junto a la piscina, que se usa para la piscina y para la casa.",
+    "bathroomsDesc": "Uno completo dentro de la casa y otro en el patio, junto a la piscina, que sirve tanto para la piscina como para la casa.",
     "petsTitle": "Pet friendly",
     "petsDesc": "Mascotas bienvenidas bajo petición (máximo 2, suplemento de 20 € por mascota y estancia).",
     "poolBbqLink": "Ver la piscina, la barbacoa y el horno de leña",
@@ -175,10 +175,10 @@
     "pool": "Piscina"
   },
   "blog": {
-    "title": "Experiencias Locales",
+    "title": "Experiencias cerca de casa",
     "subtitle": "Actividades gastronómicas y culturales para disfrutar durante tu estancia",
     "readMore": "Leer más",
-    "viewAll": "Ver Todas las Experiencias"
+    "viewAll": "Ver todas las experiencias"
   },
   "reviews": {
     "title": "Lo que dicen nuestros huéspedes",
@@ -189,7 +189,7 @@
   },
   "contact": {
     "title": "Reserva tu estancia",
-    "subtitle": "Completa el formulario y te contactaremos lo antes posible para confirmar tu reserva",
+    "subtitle": "Rellena el formulario y te contestaré lo antes posible para confirmar tu reserva",
     "name": "Nombre completo",
     "email": "Email",
     "phone": "Teléfono",
@@ -212,14 +212,14 @@
     "errors": {
       "nameMin": "El nombre debe tener al menos 2 caracteres",
       "nameMax": "El nombre no puede exceder 100 caracteres",
-      "emailInvalid": "Email inválido",
+      "emailInvalid": "El email no es válido",
       "emailMax": "El email no puede exceder 255 caracteres",
-      "phoneMin": "Teléfono inválido",
+      "phoneMin": "El teléfono no es válido",
       "phoneMax": "El teléfono no puede exceder 20 caracteres",
       "checkInRequired": "Selecciona una fecha de entrada",
       "checkOutRequired": "Selecciona una fecha de salida",
       "guestsMin": "Indica el número de huéspedes",
-      "guestsMax": "Número inválido",
+      "guestsMax": "El número no es válido",
       "messageMin": "El mensaje debe tener al menos 10 caracteres",
       "messageMax": "El mensaje no puede exceder 1000 caracteres"
     }
@@ -235,7 +235,7 @@
   },
   "pricing": {
     "title": "Precios y reserva",
-    "subtitle": "Alquilas la propiedad completa en exclusiva para tu familia o grupo de hasta 8 personas. Al reservar directamente en nuestra web o por WhatsApp, el coste por persona resulta muy económico y sumas beneficios exclusivos:",
+    "subtitle": "La casa entera, solo para vuestra familia o grupo de hasta 8 personas. Si reserváis en esta web o por WhatsApp:",
     "beds": {
       "title": "Cómo son las camas",
       "items": [
@@ -281,7 +281,7 @@
     "exactMessage": "¡Hola Silvia! Me gustaría reservar Casa Rural Eufemia. Somos __ personas y nos interesan estas fechas: ",
     "onlineCta": "Reservar online",
     "exactCta": "Consultar fechas por WhatsApp",
-    "exactDirect": "Si reservas directamente conmigo tienes entrada y salida flexibles según disponibilidad y trato directo conmigo desde el primer mensaje."
+    "exactDirect": "Si reservas directamente conmigo, hablamos desde el primer mensaje y tienes entrada y salida flexibles según disponibilidad."
   },
   "notFound": {
     "title": "404",
@@ -289,15 +289,15 @@
     "returnHome": "Volver al inicio"
   },
   "blogPage": {
-    "seoTitle": "Experiencias Locales - Blog de Casa Eufemia",
+    "seoTitle": "Experiencias cerca de casa - Blog de Casa Eufemia",
     "seoDescription": "Descubre las mejores experiencias gastronómicas y culturales cerca de Casa Eufemia. Guía de turismo local, rutas, restaurantes y actividades en Ciudad Real.",
     "backToHome": "Volver al inicio",
-    "title": "Experiencias Locales",
+    "title": "Experiencias cerca de casa",
     "subtitle": "Descubre las mejores actividades gastronómicas y culturales que puedes disfrutar durante tu estancia en Casa Eufemia"
   },
   "blogPost": {
     "backToExperiences": "Volver a experiencias",
-    "moreExperiences": "Más Experiencias",
+    "moreExperiences": "Más experiencias",
     "imageAlt": "Imagen",
     "sleepTitle": "¿Dónde dormir para ver todo esto?",
     "sleepText": "Casa Rural Eufemia es una casa entera para 8 personas, con piscina privada de agua salina, en Arenales de San Gregorio, en el centro de La Mancha. Reservando directamente conmigo, sin comisiones de portales.",
@@ -318,7 +318,7 @@
     },
     "quijote": {
       "title": "Ruta del Quijote y Campo de Criptana",
-      "description": "Los molinos, los paisajes manchegos y las referencias cervantinas convierten la zona en una buena base para una ruta a tu ritmo.",
+      "description": "Los molinos, los paisajes manchegos y las huellas del Quijote: una buena zona para recorrerla a vuestro ritmo.",
       "imageAlt": "Molinos de viento de Campo de Criptana al atardecer",
       "guideLink": "Guía de los molinos de Campo de Criptana",
       "nearbyLink": "Dormir cerca de Campo de Criptana"
@@ -365,7 +365,7 @@
       "masterBedroom": "Dormitorio principal",
       "wineDetail": "Detalle bodega",
       "boardGames": "Zona de juegos de mesa",
-      "petFriendly": "Casa pet friendly",
+      "petFriendly": "La casa admite mascotas",
       "snackArea": "Zona de aperitivos",
       "newPhoto": "Fotografía de la vivienda"
     }
@@ -374,7 +374,7 @@
     "campoCriptana": {
       "title": "Qué ver en Campo de Criptana: molinos, Albaicín y atardecer",
       "excerpt": "Los molinos, el barrio del Albaicín y el mejor momento para subir: qué ver en Campo de Criptana, a 13 km de la casa.",
-      "content": "## Introducción\n\nA pocos kilómetros de nuestro alojamiento en Arenales de San Gregorio se encuentra Campo de Criptana, uno de esos lugares que, aunque lo hayas visto en fotos, te sorprende cuando estás ahí. Sus molinos dominando la llanura forman parte de la historia de La Mancha y de la imagen que todos tenemos de Don Quijote. Pero más allá de la postal, lo que realmente te atrapa es la sensación del lugar.\n\nSubir hasta los molinos y ver cómo el paisaje se extiende a tu alrededor es algo que transmite tranquilidad. No es solo un punto turístico, es un espacio abierto, silencioso, donde todo parece ir más despacio.\n\n## El atardecer, el mejor momento\n\nSi hay un momento especial para visitar Campo de Criptana, es al atardecer.\nCuando el sol empieza a caer, el cielo se llena de colores cálidos: naranjas, rosas, violetas... y los molinos se recortan contra el horizonte creando una imagen inolvidable. Es uno de esos atardeceres que invitan a quedarse quieto, a mirar y dejar pasar el tiempo.\n\nPuedes estar charlando con alguien, sacando fotos o simplemente sentado, pero al final todos acabamos igual: mirando en silencio.\n\n## Paseo, historia y calma\n\nRecorrer el barrio del Albaicín con sus casas blancas es muy agradable.\n\nSi te gusta la fotografía, te encontrarás buscando ángulos una y otra vez.\n\nY si simplemente necesitas desconectar, aquí es fácil respirar hondo y despejar la mente.\n\n## Muy cerca de nuestro alojamiento\n\nUna de las ventajas de alojarte en Arenales de San Gregorio es precisamente esa tranquilidad y cercanía a lugares con tanta magia como este. Puedes ir por la tarde, ver el atardecer y volver sin prisas, disfrutando del trayecto.\n\nCampo de Criptana no solo se visita, se siente.\nY si vienes, entenderás perfectamente por qué sus atardeceres se quedan guardados dentro."
+      "content": "## Introducción\n\nA pocos kilómetros de nuestro alojamiento en Arenales de San Gregorio se encuentra Campo de Criptana, uno de esos lugares que, aunque lo hayas visto en fotos, te sorprende cuando estás ahí. Sus molinos dominando la llanura forman parte de la historia de La Mancha y de la imagen que todos tenemos de Don Quijote. Pero más allá de la postal, lo que realmente te atrapa es la sensación del lugar.\n\nSubir hasta los molinos y ver cómo el paisaje se extiende a tu alrededor es algo que transmite tranquilidad. No es solo un punto turístico, es un espacio abierto, silencioso, donde todo parece ir más despacio.\n\n## El atardecer, el mejor momento\n\nSi hay un momento especial para visitar Campo de Criptana, es al atardecer.\nCuando el sol empieza a caer, el cielo se llena de colores cálidos: naranjas, rosas, violetas... y los molinos se recortan contra el horizonte creando una imagen inolvidable. Es uno de esos atardeceres que invitan a quedarse quieto, a mirar y dejar pasar el tiempo.\n\nPuedes estar charlando con alguien, sacando fotos o simplemente sentado, pero al final todos acabamos igual: mirando en silencio.\n\n## Paseo, historia y calma\n\nRecorrer el barrio del Albaicín con sus casas blancas es muy agradable.\n\nSi te gusta la fotografía, te encontrarás buscando ángulos una y otra vez.\n\nY si simplemente necesitas desconectar, aquí es fácil respirar hondo y despejar la mente.\n\n## Muy cerca de nuestro alojamiento\n\nUna de las ventajas de alojarte en Arenales de San Gregorio es precisamente esa tranquilidad y cercanía a lugares con tanta magia como este. Puedes ir por la tarde, ver el atardecer y volver sin prisas, disfrutando del trayecto.\n\nCampo de Criptana no solo se visita, se siente.\nY si vienes, entenderás perfectamente por qué sus atardeceres no se olvidan."
     },
     "casaMedrano": {
       "title": "Ruta del Quijote: la Cueva de Medrano en Argamasilla de Alba",
@@ -389,7 +389,7 @@
     "cooperativaVinas": {
       "title": "Bodegas y cuevas de Tomelloso: las que recomiendo",
       "excerpt": "Virgen de las Viñas y su museo, las cuevas Garcilaso y Orígenes y cómo visitarlas, a un cuarto de hora de casa.",
-      "content": "## La bodega que recomiendo: Virgen de las Viñas\n\nMi recomendación en Tomelloso es la Bodega y Almazara Virgen de las Viñas, una cooperativa que hace vino y aceite. Tiene además museo: el Infanta Elena, de arte contemporáneo. En su web está todo, también cómo reservar la visita.\n\n[Web de Virgen de las Viñas](https://www.vinostomillar.es)\n\n## Las cuevas: Garcilaso, Orígenes y otras\n\nBajo las calles de Tomelloso hay miles de cuevas excavadas a mano, donde se hacía y se guardaba el vino. Yo recomiendo la cueva Garcilaso y la cueva Orígenes, y hay varias más que se pueden visitar.\n\n[Cueva Garcilaso](https://cuevasdetomelloso.com/cuevas/cueva-garcilaso)\n\n[Cueva Orígenes](https://cuevasdetomelloso.com/cuevas/cueva-origenes)\n\n## Cómo se visitan\n\nLas cuevas se visitan pidiéndolo antes. Podéis reservar directamente escribiendo a info@cuevasdetomelloso.com, o decírmelo y os ayudo yo a reservar la visita.\n\n[Escribir a las cuevas: info@cuevasdetomelloso.com](mailto:info@cuevasdetomelloso.com)\n\n[Web de las Cuevas de Tomelloso](https://cuevasdetomelloso.com/)\n\n~[Instagram de las cuevas](https://www.instagram.com/cuevas_tomelloso)\n\n[Ver todas las cuevas visitables](https://cuevasdetomelloso.com/cuevas-visitables)\n\n[Las cuevas en la web de turismo de Castilla-La Mancha](https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/monumentos/ciudad-real/cuevas-de-tomelloso)\n\n## Más cosas en Tomelloso\n\nEstán también los bombos del campo y el Museo del Carro.\n\n## Y después, a la piscina\n\nTomelloso está a un cuarto de hora de mi casa. Es familiar y se alquila entera, para 8 personas, con piscina privada de agua salina y barbacoa. Habláis directamente conmigo. Las mascotas son siempre bienvenidas, bajo petición.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
+      "content": "## La bodega que recomiendo: Virgen de las Viñas\n\nMi recomendación en Tomelloso es la Bodega y Almazara Virgen de las Viñas, una cooperativa que hace vino y aceite. Tiene además museo: el Infanta Elena, de arte contemporáneo. En su web está todo, también cómo reservar la visita.\n\n[Web de Virgen de las Viñas](https://www.vinostomillar.es)\n\n## Las cuevas: Garcilaso, Orígenes y otras\n\nBajo las calles de Tomelloso hay miles de cuevas excavadas a mano, donde se hacía y se guardaba el vino. Yo recomiendo la cueva Garcilaso y la cueva Orígenes, y hay varias más que se pueden visitar.\n\n[Cueva Garcilaso](https://cuevasdetomelloso.com/cuevas/cueva-garcilaso)\n\n[Cueva Orígenes](https://cuevasdetomelloso.com/cuevas/cueva-origenes)\n\n## Cómo se visitan\n\nLas cuevas se visitan con reserva previa. Podéis reservar directamente escribiendo a info@cuevasdetomelloso.com, o decírmelo y os ayudo yo a reservar la visita.\n\n[Escribir a las cuevas: info@cuevasdetomelloso.com](mailto:info@cuevasdetomelloso.com)\n\n[Web de las Cuevas de Tomelloso](https://cuevasdetomelloso.com/)\n\n~[Instagram de las cuevas](https://www.instagram.com/cuevas_tomelloso)\n\n[Ver todas las cuevas visitables](https://cuevasdetomelloso.com/cuevas-visitables)\n\n[Las cuevas en la web de turismo de Castilla-La Mancha](https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/monumentos/ciudad-real/cuevas-de-tomelloso)\n\n## Más cosas en Tomelloso\n\nEstán también los bombos del campo y el Museo del Carro.\n\n## Y después, a la piscina\n\nTomelloso está a un cuarto de hora de mi casa. Es familiar y se alquila entera, para 8 personas, con piscina privada de agua salina y barbacoa. Habláis directamente conmigo. Las mascotas son siempre bienvenidas, bajo petición.\n\n**Preguntad fechas: 638-014-458 · Reserva (Silvia)**\n\n[Escribir por WhatsApp](https://wa.me/34638014458)"
     },
     "toboso": {
       "title": "El Toboso y la Casa de Dulcinea desde una casa rural",
@@ -409,7 +409,7 @@
       "keywords": "galería casa rural Arenales de San Gregorio, fotos casa rural Ciudad Real, piscina privada casa rural, jardín y barbacoa, casa rural para 8 personas"
     },
     "blog": {
-      "title": "Experiencias Locales - Blog de Casa Eufemia",
+      "title": "Experiencias cerca de casa - Blog de Casa Eufemia",
       "description": "Descubre las mejores experiencias gastronómicas y culturales cerca de Casa Eufemia. Guía de turismo local, rutas, restaurantes y actividades en Ciudad Real.",
       "keywords": "turismo Ciudad Real, experiencias rurales, gastronomía La Mancha, que hacer en Ciudad Real, rutas turísticas, actividades rurales España"
     },
@@ -431,8 +431,8 @@
       "seoDescription": "Casa entera para 8 a 13 km de los molinos de Campo de Criptana, con piscina privada y barbacoa. Desde 30 € por persona y noche (8 personas).",
       "seoKeywords": "casa rural cerca de Campo de Criptana, alojamiento Campo de Criptana, casa rural molinos de viento, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha",
       "h1": "Casa rural cerca de Campo de Criptana, con piscina y barbacoa",
-      "lead": "A 13 km de los molinos, a 15 minutos de Don Quijote. Casa entera para 8 personas, con piscina privada de agua salina, en Arenales de San Gregorio.",
-      "intro": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, unos 15 minutos en coche. Es una buena base si quieres ver los molinos y volver a dormir a una casa entera, con piscina privada de agua salina, barbacoa y sitio para aparcar en la puerta. Sin vecinos de pared, sin pasillos de hotel: la casa es toda para tu grupo.",
+      "lead": "A 13 km de los molinos de Don Quijote. Casa entera para 8 personas, con piscina privada de agua salina, en Arenales de San Gregorio.",
+      "intro": "Estamos en Arenales de San Gregorio, a 13 km de Campo de Criptana, unos 15 minutos en coche. Es una buena base si quieres ver los molinos y volver a dormir a una casa entera, con piscina privada de agua salina, barbacoa y sitio para aparcar en la puerta. Sin pasillos de hotel: la casa es toda para tu grupo.",
       "whyTitle": "Por qué alojarte aquí y no en el casco urbano",
       "bullets": [
         "Casa completa para tu grupo, en una sola planta: parcela de 290 m², 3 dormitorios, 2 baños y hasta 8 personas.",
@@ -486,7 +486,7 @@
         "Vuestro perro también puede venir: bajo petición, máximo 2 y 20 € por mascota y estancia."
       ],
       "whatToSeeTitle": "Qué ver y dónde comer en Tomelloso",
-      "whatToSee": "Lo más propio de Tomelloso son sus cuevas, excavadas bajo las casas para guardar el vino, y los bombos de piedra que salpican el campo. El Museo del Carro, con sus carros y aperos de labranza, cuenta cómo se trabajaba esta tierra. Y luego está la mesa: buenos restaurantes y una ruta de tapas con queso, aceite y pistachos. Más abajo os dejo mis favoritos.",
+      "whatToSee": "Lo más propio de Tomelloso son sus cuevas, excavadas bajo las casas para guardar el vino, y los bombos de piedra que salpican el campo. El Museo del Carro, con sus carros y aperos de labranza, cuenta cómo se trabajaba esta tierra. Y luego está la comida: buenos restaurantes y una ruta de tapas con queso, aceite y pistachos. Más abajo os dejo mis favoritos.",
       "extraSections": [
         {
           "title": "Cómo reservar la visita a las cuevas",
@@ -564,12 +564,12 @@
     "eatMore": "Ver mis recomendaciones con detalle",
     "ruidera": {
       "breadcrumb": "Casa rural cerca de Lagunas de Ruidera",
-      "seoTitle": "Casa rural a 68 km de las Lagunas de Ruidera, con piscina salina",
+      "seoTitle": "Casa rural a 68 km de las Lagunas de Ruidera, con piscina de agua salina",
       "seoDescription": "Casa entera para 8 en La Mancha, a 68 km de las Lagunas de Ruidera. Piscina de agua salina y reserva directa sin comisiones.",
       "seoKeywords": "casa rural cerca de Lagunas de Ruidera, dónde dormir cerca de Ruidera, alojamiento Lagunas de Ruidera, casa rural con piscina Ciudad Real, casa rural para 8 personas La Mancha, castillo de Peñarroya",
       "h1": "Casa rural para visitar las Lagunas de Ruidera: tu base en La Mancha",
       "lead": "A 68 km de las lagunas, unos 50 minutos en coche. Casa entera para hasta 8 personas, con piscina de agua salina y patio cerrado, en Arenales de San Gregorio.",
-      "intro": "Las Lagunas de Ruidera están a 68 km de Casa Rural Eufemia, unos 50 minutos en coche desde Arenales de San Gregorio. Es una excursión de día completo: sales por la mañana, te bañas en las zonas habilitadas o paseas por los miradores, y por la tarde vuelves a tu casa entera, con piscina de agua salina y patio cerrado, sin compartir pared con nadie.",
+      "intro": "Las Lagunas de Ruidera están a 68 km de Casa Rural Eufemia, unos 50 minutos en coche desde Arenales de San Gregorio. Es una excursión de día completo: sales por la mañana, te bañas en las zonas habilitadas o paseas por los miradores, y por la tarde vuelves a tu casa entera, con piscina de agua salina y patio cerrado, solo para vosotros.",
       "whyTitle": "Por qué dormir aquí y no junto a las lagunas",
       "whyParagraphs": [
         "Aquí tienes una casa completa para tu grupo, de hasta 8 personas, en una sola planta. Es tuya de principio a fin: patio cerrado, aparcamiento gratis en la puerta y, de mayo a mediados de octubre, piscina privada de agua salina. Puedes pedir barbacoa y horno de leña (con suplemento) y venir con tu mascota si lo consultas antes.",
@@ -636,7 +636,7 @@
     "seoTitle": "Casa rural cerca de Madrid con piscina y barbacoa | Casa entera",
     "seoDescription": "Casa entera para 8 cerca de Madrid, con piscina privada y barbacoa. Horno de leña bajo petición. Desde 30 € por persona y noche (8 personas).",
     "seoKeywords": "casa rural con piscina cerca de Madrid, casa rural con barbacoa cerca de Madrid, casa rural con piscina y barbacoa, casa rural con barbacoa Ciudad Real, casa rural con piscina privada La Mancha, casa rural con horno de leña, casa rural para 8 personas con piscina, casa rural con horno de leña cerca de Madrid, casa rural con piscina de agua salina",
-    "h1": "Vivienda manchega en una planta con piscina de agua salina, barbacoa y horno tradicional bajo petición",
+    "h1": "Casa manchega en una planta, con piscina de agua salina, barbacoa y horno de leña",
     "lead": "La piscina, de agua salina, es solo para tu grupo y la barbacoa está bajo porche, así que se puede usar llueva o pegue el sol. En Arenales de San Gregorio, en el corazón de La Mancha.",
     "intro": "Una casa pensada para disfrutar juntos sin prisas ni horarios. El recinto exterior es totalmente privado y cerrado: mientras los pequeños juegan con seguridad en el patio o se bañan en la piscina, los adultos podéis preparar un buen asado en el horno de leña (bajo petición), hacer una paella o charlar bajo el porche cubierto.",
     "poolTitle": "La piscina",
@@ -648,7 +648,7 @@
       "Piscina de agua salina y de uso exclusivo: perfecta para refrescarse en verano en total intimidad, sin picor de ojos ni irritaciones en la piel.",
       "Porche con barbacoa y horno de leña (bajo petición, con suplemento): zona techada junto al fuego para cocinar en grupo protegido del sol o del relente.",
       "Confort todo el año: climatización y estufa de pellets para el invierno, y juegos de mesa en el salón para las noches largas.",
-      "Equipamiento práctico para 8 huéspedes: cocina completa para cocinar para muchos, conexión WiFi rápida y cuna lista sin coste adicional."
+      "Equipamiento práctico para 8 huéspedes: cocina completa para cocinar para muchos, conexión WiFi rápida y cuna gratis."
     ],
     "tip": "Si venís a hacer barbacoa, traed la carne de Tomelloso o de Campo de Criptana, que está a 13 km, y dejad la tarde libre para la piscina. Si queréis usar el horno, pedídmelo al reservar: es siempre bajo petición y con suplemento.",
     "faqs": [
@@ -703,7 +703,7 @@
       "Avísame al reservar y te dejo preparado el rincón con su manta y sus cuencos."
     ],
     "walksTitle": "Dónde sacarlo",
-    "walks": "Arenales es un pueblo de 700 habitantes, así que se sale a pasear sin coches. A las afueras tienes el pinar municipal y el sendero de los Pinares, que es un paseo cómodo entre pinos y perfecto a primera hora. Y si vais a los molinos de Campo de Criptana, el cerro se recorre al aire libre y los perros van bien con correa.",
+    "walks": "Arenales es un pueblo de 700 habitantes, así que se sale a pasear casi sin coches. A las afueras tienes el pinar municipal y el sendero de los Pinares, que es un paseo cómodo entre pinos y perfecto a primera hora. Y si vais a los molinos de Campo de Criptana, el cerro se recorre al aire libre y los perros van bien con correa.",
     "tip": "Si tu perro no ha estado nunca en el campo manchego, sácalo al pinar al amanecer. En verano el suelo quema a mediodía, así que mejor pronto o al atardecer. Y pregúntame por la piscina antes de dejarle bañarse, que lo hablamos.",
     "faqs": [
       {
@@ -720,7 +720,7 @@
       },
       {
         "question": "¿Puede entrar en la casa?",
-        "answer": "Sí. Lo único que te pido es que no se suba a las camas y que si se moja en la piscina lo seques antes de entrar."
+        "answer": "Sí. Lo único que te pido es que no se suba a las camas y que, si se baña en la piscina, lo seques antes de entrar."
       },
       {
         "question": "¿Puedo dejarlo solo en la casa si salgo a cenar?",
@@ -736,11 +736,11 @@
     },
     "bedrooms": {
       "value": "3 habitaciones",
-      "label": "espaciosas: comodidad real para grupos o dos familias"
+      "label": "amplias, cómodas para un grupo o dos familias"
     },
     "bathrooms": {
       "value": "2 baños",
-      "label": "agilidad para todos a la hora de arreglarse"
+      "label": "para que nadie tenga que hacer cola"
     },
     "surface": {
       "value": "290 m²",
@@ -768,7 +768,7 @@
     },
     "parking": {
       "value": "Estacionamiento en la puerta",
-      "label": "para descargar maletas y compras sin cargar peso"
+      "label": "para descargar maletas y compra sin tener que cargar lejos"
     }
   },
   "direct": {
@@ -813,8 +813,8 @@
     "seoDescription": "¿Qué hacer un fin de semana cerca de Madrid? Casa rural entera para 8, con piscina privada y barbacoa, a 176 km (poco más de 2 h). Desde 30 € por persona y noche (8 personas).",
     "seoKeywords": "casa rural cerca de Madrid, casa rural cerca de Madrid con piscina privada, casa rural entera cerca de Madrid, casa rural para 8 personas cerca de Madrid, casa rural cerca de Madrid con niños, casa rural para grupos de amigos cerca de Madrid, casa rural con horno de leña cerca de Madrid, casa rural cerca de Madrid que admite perros, escapada rural desde Madrid, casa rural a dos horas de Madrid, fin de semana rural cerca de Madrid, casa rural La Mancha cerca de Madrid",
     "h1": "Casa rural cerca de Madrid: la casa entera, con piscina privada, a poco más de dos horas",
-    "lead": "Si vives en Madrid y buscáis una casa rural cerca, donde los niños puedan corretear sin molestar a nadie, esta está a 176 kilómetros. Se sale después de comer y se llega con luz.",
-    "intro": "La mayoría de las familias que vienen son de Madrid. Y casi todas me dicen lo mismo al llegar: que esperaban más viaje. Arenales de San Gregorio está en pleno centro de La Mancha, en la salida natural hacia el sur, así que el trayecto es corto y aburrido en el buen sentido: sin puertos, sin curvas y sin atascos de sierra un domingo por la tarde.",
+    "lead": "Si vivís en Madrid y buscáis una casa rural cerca, donde los niños puedan corretear sin molestar a nadie, esta está a 176 kilómetros. Se sale después de comer y se llega de día.",
+    "intro": "La mayoría de las familias que vienen son de Madrid. Y casi todas me dicen lo mismo al llegar: que esperaban más viaje. Arenales de San Gregorio está en pleno centro de La Mancha, en la salida natural hacia el sur, así que el trayecto es corto y sin sorpresas: sin puertos, sin curvas y sin atascos de sierra un domingo por la tarde.",
     "tripTitle": "Cuánto se tarda de verdad",
     "bullets": [
       "176 kilómetros desde Madrid y poco más de dos horas en coche, sin pasar por montaña.",
@@ -825,8 +825,8 @@
       "Las Lagunas de Ruidera, para pasar el día en el agua, son la excursión clásica desde la casa."
     ],
     "familiesTitle": "Por qué funciona bien con niños",
-    "families": "La casa está entera en una sola planta, sin escaleras (solo hay un escalón en la puerta principal, y por la de atrás se entra a ras de suelo), así que los peques se mueven solos y tú no vas detrás con el alma en vilo. La piscina es privada y no la comparte nadie más: ni horarios, ni toallas de otros, ni esperar para bañarse. Hay cuna gratis si la pedís, juegos de mesa para la siesta larga y un parque en el pueblo a un paseo corto. Y por la noche se oye el campo, que para quien viene de Madrid es media escapada.",
-    "tip": "Mi consejo: si podéis, veníos de jueves a domingo en vez de solo el fin de semana. El jueves se conduce mejor, la casa sale más a cuenta por noche y da tiempo a hacer una excursión sin que el viaje se coma el día.",
+    "families": "La casa está entera en una sola planta, sin escaleras (solo hay un escalón en la puerta principal, y por la de atrás se entra a ras de suelo), así que los peques se mueven solos y no hace falta ir detrás de ellos. La piscina es privada y no la comparte nadie más: ni horarios, ni toallas de otros, ni esperar para bañarse. Hay cuna gratis si la pedís, juegos de mesa para la sobremesa y un parque en el pueblo a un paseo corto. Y por la noche se oye el campo, que para quien viene de Madrid es media escapada.",
+    "tip": "Mi consejo: si podéis, venid de jueves a domingo en vez de solo el fin de semana. El jueves se conduce mejor, la casa sale más a cuenta por noche y da tiempo a hacer una excursión sin que el viaje se coma el día.",
     "faqs": [
       {
         "question": "¿Está cerca de Madrid?",
@@ -870,7 +870,7 @@
     "plan": [
       {
         "day": "Jueves",
-        "text": "Salís de Madrid, llegáis con luz (entrada desde las 16:00), os instaláis y cenáis tranquilos en casa."
+        "text": "Salís de Madrid, llegáis de día (entrada desde las 16:00), os instaláis y cenáis tranquilos en casa."
       },
       {
         "day": "Viernes",
@@ -1002,7 +1002,7 @@
       },
       {
         "question": "¿Hay algo que les guste a los niños?",
-        "answer": "Las lagunas, por el agua, son lo más seguro. Los molinos se ven por dentro y entran bien. Y las cuevas de Tomelloso suelen gustar más de lo que los padres esperan, porque se baja doce metros bajo la calle."
+        "answer": "Las lagunas, por el agua, son lo más seguro. Los molinos se pueden ver por dentro y les suelen gustar. Y las cuevas de Tomelloso suelen gustar más de lo que los padres esperan, porque se baja doce metros bajo la calle."
       },
       {
         "question": "¿Hace falta coche?",
@@ -1044,7 +1044,7 @@
   "lamancha": {
     "eyebrow": "Experiencias manchegas",
     "title": "Mucho más que una escapada: descubre La Mancha de mi mano",
-    "lead": "No te entrego unas llaves y desaparezco. Te cuento qué merece la pena según la época y cuántas noches os quedéis, y te paso mis contactos de confianza.",
+    "lead": "No te entrego unas llaves y desaparezco. Os cuento qué merece la pena según la época y las noches que os quedéis, y os paso mis contactos de confianza.",
     "items": [
       "Planes gastronómicos, culturales, agrícolas y deportivos",
       "Cuevas-bodega de Tomelloso y bodegas de la zona",
@@ -1062,7 +1062,7 @@
     "seoKeywords": "casa rural punto de encuentro, casa rural en el centro de España, casa rural entre Madrid y Valencia, casa rural entre Madrid y Andalucía, casa rural para quedar con amigos, casa rural para reunir a la familia, casa rural La Mancha autovía, parada entre Galicia y Andalucía",
     "imageAlt": "Piscina privada de agua salina de Casa Rural Eufemia, en el centro de La Mancha",
     "h1": "Casa rural punto de encuentro en el centro de España: a mitad de camino entre Madrid, Valencia y Andalucía",
-    "lead": "Cuando cada amigo o familiar vive en una punta de España, ponerse de acuerdo para verse parece misión imposible. En Casa Rural Eufemia (Arenales de San Gregorio, Ciudad Real) repartís los kilómetros de forma justa: estamos junto a la Autovía de los Viñedos (CM-42) para que nadie tenga que hacer el viaje largo solo.",
+    "lead": "Cuando cada amigo o familiar vive en una punta de España, ponerse de acuerdo para verse parece misión imposible. En Casa Rural Eufemia (Arenales de San Gregorio, Ciudad Real) repartís los kilómetros de forma justa: estamos junto a la Autovía de los Viñedos (CM-42) para que a nadie le toque todo el viaje.",
     "calmTitle": "Para estar juntos y tranquilos",
     "calm": "La casa es para familias y grupos tranquilos, no para fiestas. Se viene a comer, charlar y estar juntos sin molestar a nadie. La entrada es desde las 16:00 y la salida antes de las 11:00, y reservando directamente conmigo hay más flexibilidad si hay disponibilidad.",
     "faqs": [
@@ -1100,7 +1100,7 @@
       {
         "id": "madrid",
         "city": "Madrid",
-        "km": "185 km",
+        "km": "176 km",
         "time": "2 h 05 min",
         "route": "A-4 / CM-42 (Autovía de los Viñedos)",
         "short": "2 h"
@@ -1174,7 +1174,7 @@
         "text": "Venid en 2 o 3 vehículos sin preocuparos por dónde dejarlos ni pagar zonas azules; la calle es tranquila y se aparca frente a la fachada."
       },
       {
-        "title": "Una sola casa íntegra para todos.",
+        "title": "Una casa entera para todos.",
         "text": "Tenéis 3 dormitorios amplios, 2 baños y una parcela privada de 290 m² con patio solo para vuestro grupo, sin compartir zonas comunes con nadie."
       },
       {
@@ -1213,7 +1213,7 @@
     "lead": "Planes que recomiendo desde Casa Rural Eufemia, en plena Ruta del Quijote.",
     "seeTitle": "Qué ver y hacer",
     "eatTitle": "Restaurantes y gastronomía local en Arenales, Tomelloso, Socuéllamos y Campo de Criptana",
-    "eatIntro": "Cuando no apetezca encender las brasas, la comarca ofrece una cocina manchega espectacular para compartir en grupo o ir con niños. Como anfitriona, os facilito mis recomendaciones personales de mesones con salones amplios, terrazas agradables y menús caseros, así como locales donde encargar comida para llevar y disfrutarla en el patio de la casa.",
+    "eatIntro": "Cuando no apetezca encender las brasas, en la zona se come muy bien. Estos son los sitios que os recomiendo, para ir en grupo o con niños.",
     "ctaTitle": "¿Preparamos vuestra escapada?",
     "ctaText": "Consulta las fechas libres y reserva directamente conmigo.",
     "see": [
@@ -1282,11 +1282,11 @@
     "places": [
       {
         "name": "Bar de la piscina El Lerele",
-        "text": "Es el único bar del pueblo: reserva previa."
+        "text": "Es el único bar del pueblo. Hay que reservar antes."
       },
       {
         "name": "La tienda y el estanco del pueblo",
-        "text": "Arenales de San Gregorio tiene una tienda de las de siempre, donde encontrarás un poco de todo (alimentación, droguería…), y un estanco. Los dos abren de lunes a sábado, solo por la mañana. Si llegas a mi casa rural un viernes por la tarde, por ejemplo desde Madrid, solo encontrarás abierto el bar del pueblo, que sirve lo que se toma allí y no vende tabaco. Por eso te recomiendo hacer la compra de camino, o aprovechar el sábado por la mañana para pasar por la tienda o el estanco. El resto del fin de semana no hay nada más abierto en el pueblo. ¿Se te ha olvidado algo? Escríbeme y, si puedo, te echo una mano."
+        "text": "Arenales de San Gregorio tiene una tienda de las de siempre, donde encontrarás un poco de todo (alimentación, droguería…), y un estanco. Los dos abren de lunes a sábado, solo por la mañana. Si llegas a mi casa rural un viernes por la tarde, por ejemplo desde Madrid, solo encontrarás abierto el bar del pueblo, que solo sirve para tomar allí y no vende tabaco. Por eso te recomiendo hacer la compra de camino, o aprovechar el sábado por la mañana para pasar por la tienda o el estanco. El resto del fin de semana no hay nada más abierto en el pueblo. ¿Se te ha olvidado algo? Escríbeme y, si puedo, te echo una mano."
       }
     ],
     "note": "¿Preferís no salir? Tenéis barbacoa y, bajo petición, nuestro horno tradicional en el patio.",
@@ -1302,7 +1302,7 @@
     "imageAlt": "Grupo de amigos cenando de noche junto a la piscina de Casa Rural Eufemia",
     "h1": "Eventos 2027 en La Mancha y dónde dormir para disfrutarlos",
     "lead": "Festivales, conciertos y deporte cerca de Arenales de San Gregorio. Venís al evento y volvéis a descansar a una casa solo para vosotros.",
-    "intro": "2027 viene cargado en La Mancha. He reunido los eventos más importantes que ya tienen fecha, cerca de mi casa rural. Si vais en grupo, os sale mejor una casa entera para 8 que varias habitaciones de hotel: cocina, patio, barbacoa y piscina para vosotros, y sin vecinos de pared.",
+    "intro": "2027 viene cargado en La Mancha. He reunido los eventos más importantes que ya tienen fecha, cerca de mi casa rural. Si vais en grupo, os sale mejor una casa entera para 8 que varias habitaciones de hotel: cocina, patio, barbacoa y piscina para vosotros.",
     "listTitle": "Calendario de eventos 2027",
     "statusConfirmed": "Fecha confirmada",
     "statusPending": "Fecha por confirmar",

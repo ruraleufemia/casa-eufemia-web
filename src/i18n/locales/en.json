@@ -130,10 +130,10 @@
     "comfortableBedrooms": "Comfortable rooms",
     "location": "Unique location",
     "inTheHeart": "In the heart of La Mancha",
-    "architectureTitle": "Architecture and Layout",
+    "architectureTitle": "What the house is like",
     "architectureP1": "Casa Eufemia combines traditional La Mancha architecture with modern amenities. Its adobe walls maintain a pleasant temperature throughout the year.",
-    "architectureP2": "The house is distributed on a single floor, on a 290 m² plot, with large bright spaces including a living-dining room, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, for the pool and the house.",
-    "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the Mediterranean climate.",
+    "architectureP2": "The house is distributed on a single floor, on a 290 m² plot, with large bright spaces including a living-dining room, equipped kitchen, three double bedrooms and a full bathroom. The second bathroom is in the courtyard, next to the pool, serving both the pool and the house.",
+    "architectureP3": "The exterior includes an extensive garden with swimming pool, shaded rest areas and multiple corners to enjoy the outdoors.",
     "welcomeDirect": "A family house all to yourselves, in the heart of La Mancha. You will talk directly with me, Silvia: I tell you what is worth seeing: windmills, caves, wine and Don Quixote."
   },
   "amenities": {
@@ -415,7 +415,7 @@
     },
     "pricing": {
       "title": "Rates and Availability - Casa Eufemia",
-      "description": "Check price and availability of Casa Eufemia via WhatsApp. We improve prices and conditions for direct bookings.",
+      "description": "Check prices and availability at Casa Rural Eufemia and book directly with Silvia.",
       "keywords": "rural house rates, rental prices, Ciudad Real accommodation, book rural house"
     }
   },
@@ -432,7 +432,7 @@
       "seoKeywords": "country house near Campo de Criptana, accommodation Campo de Criptana, windmills rural house, rural house private pool Ciudad Real, rural house for 8 people La Mancha",
       "h1": "Country house near Campo de Criptana, with pool and barbecue",
       "lead": "13 km from Don Quixote's windmills. Whole house for 8 guests with a private saltwater pool, in Arenales de San Gregorio.",
-      "intro": "We are in Arenales de San Gregorio, about a 10-minute drive from Campo de Criptana. It is a good base if you want to see the windmills and come back to a whole house, with a private saltwater pool, a barbecue and parking at the door. No shared walls, no hotel corridors: the house is yours alone.",
+      "intro": "We are in Arenales de San Gregorio, about a 15-minute drive from Campo de Criptana. It is a good base if you want to see the windmills and come back to a whole house, with a private saltwater pool, a barbecue and parking at the door. No hotel corridors: the house is yours alone.",
       "whyTitle": "Why stay here instead of in town",
       "bullets": [
         "The whole house for your group, on one floor: a 290 m² plot, 3 bedrooms, 2 bathrooms and up to 8 guests.",
@@ -448,7 +448,7 @@
       "faqs": [
         {
           "question": "How far is the house from Campo de Criptana?",
-          "answer": "It is 13 km, under a ten-minute drive on an easy road, and you can park near the windmills."
+          "answer": "It is 13 km, about 15 minutes by car on an easy road, and you can park near the windmills."
         },
         {
           "question": "Do you rent the whole house or single rooms?",
@@ -569,7 +569,7 @@
       "seoKeywords": "rural house near Lagunas de Ruidera, where to stay near Ruidera, accommodation Lagunas de Ruidera, rural house with pool Ciudad Real, holiday home for 8 La Mancha, Peñarroya castle",
       "h1": "A rural house for visiting the Lagunas de Ruidera: your base in La Mancha",
       "lead": "68 km from the lakes, about 50 minutes by car. A whole house for up to 8 people, with a saltwater pool and an enclosed courtyard, in Arenales de San Gregorio.",
-      "intro": "The Lagunas de Ruidera are 68 km from Casa Rural Eufemia, about 50 minutes by car from Arenales de San Gregorio. It is a full day out: leave in the morning, swim in the designated areas or walk to the viewpoints, and in the evening come back to a whole house of your own, with a saltwater pool and an enclosed courtyard, sharing no walls with anyone.",
+      "intro": "The Lagunas de Ruidera are 68 km from Casa Rural Eufemia, about 50 minutes by car from Arenales de San Gregorio. It is a full day out: leave in the morning, swim in the designated areas or walk to the viewpoints, and in the evening come back to a whole house of your own, with a saltwater pool and an enclosed courtyard, just for you.",
       "whyTitle": "Why stay here rather than by the lakes",
       "whyParagraphs": [
         "Here you have a whole house for your group, up to 8 people, all on one floor. It is yours from start to finish: an enclosed courtyard, free parking at the door and, from May to mid-October, a private saltwater pool. You can ask for the barbecue and the wood-fired oven (with a supplement) and bring your pet if you ask beforehand.",
@@ -645,7 +645,7 @@
     "bbq": "The barbecue is under the porch rather than out in the open, with the wood oven beside it. That changes things: you can light it in wind or rain, and the dining table is right there, under cover. The barbecue is charcoal only. The wood-fired oven can be used on request, with an extra charge that includes the firewood and the clay pots: let us know when you book. Charcoal for the barbecue is also available, with an extra charge. There are tools and plenty of room to prepare. If you are coming for a long lunch, this is the place.",
     "bullets": [
       "Enclosed 290 m² plot: private outdoor space with stone tables where children can run about safely and groups enjoy long meals outdoors.",
-      "Private saltwater pool: perfect for cooling off in summer in total privacy, looked after to avoid skin irritation.",
+      "Private saltwater pool: perfect for cooling off in summer in total privacy, with no stinging eyes or irritated skin.",
       "Porch with barbecue and wood-fired oven (on request, extra charge): a covered area by the fire for cooking together, sheltered from the sun or the evening damp.",
       "Comfort all year round: heating and cooling and a pellet stove for winter, plus board games in the living room for long evenings.",
       "Practical equipment for 8 guests: full kitchen for cooking for a crowd, fast WiFi and a cot ready at no extra cost."
@@ -825,7 +825,7 @@
       "The Lagunas de Ruidera, for a full day by the water, are the classic day trip from the house."
     ],
     "familiesTitle": "Why it works with children",
-    "families": "The whole house is on one floor with no stairs (just one step at the front door, and the back door is level), so small children can move around on their own and you are not following them with your heart in your mouth. The pool is private and shared with nobody: no timetables, no other people's towels, no waiting your turn. There is a free cot on request, board games for the long siesta, and a playground a short walk away in the village. At night you hear the countryside, which when you come from Madrid is half the holiday already.",
+    "families": "The whole house is on one floor with no stairs (just one step at the front door, and the back door is level), so small children can move around on their own without you having to follow them around. The pool is private and shared with nobody: no timetables, no other people's towels, no waiting your turn. There is a free cot on request, board games for lazy afternoons, and a playground a short walk away in the village. At night you hear the countryside, which when you come from Madrid is half the holiday already.",
     "tip": "My tip: come Thursday to Sunday rather than just for the weekend if you can. Thursday is an easier drive, the house works out better per night, and you get time for a day trip without the journey eating into it.",
     "faqs": [
       {
@@ -906,7 +906,7 @@
   "nearbySights": {
     "breadcrumb": "What to see nearby",
     "seoTitle": "What to see nearby: windmills, wine caves and Ruidera",
-    "seoDescription": "Campo de Criptana 13 km away, the Tomelloso caves a quarter of an hour, El Toboso 30 and the Ruidera lakes 70. Sleep in the middle of it all.",
+    "seoDescription": "Campo de Criptana 13 km away, the Tomelloso caves a quarter of an hour, El Toboso 30 and the Ruidera lakes 68. Sleep in the middle of it all.",
     "seoKeywords": "where to stay near Lagunas de Ruidera, what to see in La Mancha, rural house near El Toboso, Campo de Criptana windmills, Don Quixote route",
     "h1": "Things to do near Arenales de San Gregorio for families and groups",
     "lead": "The house is in Arenales de San Gregorio, in the middle of everything. These are four trips our guests make, with the real distances.",
@@ -1052,7 +1052,7 @@
     "faqs": [
       {
         "question": "How long does it take from Valencia or Córdoba?",
-        "answer": "Desde Valencia, unas 2 h 35 min; desde Córdoba, unas 2 h 50 min; desde Madrid, poco más de 2 horas."
+        "answer": "From Valencia, about 2 h 35 min; from Córdoba, about 2 h 50 min; from Madrid, just over 2 hours."
       },
       {
         "question": "Is it a good stop on a trip from Galicia to Andalusia?",
@@ -1084,7 +1084,7 @@
       {
         "id": "madrid",
         "city": "Madrid",
-        "km": "185 km",
+        "km": "176 km",
         "time": "2 h 05 min",
         "route": "A-4 / CM-42 (Autovía de los Viñedos)",
         "short": "2 h"
@@ -1197,7 +1197,7 @@
     "lead": "Plans I recommend from Casa Rural Eufemia, on the Don Quixote Route.",
     "seeTitle": "What to see and do",
     "eatTitle": "Restaurants and local food in Arenales, Tomelloso, Socuéllamos and Campo de Criptana",
-    "eatIntro": "When you do not feel like lighting the grill, the area offers wonderful La Mancha cooking to share as a group or with children. As your host, I share my personal recommendations: inns with large dining rooms, pleasant terraces and home-style set menus, plus places where you can order takeaway to enjoy in the courtyard.",
+    "eatIntro": "When you do not feel like lighting the grill, you can eat very well around here. These are the places I recommend, for groups or with children.",
     "ctaTitle": "Shall we plan your getaway?",
     "ctaText": "Check the free dates and book directly with me.",
     "see": [
@@ -1270,7 +1270,7 @@
       },
       {
         "name": "The village shop and tobacconist",
-        "text": "Arenales de San Gregorio has an old-style village shop that sells a bit of everything (groceries, household goods…) and a tobacconist. Both open Monday to Saturday, mornings only. If you arrive at my rural house on a Friday evening, say from Madrid, the only place open will be the village bar, which serves what you have there and does not sell tobacco. So I recommend doing your shopping on the way, or popping into the shop or the tobacconist on Saturday morning. Nothing else is open in the village for the rest of the weekend. Forgotten something? Message me and, if I can, I'll help you out."
+        "text": "Arenales de San Gregorio has an old-style village shop that sells a bit of everything (groceries, household goods…) and a tobacconist. Both open Monday to Saturday, mornings only. If you arrive at my rural house on a Friday evening, say from Madrid, the only place open will be the village bar, which only serves to eat and drink in and does not sell tobacco. So I recommend doing your shopping on the way, or popping into the shop or the tobacconist on Saturday morning. Nothing else is open in the village for the rest of the weekend. Forgotten something? Message me and, if I can, I'll help you out."
       }
     ],
     "note": "Rather stay in? The house has a barbecue and, on request, a wood-fired oven in the patio.",
