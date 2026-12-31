@@ -16,7 +16,7 @@ export const blogPosts: BlogPost[] = [
     id: 4,
     slug: "cooperativa-virgen-de-las-vinas",
     published: "2026-11-28",
-    updated: "2026-12-11",
+    updated: "2026-12-30",
     titleKey: "posts.cooperativaVinas.title",
     excerptKey: "posts.cooperativaVinas.excerpt",
     contentKey: "posts.cooperativaVinas.content",
