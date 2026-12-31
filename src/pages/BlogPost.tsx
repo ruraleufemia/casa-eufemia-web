@@ -84,6 +84,20 @@ const BlogPost = () => {
         }
       }
       
+      // Enlace secundario, discreto: ~[texto](url)
+      if (paragraph.startsWith('~[')) {
+        const match = paragraph.match(/\[(.*?)\]\((.*?)\)/);
+        if (match) {
+          return (
+            <p key={index} className="mb-6 text-sm">
+              <a href={match[2]} target="_blank" rel="noopener noreferrer" className="text-primary underline-offset-4 hover:underline">
+                {match[1]}
+              </a>
+            </p>
+          );
+        }
+      }
+
       // Link button
       if (paragraph.startsWith('[') && paragraph.includes('](')) {
         const match = paragraph.match(/\[(.*?)\]\((.*?)\)/);
